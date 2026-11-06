@@ -1,10 +1,10 @@
 import {markedText} from './text-matches.mjs?v=149147752b85';
 import {installPhraseHover} from './phrase-hover.mjs?v=4f4926fe87ad';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-import {passageTools} from './archive-tools.mjs?v=55ff3141b2d7';
+import {passageTools} from './archive-tools.mjs?v=9be3a4538c3f';
 import {preserveGuide,installGuideContext,guideReadingControls} from './reading-guides.mjs?v=3195acedeec2';
 import {installTopicComparison,comparisonPair} from './topic-comparison.mjs?v=eb4889bb8be8';
-import {parseScriptureQuery,topicScriptureMatches,scriptureReferenceLabel,scriptureReferenceSummary} from './scripture-search.mjs?v=944aed4c0321';
+import {parseScriptureQuery,topicScriptureMatches,scriptureReferenceLabel,scriptureReferenceSummary} from './scripture-search.mjs?v=d3a6eee04e2e';
 import {searchURL} from './archive-search-core.mjs?v=81ebd941d0ad';
 
 export function topicBrowseURL(base, state) {
