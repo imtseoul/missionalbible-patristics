@@ -1,4 +1,4 @@
-import {matchesIndex,correctionRecords,correctionState,correctionURL,correctionPage} from './archive-index-core.mjs?v=bb2e4d527dd6';
+import {matchesIndex,correctionRecords,correctionState,correctionURL,correctionPage} from './archive-index-core.mjs?v=e2437715128f';
 import {unpackBytes,dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 
 function installIndexFilter(page) {
