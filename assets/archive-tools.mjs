@@ -1,4 +1,4 @@
-import versions from './reader-metadata-index.mjs?v=94b3d84d142e';
+import versions from './reader-metadata-index.mjs?v=23411929d903';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
 import {workInformationURL} from './work-information.mjs?v=98fed932c545';
 

@@ -110,7 +110,7 @@
 - [마르키온 반박 3권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-3/text-ko-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 4권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-4/text-ko-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 5권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-5/text-ko-alpha-0.35-v1.txt): alpha-0.35
-- [변증 TXT](https://patristics.missionalbible.org/works/tertullian-apology/text-ko-alpha-0.37.1-v1.txt): alpha-0.37.1
+- [변증 TXT](https://patristics.missionalbible.org/works/tertullian-apology/text-ko-alpha-0.39-v1.txt): alpha-0.39
 
 ## 한국어·원어 전문 TXT
 
@@ -161,4 +161,4 @@
 - [마르키온 반박 3권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-3/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 4권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-4/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 5권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-5/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
-- [변증 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-apology/text-bilingual-alpha-0.37.1-v1.txt): alpha-0.37.1
+- [변증 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-apology/text-bilingual-alpha-0.39-v1.txt): alpha-0.39
