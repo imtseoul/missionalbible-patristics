@@ -8,10 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.39/tertullian-apology/passages.json"
+    "releases/alpha-0.40/athanasius-gentes/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.39/tertullian-apology/passages.jsonl"
+    "releases/alpha-0.40/athanasius-gentes/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -890,6 +890,8 @@
     "releases/alpha-0.4/ignatius-smyrnaeans/passages.jsonl",
     "releases/alpha-0.4/ignatius-trallians/passages.jsonl",
     "releases/alpha-0.4/polycarp-philippians/passages.jsonl",
+    "releases/alpha-0.40/athanasius-gentes/passages.json",
+    "releases/alpha-0.40/athanasius-gentes/passages.jsonl",
     "releases/alpha-0.5/clement-1-corinthians/passages.json",
     "releases/alpha-0.5/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.5/didache/passages.jsonl",
@@ -5340,6 +5342,16 @@
       "sha256": "839b7e0339093b03ab12a88c4e4eb4ec65b7f257def2254ba199ba0924362a24",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/releases/alpha-0.4/polycarp-philippians/passages.jsonl"
     },
+    "releases/alpha-0.40/athanasius-gentes/passages.json": {
+      "git_blob": "5168f0b081cc4344cbc8d60df5400af83ec07483",
+      "sha256": "8cef301e9ac26d34c659adfc4f16a81e4331881edc04824876124facad60b6c8",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/a0bc721f9dac7570f285ec5ae7fca526db2bd4bf/releases/alpha-0.40/athanasius-gentes/passages.json"
+    },
+    "releases/alpha-0.40/athanasius-gentes/passages.jsonl": {
+      "git_blob": "f0f0299df7a99207412d778b50321a22c61c1bf5",
+      "sha256": "bf7364e325273f625dfa37df16100c9d29397db34f74e7fcea9006853f01c888",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/a0bc721f9dac7570f285ec5ae7fca526db2bd4bf/releases/alpha-0.40/athanasius-gentes/passages.jsonl"
+    },
     "releases/alpha-0.5/clement-1-corinthians/passages.json": {
       "git_blob": "b2706770f5ee44f5009ad107de3180c8fabdc6fb",
       "sha256": "47f230a0ffbc02167b2a48e73e3deee6ff3351a3ebe7b563d605732bc2f23d6d",
@@ -5687,7 +5699,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.39",
+  "latest_release": "alpha-0.40",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/3c41bf0c1f60705f3ea773ac8902ac3e168ced51/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/a0bc721f9dac7570f285ec5ae7fca526db2bd4bf/"
 }

@@ -104,7 +104,7 @@
 - [세라피온에게 보낸 제4서신 TXT](https://patristics.missionalbible.org/works/athanasius-serapion-4/text-ko-alpha-0.35-v1.txt): alpha-0.35
 - [부활에 관하여 TXT](https://patristics.missionalbible.org/works/athenagoras-resurrection/text-ko-alpha-0.37-v1.txt): alpha-0.37
 - [말씀의 성육신에 관하여 TXT](https://patristics.missionalbible.org/works/athanasius-incarnation/text-ko-alpha-0.38-v1.txt): alpha-0.38
-- [이방인 논박 TXT](https://patristics.missionalbible.org/works/athanasius-gentes/text-ko-alpha-0.38-v1.txt): alpha-0.38
+- [이방인 논박 TXT](https://patristics.missionalbible.org/works/athanasius-gentes/text-ko-alpha-0.40-v1.txt): alpha-0.40
 - [마르키온 반박 1권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-1/text-ko-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 2권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-2/text-ko-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 3권 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-3/text-ko-alpha-0.38-v1.txt): alpha-0.38
@@ -155,7 +155,7 @@
 - [세라피온에게 보낸 제4서신 한국어·원어 TXT](https://patristics.missionalbible.org/works/athanasius-serapion-4/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
 - [부활에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/athenagoras-resurrection/text-bilingual-alpha-0.37-v1.txt): alpha-0.37
 - [말씀의 성육신에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/athanasius-incarnation/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
-- [이방인 논박 한국어·원어 TXT](https://patristics.missionalbible.org/works/athanasius-gentes/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
+- [이방인 논박 한국어·원어 TXT](https://patristics.missionalbible.org/works/athanasius-gentes/text-bilingual-alpha-0.40-v1.txt): alpha-0.40
 - [마르키온 반박 1권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-1/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 2권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-2/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
 - [마르키온 반박 3권 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-marcion-3/text-bilingual-alpha-0.38-v1.txt): alpha-0.38
