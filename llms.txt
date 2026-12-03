@@ -64,7 +64,7 @@
 ## 한국어 전문 TXT
 
 - [로마인들에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ignatius-romans/text-ko-alpha-0.35-v1.txt): alpha-0.35
-- [디다케 TXT](https://patristics.missionalbible.org/works/didache/text-ko-alpha-0.35-v1.txt): alpha-0.35
+- [디다케 TXT](https://patristics.missionalbible.org/works/didache/text-ko-alpha-0.41-v1.txt): alpha-0.41
 - [필리피인들에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/polycarp-philippians/text-ko-alpha-0.35-v1.txt): alpha-0.35
 - [필라델피아인들에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ignatius-philadelphians/text-ko-alpha-0.35-v1.txt): alpha-0.35
 - [폴리카르포스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ignatius-polycarp/text-ko-alpha-0.35-v1.txt): alpha-0.35
@@ -115,7 +115,7 @@
 ## 한국어·원어 전문 TXT
 
 - [로마인들에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ignatius-romans/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
-- [디다케 한국어·원어 TXT](https://patristics.missionalbible.org/works/didache/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
+- [디다케 한국어·원어 TXT](https://patristics.missionalbible.org/works/didache/text-bilingual-alpha-0.41-v1.txt): alpha-0.41
 - [필리피인들에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/polycarp-philippians/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
 - [필라델피아인들에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ignatius-philadelphians/text-bilingual-alpha-0.35-v1.txt): alpha-0.35
 - [폴리카르포스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ignatius-polycarp/text-bilingual-alpha-0.35-v1.txt): alpha-0.35

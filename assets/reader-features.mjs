@@ -1,6 +1,6 @@
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
 import {rememberRecent} from './reading-progress.mjs?v=291a7b63c18d';
-import {passageMetadata,sourceDetails} from './archive-tools.mjs?v=a6f5e69a9729';
+import {passageMetadata,sourceDetails} from './archive-tools.mjs?v=39f6ee95d0cd';
 import {workInformationURL} from './work-information.mjs?v=98fed932c545';
 
 export function installReaderFeatures() {

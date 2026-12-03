@@ -8,10 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.40/athanasius-gentes/passages.json"
+    "releases/alpha-0.41/didache/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.40/athanasius-gentes/passages.jsonl"
+    "releases/alpha-0.41/didache/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -892,6 +892,8 @@
     "releases/alpha-0.4/polycarp-philippians/passages.jsonl",
     "releases/alpha-0.40/athanasius-gentes/passages.json",
     "releases/alpha-0.40/athanasius-gentes/passages.jsonl",
+    "releases/alpha-0.41/didache/passages.json",
+    "releases/alpha-0.41/didache/passages.jsonl",
     "releases/alpha-0.5/clement-1-corinthians/passages.json",
     "releases/alpha-0.5/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.5/didache/passages.jsonl",
@@ -5352,6 +5354,16 @@
       "sha256": "bf7364e325273f625dfa37df16100c9d29397db34f74e7fcea9006853f01c888",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/a0bc721f9dac7570f285ec5ae7fca526db2bd4bf/releases/alpha-0.40/athanasius-gentes/passages.jsonl"
     },
+    "releases/alpha-0.41/didache/passages.json": {
+      "git_blob": "13808c1787c034d54a867a4466a8d8acdcb7dcd9",
+      "sha256": "1e81d9239ebb7e2ceefa6a676a4fa4a3fbd8ec167e3a5e0a0fb0c875f0f3da40",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/42471250ff0227b5e5288a77708f2a59faa8683b/releases/alpha-0.41/didache/passages.json"
+    },
+    "releases/alpha-0.41/didache/passages.jsonl": {
+      "git_blob": "5b92c74ba87c6d676b412beb5382c181edad9dec",
+      "sha256": "e7559915727dd157c4657a0bfc3d8986b7e09a43bc8b3a089a5b04a35d1074dc",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/42471250ff0227b5e5288a77708f2a59faa8683b/releases/alpha-0.41/didache/passages.jsonl"
+    },
     "releases/alpha-0.5/clement-1-corinthians/passages.json": {
       "git_blob": "b2706770f5ee44f5009ad107de3180c8fabdc6fb",
       "sha256": "47f230a0ffbc02167b2a48e73e3deee6ff3351a3ebe7b563d605732bc2f23d6d",
@@ -5699,7 +5711,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.40",
+  "latest_release": "alpha-0.41",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/a0bc721f9dac7570f285ec5ae7fca526db2bd4bf/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/42471250ff0227b5e5288a77708f2a59faa8683b/"
 }
