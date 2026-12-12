@@ -64,6 +64,7 @@
 - [니케아 공의회의 결정에 관하여 · 아타나시우스](https://patristics.missionalbible.org/works/athanasius-de-decretis/): 아타나시우스는 니케아 공의회가 성자를 두고 ‘아버지의 본질에서’ 나셨으며 아버지와 ‘동일본질’이라고 고백한 까닭을 설명합니다. 논고 1-32장 166절을 한국어와 그리스어로 읽을 수 있습니다.
 - [세례에 관하여 · 테르툴리아누스](https://patristics.missionalbible.org/works/tertullian-baptism/): 테르툴리아누스는 세례에 쓰는 물과 성령의 사역을 설명하고 누가 언제 세례를 받아야 하는지 논합니다. 1-20장 전문을 한국어와 라틴어로 읽을 수 있습니다.
 - [기도에 관하여 · 테르툴리아누스](https://patristics.missionalbible.org/works/tertullian-prayer/): 테르툴리아누스는 주기도문의 각 청원을 풀이하고 그리스도인이 언제 어디서 어떤 자세로 기도할지 설명합니다. 1-29장 전문을 한국어와 라틴어로 읽을 수 있습니다.
+- [육신의 부활에 관하여 · 테르툴리아누스](https://patristics.missionalbible.org/works/tertullian-resurrection/): 테르툴리아누스는 하나님이 흙으로 빚으신 육신이 어떻게 다시 살아나는지 논합니다. 창조 이야기와 바울의 부활 논증을 다룬 1-63장 전문을 한국어와 라틴어로 읽을 수 있습니다.
 
 ## 한국어 전문 TXT
 
@@ -119,6 +120,7 @@
 - [니케아 공의회의 결정에 관하여 TXT](https://patristics.missionalbible.org/works/athanasius-de-decretis/text-ko-alpha-0.43-v1.txt): alpha-0.43
 - [세례에 관하여 TXT](https://patristics.missionalbible.org/works/tertullian-baptism/text-ko-alpha-0.43-v1.txt): alpha-0.43
 - [기도에 관하여 TXT](https://patristics.missionalbible.org/works/tertullian-prayer/text-ko-alpha-0.43-v1.txt): alpha-0.43
+- [육신의 부활에 관하여 TXT](https://patristics.missionalbible.org/works/tertullian-resurrection/text-ko-alpha-0.44-v1.txt): alpha-0.44
 
 ## 한국어·원어 전문 TXT
 
@@ -174,3 +176,4 @@
 - [니케아 공의회의 결정에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/athanasius-de-decretis/text-bilingual-alpha-0.43-v1.txt): alpha-0.43
 - [세례에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-baptism/text-bilingual-alpha-0.43-v1.txt): alpha-0.43
 - [기도에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-prayer/text-bilingual-alpha-0.43-v1.txt): alpha-0.43
+- [육신의 부활에 관하여 한국어·원어 TXT](https://patristics.missionalbible.org/works/tertullian-resurrection/text-bilingual-alpha-0.44-v1.txt): alpha-0.44

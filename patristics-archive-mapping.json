@@ -8,16 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.43/athanasius-de-decretis/passages.json",
-    "releases/alpha-0.43/tertullian-baptism/passages.json",
-    "releases/alpha-0.43/tertullian-praxeas/passages.json",
-    "releases/alpha-0.43/tertullian-prayer/passages.json"
+    "releases/alpha-0.44/tertullian-resurrection/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.43/athanasius-de-decretis/passages.jsonl",
-    "releases/alpha-0.43/tertullian-baptism/passages.jsonl",
-    "releases/alpha-0.43/tertullian-praxeas/passages.jsonl",
-    "releases/alpha-0.43/tertullian-prayer/passages.jsonl"
+    "releases/alpha-0.44/tertullian-resurrection/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -910,6 +904,8 @@
     "releases/alpha-0.43/tertullian-praxeas/passages.jsonl",
     "releases/alpha-0.43/tertullian-prayer/passages.json",
     "releases/alpha-0.43/tertullian-prayer/passages.jsonl",
+    "releases/alpha-0.44/tertullian-resurrection/passages.json",
+    "releases/alpha-0.44/tertullian-resurrection/passages.jsonl",
     "releases/alpha-0.5/clement-1-corinthians/passages.json",
     "releases/alpha-0.5/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.5/didache/passages.jsonl",
@@ -5430,6 +5426,16 @@
       "sha256": "97f74b2ef2988c850d64d8da50c8203e8ad02f510dbe4a4bc02f0377ae4f27c1",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/95a909c6c49e17bfb9ed7d28ca9b64d283784c1d/releases/alpha-0.43/tertullian-prayer/passages.jsonl"
     },
+    "releases/alpha-0.44/tertullian-resurrection/passages.json": {
+      "git_blob": "8e7c4cc9de6bd4746fcde97ee1ead2ca3e134137",
+      "sha256": "2c7ac6c0036cfd4cdbe295273607b5c94390a44095c17b10d61be0e73f074b7e",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/584038e23064cfff218258ca57519c2dbcc5c149/releases/alpha-0.44/tertullian-resurrection/passages.json"
+    },
+    "releases/alpha-0.44/tertullian-resurrection/passages.jsonl": {
+      "git_blob": "ac80925912cd86cddb5205ea66decaf1b566609b",
+      "sha256": "cdbfbd455f5a4859b53faebada603a037febe1267c9f543b51c89fed21d0df87",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/584038e23064cfff218258ca57519c2dbcc5c149/releases/alpha-0.44/tertullian-resurrection/passages.jsonl"
+    },
     "releases/alpha-0.5/clement-1-corinthians/passages.json": {
       "git_blob": "b2706770f5ee44f5009ad107de3180c8fabdc6fb",
       "sha256": "47f230a0ffbc02167b2a48e73e3deee6ff3351a3ebe7b563d605732bc2f23d6d",
@@ -5777,7 +5783,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.43",
+  "latest_release": "alpha-0.44",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/95a909c6c49e17bfb9ed7d28ca9b64d283784c1d/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/584038e23064cfff218258ca57519c2dbcc5c149/"
 }
