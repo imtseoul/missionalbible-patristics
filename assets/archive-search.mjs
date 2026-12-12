@@ -1,12 +1,12 @@
-import {createArchiveSearchClient} from './archive-search-client.mjs?v=d8ad31b2a075';
+import {createArchiveSearchClient} from './archive-search-client.mjs?v=8993b7f74b90';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-export {archiveResults} from './archive-search-engine.mjs?v=da64f76915da';
+export {archiveResults} from './archive-search-engine.mjs?v=9af09a314947';
 import index from './archive-search-index.mjs?v=bb5d8be9e20b';
 import {dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 import {markedText,matchExcerpts} from './text-matches.mjs?v=149147752b85';
 import {parseScriptureQuery,scriptureReferenceLabel} from './scripture-search.mjs?v=d3a6eee04e2e';
 import {workInformationURL} from './work-information.mjs?v=98fed932c545';
-import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=d02e3b53d14b';
+import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=dc79bd103d00';
 import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=7e2ce688fd15';
 
 const works=new Map(index.works.map(work=>[work.id,work]));
@@ -40,6 +40,7 @@ function catalogueData() {
 
 export function installArchiveSearch() {
   const form=document.getElementById('search-form');if(!form)return;
+  const examples=document.getElementById('search-examples');
   const catalogue=catalogueData(),shortcutWorks=catalogue.works||[],topics=catalogue.topics||[];
   const status=document.getElementById('search-status'),results=document.getElementById('search-results');
   const worksBlock=document.getElementById('search-works'),topicsBlock=document.getElementById('search-topics'),passages=document.getElementById('search-passages');
@@ -62,7 +63,7 @@ export function installArchiveSearch() {
     const {scripture,reference}=queryKind(field('query').value,mode,exact,field('work').value,field('numbering').value);
     form.querySelector('.search-exact').hidden=mode==='scripture';
     document.getElementById('scripture-relation-control').hidden=!scripture;
-    document.getElementById('reference-numbering-control').hidden=!reference;
+    document.getElementById('reference-numbering-control').hidden=!reference?.works.some(id=>works.get(id)?.has_conventional);
     field('match').disabled=exact;
   };
   const showApplied=()=>{
@@ -79,7 +80,9 @@ export function installArchiveSearch() {
     const value={query:field('query').value.trim(),work:field('work').value,mode:field('mode').value||'ko',exact:field('exact').checked,
       relation:field('relation').value||'',numbering:field('numbering').value||'edition',page:1,
       match:field('match').value||'all',exclude:field('exclude').value.trim()};
-    const {reference}=queryKind(value.query,value.mode,value.exact,value.work,value.numbering);
+    const {reference,scripture}=queryKind(value.query,value.mode,value.exact,value.work,value.numbering);
+    if(!scripture){value.relation='';field('relation').value='';}
+    if(!reference){value.numbering='edition';field('numbering').value='edition';}
     if(reference){value.numbering=reference.scheme;field('numbering').value=value.numbering;}
     return value;
   };
@@ -95,7 +98,9 @@ export function installArchiveSearch() {
     const list=worksBlock.querySelector('ul'),found=scripture||reference?{rows:[],total:0}:workShortcuts(shortcutWorks,query,Infinity);
     list.replaceChildren(...found.rows.map(work=>{
       const item=document.createElement('li'),title=document.createElement('a'),meta=document.createElement('p');
-      title.href=work.path;title.className='search-work-title';title.textContent=work.title;
+      item.dataset.shortcut=work.id;
+      title.href=searchReaderURL(work.path,location.href,state,'work-'+work.id).href;
+      title.className='search-work-title';title.textContent=work.title;
       meta.className='search-work-meta';meta.textContent=[work.author,work.extent].filter(Boolean).join(' · ');item.append(title,meta);
       if(work.description){const description=document.createElement('p');description.className='search-work-description';description.textContent=work.description;item.append(description);}
       return item;
@@ -160,7 +165,9 @@ export function installArchiveSearch() {
         const row=item.row,entry=document.createElement('li');entry.dataset.searchResult=row.id;
         const path=item.noteMatches?row.path.split('#')[0]+'#note-'+row.location.replace(/\./g,'-'):row.path;
         const heading=document.createElement('h4'),link=document.createElement('a'),reader=searchReaderURL(path,location.href,state,row.id);
-        link.href=reader.href;link.textContent=row.label+(item.noteMatches?' · 번역 주석':'');heading.append(link);entry.append(heading);
+        link.href=reader.href;link.textContent=row.label+(item.noteMatches?' · 번역 주석':'');
+        const action=document.createElement('span');action.className='search-open';action.textContent=item.noteMatches?'주석 보기':'본문 읽기';
+        action.setAttribute('aria-hidden','true');link.append(action);heading.append(link);entry.append(heading);
         if(item.numberMatches&&found.reference.scheme==='conventional') {
           const mapping=document.createElement('p');mapping.className='reference-numbering';mapping.textContent=[...new Set(item.numberMatches.map(match=>match.label))].join(' · ');entry.append(mapping);
         }
@@ -203,17 +210,22 @@ export function installArchiveSearch() {
     const parts=[];
     if(shown.works)parts.push('문헌 '+shown.works+'편');
     if(shown.topics)parts.push('관련 주제 '+shown.topics+'개');
-    const passageText=total?'본문 '+total.toLocaleString('ko-KR')+'개 대목':'본문 일치 없음';
-    status.replaceChildren(parts.join(' · ')+(parts.length?' · ':''));
+    const passageText='본문 '+total.toLocaleString('ko-KR')+'개 대목';
+    status.replaceChildren(parts.join(' · ')+(total&&parts.length?' · ':''));
     if(total&&parts.length){const jump=button(passageText,()=>{passages.scrollIntoView({block:'start'});passages.querySelector('.search-passages-list h4 a')?.focus({preventScroll:true});});jump.className='search-jump';status.append(jump);}
-    else status.append(passageText);
+    else if(total)status.append(passageText);
+    else if(!parts.length)status.textContent='검색 결과가 없습니다.';
   };
   const run=async (push=true)=>{
     const token=++submission,snapshot={...state};lastFound=null;lastState=null;
     if(exportURL){URL.revokeObjectURL(exportURL);exportURL=null;}exportFile.hidden=true;exportFile.removeAttribute('href');
     cancel.hidden=true;showApplied();
     if(push)persist(false);
-    if(!snapshot.query.trim()){client.cancel();clear();status.textContent='검색어를 입력하세요. 문헌 제목·저자, 본문의 낱말, 문헌 장절이나 성경 구절을 찾습니다.';results.removeAttribute('aria-busy');return;}
+    examples.hidden=!!snapshot.query.trim();
+    if(!snapshot.query.trim()){
+      client.cancel();clear();status.textContent=push?'검색어를 입력하세요.':'';
+      results.removeAttribute('aria-busy');return;
+    }
     const {scripture,reference}=queryKind(snapshot.query,snapshot.mode,snapshot.exact,snapshot.work,snapshot.numbering);
     // Results are counted across all works so the work list can narrow without searching again.
     const scoped=snapshot.work&&!reference,request={...snapshot,page:1,work:scoped?'':snapshot.work},key=JSON.stringify(request);
@@ -229,6 +241,7 @@ export function installArchiveSearch() {
         if(token===submission)status.textContent='문헌 '+progress.loaded+'/'+progress.total+'편의 자료를 읽었습니다.';
       }});if(token!==submission)return;cache={key,found};}
       results.replaceChildren();passages.hidden=false;countLine.textContent='';
+      facetSelect.closest('label').hidden=true;
       if(found.kind==='invalid-scripture'){kind.textContent='성경 구절 검색';status.textContent='성경의 책과 장절을 입력하세요. 예: 요한복음 1:1, 고전 15:53-55';facets.hidden=true;for(const nav of paginations)nav.hidden=true;exportButton.hidden=true;return;}
       if(found.kind==='invalid-reference'){kind.textContent='문헌 장절 검색';status.textContent='문헌의 장절 번호를 확인하세요.';facets.hidden=true;for(const nav of paginations)nav.hidden=true;exportButton.hidden=true;return;}
       if(found.kind==='ambiguous-reference') {
@@ -237,13 +250,15 @@ export function installArchiveSearch() {
       }
       const rows=scoped?found.rows.filter(item=>item.work.id===snapshot.work):found.rows;
       const slice=pageSlice(rows,snapshot.page);state={...snapshot,page:slice.page,numbering:found.reference?.scheme||snapshot.numbering};
-      field('numbering').value=state.numbering;
+      field('numbering').value=state.numbering;showApplied();
       if(slice.page!==snapshot.page||state.numbering!==snapshot.numbering)persist(true);
       kind.textContent=searchKind(found,state,works);countLine.textContent=countText(found,slice);summarize(shown,rows.length);
       if(found.kind==='reference')facets.hidden=facetSelect.closest('label').hidden=true;
       else paintFacets(facetCounts(found.rows),found.rows.length);
       paint(found,rows,slice);
       lastFound={...found,rows};lastState={...state};exportButton.hidden=!rows.length;
+      // A title or topic match is a successful lookup even if the title never occurs in the text.
+      passages.hidden=!rows.length&&!!(shown.works||shown.topics)&&!appliedConditions(state,works).length;
       passages.classList.toggle('is-empty',!rows.length);
     }catch(error){if(token===submission&&error.name!=='AbortError')status.textContent=dataErrorMessage(error,'자료를 불러오지 못했습니다. 연결을 확인한 뒤 다시 검색하세요.');}
     finally{if(token===submission){results.removeAttribute('aria-busy');cancel.hidden=true;}}
@@ -251,6 +266,12 @@ export function installArchiveSearch() {
   const focusReturn=()=>{
     if(!location.hash.startsWith('#result-'))return false;
     let id;try{id=decodeURIComponent(location.hash.slice(8));}catch{return false;}
+    if(id.startsWith('work-')){
+      const link=worksBlock.querySelector('[data-shortcut="'+CSS.escape(id.slice(5))+'"] a');
+      if(!link||worksBlock.hidden)return false;
+      if(link.closest('li').hidden)worksBlock.querySelector('.search-more button')?.click();
+      link.scrollIntoView({block:'center'});link.focus({preventScroll:true});return true;
+    }
     const entry=results.querySelector('[data-search-result="'+CSS.escape(id)+'"]');if(!entry)return false;
     entry.classList.add('is-returned');entry.scrollIntoView({block:'center'});entry.querySelector('h4 a')?.focus({preventScroll:true});return true;
   };
@@ -268,14 +289,23 @@ export function installArchiveSearch() {
   status.tabIndex=-1;fill();
   if(state.query)restore();else if(!location.hash)field('query').focus();
   form.addEventListener('submit',event=>{event.preventDefault();state=collect();run();if(matchMedia('(pointer: coarse)').matches)field('query').blur();});
-  field('query').addEventListener('input',controls);
+  const editQuery=()=>{
+    controls();
+    if(!field('query').value.trim()&&state.query){
+      state=collect();
+      // Clearing the field also cancels any pending search and removes its export.
+      persist(false);run(false);
+    }
+  };
+  field('query').addEventListener('input',event=>{if(!event.isComposing)editQuery();});
+  field('query').addEventListener('compositionend',editQuery);
   for(const name of ['mode','work','exact','relation','numbering','match'])field(name).addEventListener('change',()=>{
-    if(name==='numbering')field('query').value=field('query').value.normalize('NFC').replace(/통상|Harvey/gi,'').replace(/\s+/g,' ').trim();
+    if(name==='numbering')field('query').value=field('query').value.normalize('NFC').replace(/통상|Harvey|\bANF\b/gi,'').replace(/\s+/g,' ').trim();
     controls();if(field('query').value.trim()){state=collect();run();}else{state={...collect(),query:''};showApplied();}
   });
   field('exclude').addEventListener('change',()=>{if(field('query').value.trim()){state=collect();run();}else{state={...collect(),query:''};showApplied();}});
   facetSelect.addEventListener('change',()=>narrow(facetSelect.value));
-  reset.addEventListener('click',()=>{state={...state,...DEFAULTS,page:1};fill();if(state.query)run();else{persist(false);showApplied();}field('query').focus();});
+  reset.addEventListener('click',()=>{state={...state,...DEFAULTS,query:field('query').value.trim(),page:1};fill();if(state.query)run();else{persist(false);showApplied();}field('query').focus();});
   cancel.addEventListener('click',()=>{submission++;client.cancel();cancel.hidden=true;results.removeAttribute('aria-busy');status.textContent='검색을 취소했습니다. 조건을 바꾸거나 다시 검색하세요.';field('query').focus();});
   exportButton.addEventListener('click',()=>{
     if(!lastFound||!lastState)return;

@@ -1,4 +1,4 @@
-import {foldSearch,pageSlice} from './archive-search-core.mjs?v=d02e3b53d14b';
+import {foldSearch,pageSlice} from './archive-search-core.mjs?v=dc79bd103d00';
 
 export function matchesIndex(value,query) {
   const text=foldSearch(value);return foldSearch(query).split(' ').filter(Boolean).every(term=>text.includes(term));

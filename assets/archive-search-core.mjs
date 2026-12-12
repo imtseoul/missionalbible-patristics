@@ -88,36 +88,48 @@ export function resultCSV(found,state,base) {
 
 const identity=text=>foldSearch(text).replace(/[\s.]/g,'');
 export function workReference(works,query,selected='',numbering='edition') {
-  let text=identity(query),scheme=numbering;
-  if(text.includes('통상')){scheme='conventional';text=text.replace('통상','');}
-  if(text.includes('harvey')){scheme='edition';text=text.replace('harvey','');}
-  // Keep reference separators for number parsing after matching the name.
-  let original=foldSearch(query).replace(/통상|harvey/gi,'').trim();
-  const matches=[];
-  for(const work of works) {
-    if(selected&&work.id!==selected)continue;
-    const names=[work.title,...(work.aliases||[]),...(work.authors||[])].filter(Boolean).sort((a,b)=>b.length-a.length);
-    if(selected)names.unshift('');
-    for(const name of names) {
-      const normalizedName=identity(name),whole=identity(original),at=whole.indexOf(normalizedName);
-      if(at<0)continue;
-      const prefix=whole.slice(0,at);
-      if(prefix&&!(work.authors||[]).some(author=>identity(author)===prefix))continue;
-      // Locate the numeric tail in the original input, where dots still separate levels.
-      const tail=original.match(/(§?\s*\d+(?:\s*(?:[.:]|권|장|절)\s*\d+)*(?:권|장|절)?(?:\s*서두)?)\s*$/)?.[1];
-      if(!tail)continue;
-      const stem=identity(original.slice(0,original.length-tail.length));
-      if(stem!==normalizedName&&!(work.authors||[]).some(author=>stem===identity(author)+normalizedName))continue;
-      const parts=tail.match(/\d+/g).map(Number);
-      if(parts.some(number=>number<1)||parts.length>3)return {invalid:true,scheme,works:[work.id],parts};
-      matches.push(work.id);break;
+  const folded=foldSearch(query);
+  const scheme=folded.includes('harvey')?'edition':/통상|\banf\b/.test(folded)?'conventional':numbering;
+  const input=folded.replace(/통상|harvey|\banf\b/g,'').replace(/제\s*(\d+)\s*권/g,'$1권').trim();
+  if(!/\d/.test(input))return null;
+  const titles=work=>[work.title,...(work.aliases||[])].filter(Boolean);
+  const named=(work,stem,names)=>names.some(name=>{
+    const key=identity(name);
+    return stem===key||(work.authors||[]).some(author=>stem===identity(author)+key);
+  });
+  // A number can belong to a title (a volume, oration or year), not to the citation.
+  const whole=identity(input);
+  if(works.some(w=>named(w,whole,[...titles(w),w.title.replace(/\((\d+)년\)$/,'$1')])))return null;
+  const candidates=works.filter(w=>!selected||w.id===selected);
+  const suffix=/^(?:§\s*)?\d+(?:\s*(?:[.:]|권|장|절)\s*\d+)*\s*(?:권|장|절)?(?:\s*서두)?$/;
+  // Try the longest registered title first. Never split a multi-digit number.
+  for(const {index} of [...input.matchAll(/§|(?<![\d§])\d+/g)].reverse()) {
+    const tail=input.slice(index);
+    if(!suffix.test(tail))continue;
+    const stem=identity(input.slice(0,index));
+    const parts=tail.match(/\d+/g).map(Number);
+    let matches=candidates.filter(w=>(selected&&!stem)||named(w,stem,[...titles(w),...(w.authors||[])]));
+    // Some series have a separate catalogue record for each volume, unlike 교회사.
+    if(stem&&/^\d+\s*[.:권]/.test(tail)) {
+      const series=works.filter(w=>/\d+권$/.test(w.title)&&named(w,stem,
+        titles(w).filter(n=>/\d+권$/.test(n)).map(n=>n.replace(/\d+권$/,''))));
+      if(series.length) {
+        const volume=parts.shift();
+        matches=series.filter(w=>(!selected||w.id===selected)&&Number(w.title.match(/(\d+)권$/)[1])===volume);
+        if(!matches.length||!parts.length)return {invalid:true,scheme,works:[],parts};
+      }
     }
+    if(!matches.length)continue;
+    const ids=matches.map(w=>w.id);
+    if(parts.some(n=>n<1)||parts.length>3)return {invalid:true,scheme,works:ids,parts};
+    const hasAlternative=matches.some(work=>work.has_conventional);
+    return {works:ids,parts,preface:tail.includes('서두'),scheme:hasAlternative?scheme:'edition'};
   }
-  const tail=original.match(/(§?\s*\d+(?:\s*(?:[.:]|권|장|절)\s*\d+)*(?:권|장|절)?(?:\s*서두)?)\s*$/)?.[1];
-  return matches.length?{works:[...new Set(matches)],parts:tail.match(/\d+/g).map(Number),preface:tail.includes('서두'),scheme}:null;
+  return null;
 }
 
 export function conventionalLabel(reference,query) {
+  if(reference.scheme==='ANF_chapter_order')return '통상 '+reference.chapter+'장 (ANF)';
   const numbers=[reference.book,reference.chapter,query.parts[2]].filter(value=>value!==undefined);
   let qualifier='대응 대목';
   if(reference.mapping_status==='beginning_of_conventional_section_only')qualifier='앞부분';
@@ -133,6 +145,7 @@ export function referenceMatches(row,query) {
     return query.parts.every((number,index)=>row.numbers[index]===number)?[{label:row.label}]:[];
   }
   return (row.conventional||[]).filter(ref=>{
+    if(ref.scheme==='ANF_chapter_order')return !query.preface&&query.parts.length===1&&Number(ref.chapter)===query.parts[0];
     if(Number(ref.book)!==query.parts[0])return false;
     if(query.preface)return ref.division==='preface';
     if(query.parts[1]!==undefined&&Number(ref.chapter)!==query.parts[1])return false;

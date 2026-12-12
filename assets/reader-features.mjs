@@ -1,5 +1,5 @@
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-import {rememberRecent} from './reading-progress.mjs?v=291a7b63c18d';
+import {rememberRecent} from './reading-progress.mjs?v=4de45bea83f7';
 import {passageMetadata,sourceDetails} from './archive-tools.mjs?v=39f6ee95d0cd';
 import {workInformationURL} from './work-information.mjs?v=98fed932c545';
 
@@ -22,6 +22,11 @@ export function installReaderFeatures() {
   const source=sourceDetails(selection);
   const titleLink=tools.querySelector('.reader-current-title');
   if(titleLink){const meta=document.createElement('div');meta.className='reader-meta';tools.prepend(meta);meta.append(titleLink,locationLink,citation,source);}
+  const savePosition=url=>{
+    const locationLabel=current.querySelector('h2')?.textContent.trim();
+    const label=locationLabel&&locationLabel!==current.dataset.chapter?locationLabel:locationLink.textContent;
+    rememberRecent({title:name,label,url:url.href});
+  };
   const mark=node=>{
     current=node||current;
     const chapter=current.dataset.chapter;
@@ -32,7 +37,7 @@ export function installReaderFeatures() {
     const bar=document.querySelector('.reader-controls-location');if(bar)bar.textContent=locationLink.textContent;
     const url=new URL(location.href);url.hash=current.id;
     information.href=workInformationURL(work,url.href,location.href).href;
-    rememberRecent({title:name,label:locationLink.textContent,url:url.href});
+    savePosition(url);
     source.refresh();
   };
   const hashPosition=()=>{
@@ -57,8 +62,8 @@ export function installReaderFeatures() {
   });
   window.addEventListener('hashchange',()=>{hashPosition();if(location.hash.startsWith('#p-'))lastRead=null;});
   window.addEventListener('pagehide',()=>{
-    if(lastRead){mark(lastRead.node);rememberRecent({title:name,label:locationLink.textContent,url:lastRead.url.href});}
-    else {const node=visible();if(node)mark(node);}
+    if(lastRead){mark(lastRead.node);savePosition(lastRead.url);}
+    else mark(current);
   });
   const returns=new Map();
   document.addEventListener('click',event=>{

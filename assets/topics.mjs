@@ -5,7 +5,7 @@ import {passageTools} from './archive-tools.mjs?v=39f6ee95d0cd';
 import {preserveGuide,installGuideContext,guideReadingControls} from './reading-guides.mjs?v=3195acedeec2';
 import {installTopicComparison,comparisonPair} from './topic-comparison.mjs?v=eb4889bb8be8';
 import {parseScriptureQuery,topicScriptureMatches,scriptureReferenceLabel,scriptureReferenceSummary} from './scripture-search.mjs?v=d3a6eee04e2e';
-import {searchURL} from './archive-search-core.mjs?v=d02e3b53d14b';
+import {searchURL} from './archive-search-core.mjs?v=dc79bd103d00';
 
 export function topicBrowseURL(base, state) {
   const url = new URL('topics.html', new URL('/', base));
@@ -79,6 +79,9 @@ function initTopics() {
   const clear = document.querySelector('#topic-clear');
   const empty = document.querySelector('.topic-empty');
   const allScripture=document.createElement('a');allScripture.className='all-scripture-search';allScripture.hidden=true;allScripture.textContent='이 성경 구절을 전체 문헌에서 찾기';form.after(allScripture);
+  const searchAll=document.createElement('a');
+  searchAll.className='topic-search-all';searchAll.textContent='전체 문헌에서 검색';
+  empty.querySelector('p').after(searchAll);
   const mobile = document.querySelector('.topic-mobile-categories');
   const links = [...document.querySelectorAll('[data-topic-group]')];
   const sections = [...document.querySelectorAll('.topic-section')];
@@ -240,7 +243,9 @@ function initTopics() {
       : `${count}개 주제${terms.length ? ' 검색됨' : ''}`;
     empty.querySelector('h2').textContent=scripture?'이 구절과 연결된 주제가 없습니다':'찾는 주제가 없습니다';
     empty.querySelector('p').textContent=scripture?'주제에 연결된 본문의 성경 참조를 찾습니다. 다른 구절을 입력하거나 분류를 바꿔 보세요.':'다른 검색어를 입력하거나 분류를 바꿔 보세요.';
-    document.querySelector('#topic-reset').textContent=scripture && group!=='all'?'전체 주제에서 같은 구절 찾기':'전체 주제 보기';
+    document.querySelector('#topic-reset').textContent=group!=='all'&&terms.length?'모든 분류에서 찾기':'전체 주제 보기';
+    searchAll.hidden=!!scripture||!terms.length||count>0;
+    if(!searchAll.hidden)searchAll.href=searchURL(location.href,{query:input.value,mode:'ko'}).href;
     empty.hidden = count > 0; clear.hidden = !input.value;
     for(const a of document.querySelectorAll('.site-header nav a,.browse-switch a'))if(new URL(a.href).pathname.endsWith('/topics.html'))a.href=location.href;
   }
@@ -405,7 +410,7 @@ function initTopics() {
   input.addEventListener('input',event=>{if(!event.isComposing)search();});input.addEventListener('compositionend',search);
   input.addEventListener('keydown',event=>{if(event.key==='Escape'){input.value='';search();}});
   clear.addEventListener('click',()=>{input.value='';search();input.focus();});
-  document.querySelector('#topic-reset').addEventListener('click',()=>{savePosition();const keep=parseScriptureQuery(input.value)&&group!=='all';group='all';if(!keep)input.value='';for(const e of entries)stopReading(e);persist(null,null,true);render();input.focus();});
+  document.querySelector('#topic-reset').addEventListener('click',()=>{savePosition();const keep=group!=='all';group='all';if(!keep)input.value='';for(const e of entries)stopReading(e);persist(null,null,true);render();input.focus();});
   for(const link of links)link.addEventListener('click',event=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
     event.preventDefault();group=link.dataset.topicGroup;mobile.open=false;

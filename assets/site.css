@@ -124,6 +124,12 @@ input[type="checkbox"], input[type="radio"] { margin: 0; }
   .brand { min-height: 48px; display: inline-flex; align-items: center; }
   .guide-context nav a, .passage-source-content a { min-height: 48px; }
 }
+@media (max-width: 374px) {
+  .header-inner { padding-inline: 16px; gap: 8px; }
+  .header-inner nav { gap: 0; }
+  .header-inner nav a { min-width: 40px; }
+  .brand { font-size: 16px; }
+}
 
 /* 2026-10-12 화면 개편: 링크는 먹색으로 두고 문장 속 링크만 밑줄로 구별한다. */
 .prose a, .reader-notes p a, .passage-source-content p a, .topic-description a, .site-footer p a { text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 1px; }

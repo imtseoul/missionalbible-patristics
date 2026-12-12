@@ -44,6 +44,14 @@
 .search-jump { min-height: 32px; padding: 0; background: transparent; color: var(--ink); font-size: 14px; text-decoration: underline; text-decoration-color: #c8c8c8; text-underline-offset: .22em; }
 .search-jump:hover { background: transparent; text-decoration-color: var(--accent); }
 .search-status:focus { outline: none; }
+.search-status:empty { margin: 0; }
+.search-examples { margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.search-examples h2 { grid-column: 1 / -1; padding-bottom: 8px; font-size: 18px; border-bottom: 1px solid var(--ink); }
+.search-examples a { min-height: 56px; display: grid; align-items: center; grid-template-columns: 80px 1fr auto; gap: 8px; border-bottom: 1px solid var(--line); font-weight: 600; }
+.search-examples a span { color: var(--muted); font-size: 14px; font-weight: 400; }
+.search-examples a::after, .search-open::after { content: ''; width: 8px; height: 8px; border-right: 1.5px solid currentColor; border-top: 1.5px solid currentColor; transform: rotate(45deg); margin-right: 4px; }
+.search-examples a::after { color: var(--muted); }
+.search-examples a:hover::after { color: var(--accent); }
 .search-cancel { margin-top: 8px; min-height: 40px; color: var(--ink); background: #fff; border: 1px solid var(--line); font-size: 14px; }
 .search-cancel:hover { background: var(--wash); }
 
@@ -88,12 +96,15 @@
 .search-group-author { color: var(--muted); font-size: 14px; font-weight: 400; }
 .search-work-count { margin-left: auto; color: var(--muted); font-size: 12px; font-weight: 400; font-variant-numeric: tabular-nums; }
 .search-passages-list { list-style: none; margin: 0; padding: 0; }
-.search-passages-list h4 { margin: 16px 0; }
+.search-passages-list h4 { margin: 0 0 8px; }
 .search-passages-list > li { padding: 16px 0 16px; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--site-header-height) + 24px); }
 .search-passages-list > li:last-child { border-bottom: 0; }
 .search-passages-list > li.is-returned { box-shadow: inset 2px 0 0 var(--accent); padding-left: 16px; }
 .search-passages-list h4 { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.search-passages-list h4 a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); }
+.search-passages-list h4 a { display: inline-flex; align-items: center; gap: 16px; min-height: 40px; color: var(--ink); }
+.search-open { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 400; white-space: nowrap; }
+.search-open::after { width: 6px; height: 6px; }
+.search-passages-list h4 a:hover .search-open { color: var(--accent); }
 .search-excerpt { max-width: 68ch; margin-top: 2px; font: 16px/1.75 'AppleMyungjo', 'Nanum Myeongjo', 'Batang', serif; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; }
 .search-excerpt[lang="grc"], .search-excerpt[lang="la"], .evidence-original { font: 16px/1.75 Georgia, 'Times New Roman', serif; word-break: normal; }
 .search-results mark { background: #f6e1de; color: var(--ink); padding: 0 1px; }
@@ -124,10 +135,13 @@
 .search-facet-label small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
 .search-facets .count { flex: none; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
-.search-main .site-footer { margin-top: 56px; }
+.search-main .site-footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
+.search-main .site-footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.search-main .site-footer a { display: inline-flex; align-items: center; min-height: 40px; color: var(--muted); }
 .search-main .site-footer nav + nav { margin-top: 4px; }
 
 @media (max-width: 1000px) {
+  .search-examples { grid-template-columns: 1fr; }
   .search-layout { padding: 32px 32px; grid-template-columns: 184px minmax(0, 1fr); gap: 32px; }
   .search-results-head { grid-template-columns: minmax(0, 1fr); }
   .search-results-tools { grid-column: 1; grid-row: auto; justify-content: space-between; margin-top: 8px; }
@@ -144,11 +158,22 @@
   .search-facet-select:not([hidden]) { display: grid; grid-column: 1; gap: 4px; margin-top: 8px; font-size: 14px; color: #444444; }
   .search-facet-select select { width: 100%; font-size: 16px; }
   .search-results-tools { gap: 8px; }
-  .search-pagination select { min-width: 128px; font-size: 16px; }
+  .search-pagination { width: 100%; justify-content: space-between; }
+  .search-pagination select { min-width: 0; width: auto; max-width: 100%; font-size: 16px; }
+  .search-pagination button { flex-shrink: 0; }
+  .search-main .site-footer nav { gap: 0 16px; }
+  .search-examples { margin-top: 24px; }
+  .search-result-actions > button, .search-information-link { min-height: 40px; font-size: 14px; }
   .search-excerpt { font-size: 16px; }
   .search-work-count { margin-left: 0; flex-basis: 100%; }
   .search-topics li { grid-template-columns: minmax(0, 1fr); }
   .search-topics .search-topic-summary { display: none; }
+}
+@media (max-width: 374px) {
+  .search-layout { padding-inline: 16px; }
+  .search-field input { padding-inline: 40px 8px; }
+  .search-field svg { left: 8px; }
+  .search-pagination button { padding-inline: 8px; }
 }
 @media print {
   .site-header, .search-sidebar, #search-form, .search-results-tools, .search-pagination, .search-result-actions { display: none; }

@@ -1,4 +1,4 @@
-import {searchReturnURL,searchState,textMatches} from './archive-search-core.mjs?v=d02e3b53d14b';
+import {searchReturnURL,searchState,textMatches} from './archive-search-core.mjs?v=dc79bd103d00';
 import {matchRanges} from './text-matches.mjs?v=149147752b85';
 
 export function selectedTextGroups(nodes,language='') {
@@ -49,6 +49,7 @@ export function installReaderSearch() {
   if(!tools||!/^\/works\//.test(location.pathname)||document.querySelector('.reader-search-controls'))return;
   const back=searchReturnURL(location.href);if(!back)return;
   installSearchReturn(tools);
+  if(back.hash.startsWith('#result-work-'))return;
   const state=searchState(back.href);if(state.mode==='scripture'||!state.query.trim())return;
   const selector=state.mode==='notes'?'.reader-notes li[id] > p':state.mode==='ko'?'article.passage .translation':'article.passage .original';
   const matches=[];
