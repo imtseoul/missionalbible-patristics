@@ -1,10 +1,10 @@
-import index from './archive-search-index.mjs?v=1e602ed25a3e';
+import index from './archive-search-index.mjs?v=c7eb7131315a';
 import {parseScriptureQuery,scriptureIntersects} from './scripture-search.mjs?v=d3a6eee04e2e';
 import {passageSearchText,textMatches,workReference,referenceMatches} from './archive-search-core.mjs?v=dc79bd103d00';
 const works=new Map(index.works.map(work=>[work.id,work]));
 const loaded=new Map(),attempts=new Map();
 let scripture,scriptureAttempts=0;
-const scriptureModule='./archive-scripture.mjs?v=b2968be2bdf3';
+const scriptureModule='./archive-scripture.mjs?v=40aac57bd040';
 async function loadWork(work) {
   if(!loaded.has(work.id)) {
     const attempt=attempts.get(work.id)||0;

@@ -1,0 +1,42 @@
+아리우스와 그 추종자들에 대한 칙령
+콘스탄티누스 1세
+
+자료 판본: alpha-0.45
+수록 범위: PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 39, 1-2절 전문.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.45/constantine-arius-edict/index.html
+원자료 SHA-256: 22045e8a9d55fa062133ba0c36fdd50284f06ab7cc2ff274bb3eec3cd110e1be
+
+형식: 한국어
+
+§1
+승리자 콘스탄티누스 막시무스 아우구스투스가 감독들과 백성들에게 보냅니다. 아리우스가 악하고 불경한 자들을 본받았으니 그들과 같은 불명예를 짊어지는 것이 마땅합니다. 하나님을 경외하는 이들의 원수 포르피리오스는 우리 신앙을 공격하는 불법적인 글들을 써서 그에 합당한 대가를 치렀습니다. 그는 두고두고 사람들의 비난을 사고 악명을 얻었으며 그의 불경한 저술들은 사라졌습니다. 이와 같이 이제 아리우스와 그에게 동조하는 자들을 포르피리오스파라고 부르기로 했습니다. 그들이 행실을 본뜬 자들의 이름까지 갖게 하려는 것입니다.
+
+번역 주석
+1. 발령 시기를 두고 우타 하일은 니케아 공의회 직후인 325년 말로, 한스게오르크 오피츠는 333년으로 본다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.45/constantine-arius-edict/index.html#p-1
+
+§2
+이에 더하여 아리우스가 쓴 글은 무엇이든 발견되는 대로 불에 넘기도록 합니다. 그의 가르침에 담긴 해악이 사라질 뿐 아니라 그를 기억하게 할 흔적도 전혀 남지 않게 하려는 것입니다. 한 가지를 미리 경고합니다. 누구든 아리우스가 쓴 글을 즉시 내놓아 불태우지 않고 숨긴 사실이 발각되면 사형에 처할 것입니다. 이 죄가 입증되는 즉시 그는 목숨을 잃는 형벌을 받게 될 것입니다. (이하 다른 필체로) 사랑하는 형제들이여, 하나님께서 여러분을 지켜 주실 것입니다.
+
+번역 주석
+1. 사형을 예고한 문장 다음에 필체가 달라졌다는 표시가 있고, 그 뒤에 황제의 끝인사가 이어진다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.45/constantine-arius-edict/index.html#p-2
+
+출처·이용 조건
+
+Codex 한국어 번역·메모
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+한국어 번역·메모에 보유 가능한 권리
+
+Athanasius Alexandrinus, De decretis Nicaenae synodi. Hans-Georg Opitz (ed.), Athanasius Werke II (1935). Annette von Stockhausen, TEI encoding, Patristic Text Archive (2022).
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+PTA 그리스어 전자본문 39.1-39.2. 절 구분과 편집 표지를 보존하고 표제와 본문을 구별했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

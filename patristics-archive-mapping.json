@@ -8,10 +8,20 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.44/tertullian-resurrection/passages.json"
+    "releases/alpha-0.45/alexander-clergy-letter/passages.json",
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.json",
+    "releases/alpha-0.45/constantine-arius-edict/passages.json",
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.json",
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.json",
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.44/tertullian-resurrection/passages.jsonl"
+    "releases/alpha-0.45/alexander-clergy-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-arius-edict/passages.jsonl",
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.jsonl",
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -906,6 +916,18 @@
     "releases/alpha-0.43/tertullian-prayer/passages.jsonl",
     "releases/alpha-0.44/tertullian-resurrection/passages.json",
     "releases/alpha-0.44/tertullian-resurrection/passages.jsonl",
+    "releases/alpha-0.45/alexander-clergy-letter/passages.json",
+    "releases/alpha-0.45/alexander-clergy-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.json",
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-arius-edict/passages.json",
+    "releases/alpha-0.45/constantine-arius-edict/passages.jsonl",
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.json",
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.jsonl",
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.json",
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.jsonl",
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.json",
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.jsonl",
     "releases/alpha-0.5/clement-1-corinthians/passages.json",
     "releases/alpha-0.5/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.5/didache/passages.jsonl",
@@ -5436,6 +5458,66 @@
       "sha256": "cdbfbd455f5a4859b53faebada603a037febe1267c9f543b51c89fed21d0df87",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/584038e23064cfff218258ca57519c2dbcc5c149/releases/alpha-0.44/tertullian-resurrection/passages.jsonl"
     },
+    "releases/alpha-0.45/alexander-clergy-letter/passages.json": {
+      "git_blob": "704c25caeda800885e82964f779beaf158d74359",
+      "sha256": "836b8d429572dc511ea98d2d6d56b9cd98233ee76271520b19b12d5c67a0f439",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/alexander-clergy-letter/passages.json"
+    },
+    "releases/alpha-0.45/alexander-clergy-letter/passages.jsonl": {
+      "git_blob": "b6e30e63fafb6831c5d215830d8c6e19d50ca874",
+      "sha256": "85eeda6bc5575d28a04254fe5c3699d632157487b0ff63c597e9117b87a73f19",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/alexander-clergy-letter/passages.jsonl"
+    },
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.json": {
+      "git_blob": "1dd9c344caf7f0fb1abd0c80f15dd70fb7b376e5",
+      "sha256": "1574762cf1e9fdaf31bc2494347e5c3b63d0b21143de66fe1b94d328f96ce637",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-alexandria-letter/passages.json"
+    },
+    "releases/alpha-0.45/constantine-alexandria-letter/passages.jsonl": {
+      "git_blob": "927770f7f384a782e2548e7b7bb358c44814594b",
+      "sha256": "7fed36751729c99f36fbf0f7b542c09bf174c6f25b55dd0db87df6b720a75f7b",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-alexandria-letter/passages.jsonl"
+    },
+    "releases/alpha-0.45/constantine-arius-edict/passages.json": {
+      "git_blob": "822712eab3b39e84973c5e4aa46ba43a4b11255e",
+      "sha256": "22045e8a9d55fa062133ba0c36fdd50284f06ab7cc2ff274bb3eec3cd110e1be",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-arius-edict/passages.json"
+    },
+    "releases/alpha-0.45/constantine-arius-edict/passages.jsonl": {
+      "git_blob": "68421a54c211fe5f1e26c7aa6787d8e52c6f89cb",
+      "sha256": "36c58d6c7fce200b7a640252c7578778fc01ee2fe48832f155f297213542b832",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-arius-edict/passages.jsonl"
+    },
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.json": {
+      "git_blob": "53360587de0b02cb99fa36e5c178a4027cd0f1eb",
+      "sha256": "537a452795d1004b893632c0a5c690388e902a4555fad1c6717deb18e6d3bffb",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-nicomedia-letter/passages.json"
+    },
+    "releases/alpha-0.45/constantine-nicomedia-letter/passages.jsonl": {
+      "git_blob": "35270c2fd63b266514ca1944f7c07cd9be91343a",
+      "sha256": "6294ee66b6bef7d4aa7cc5d913be3c9a99b121e5cc2b5b5128353067b6d7ad79",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-nicomedia-letter/passages.jsonl"
+    },
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.json": {
+      "git_blob": "b4779cebb97fb38942f14e190422037186a0e99f",
+      "sha256": "105c0cb1bc3d6468f91de26d986134701a3c0cb6154a5f90226c8dc7d1015820",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-theodotus-letter/passages.json"
+    },
+    "releases/alpha-0.45/constantine-theodotus-letter/passages.jsonl": {
+      "git_blob": "4956ecd4825b26a209fa49019b28480c0797f8ae",
+      "sha256": "fd9c8589148c7967afdff721247d4c9c1807a44b3b83c48a1ab078c46feaeda9",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/constantine-theodotus-letter/passages.jsonl"
+    },
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.json": {
+      "git_blob": "72b5de8d7a6acfe899ac2c0de4f69468759dda8d",
+      "sha256": "f157901bafd7c8d0261acea67aeb4e57f4bc9671c5be870ed0678534b1919990",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/nicaea-egypt-letter/passages.json"
+    },
+    "releases/alpha-0.45/nicaea-egypt-letter/passages.jsonl": {
+      "git_blob": "15d0f308c66357b5b4bbc3e86c0a0e070e30e5f2",
+      "sha256": "9c04a5c4cc8bea88964a52b394a0aa6a31a4ab5d39ef20189afebc586958fe78",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/releases/alpha-0.45/nicaea-egypt-letter/passages.jsonl"
+    },
     "releases/alpha-0.5/clement-1-corinthians/passages.json": {
       "git_blob": "b2706770f5ee44f5009ad107de3180c8fabdc6fb",
       "sha256": "47f230a0ffbc02167b2a48e73e3deee6ff3351a3ebe7b563d605732bc2f23d6d",
@@ -5783,7 +5865,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.44",
+  "latest_release": "alpha-0.45",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/584038e23064cfff218258ca57519c2dbcc5c149/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/80a25a954d30684ba961345fefa68cd2535a4146/"
 }
