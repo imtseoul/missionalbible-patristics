@@ -1,0 +1,42 @@
+서신 54번 · 에우세비우스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.65
+수록 범위: 미뉴판 54번, CSEL 정규 서신 26번. 1-2절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-54/index.html
+원자료 SHA-256: 2c8a8e9136aa4ebc9594daaf7ad0b53c7ff8fdc1cd1b95fb392ff68e47567981
+
+형식: 한국어
+
+§1
+암브로시우스가 에우세비우스에게. 항구 공사 때문에 장관의 눈 밖에 났던 그 관청의 하급 관리가 이제 무사히 항구 안에서 배를 몰고 있습니다. 그는 참으로 때맞춰 왔습니다. 그대의 편지를 받자마자 내가 장관을 만나 그를 위해 부탁했습니다. 장관은 곧바로 용서하고 그의 재산을 몰수하라고 불러 써 놓은 문서를 거두어들이게 했습니다. 그가 조금만 늦게 왔어도 항구를 복구하는 일이 얼마나 풀기 어려운 난제인지 누구보다 절실히 입증했을 것입니다. 그대가 키잡이가 되어 주지 않았더라면 그는 바로 그 항구에서 난파하여 몸뚱이 하나만 겨우 건져 나올 수밖에 없었을 테니까요.
+
+번역 주석
+1. 항구 공사와 난파, 키잡이라는 표현을 연결해 에우세비우스의 도움을 말한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-54/index.html#p-1
+
+§2
+어린 파우스티누스는 기침으로 고생하다가 치료를 받으러 거룩한 누님께 왔습니다. 그것도 제 발로 왔습니다. 여기서 자기 배를 더 잘 돌봐 준다는 것을 경험으로 알기 때문입니다. 나까지도 의사인 줄 알고 점심을 기다립니다. 그래서 여기서는 하루 두 번씩 치료를 받아 몸이 아주 좋아지기 시작했습니다. 그런데 다들 아이를 너무 사랑한 나머지 먹는 것을 줄이게 하려고 애쓰는 바람에 도리어 뱃속에서 기침이 더 세게 올라오기 시작했습니다. 제 약을 다시 먹지 않으면 앞으로도 고생할 것입니다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+번역 주석
+1. 다음 편지인 구판 55번에도 어린 파우스티누스가 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-54/index.html#p-2
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 54. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1217. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167416.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

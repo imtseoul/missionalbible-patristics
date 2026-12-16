@@ -1,0 +1,77 @@
+서신 53번 · 테오도시우스 황제에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.65
+수록 범위: 미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html
+원자료 SHA-256: f57a2a08ca31d42deb245d1878e9a40dee396c40b1452f91943925c533b80a42
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 테오도시우스 황제 폐하께 올립니다. 자비로우신 폐하의 말씀이 제 침묵을 깨뜨렸습니다. 이토록 슬픈 일을 당하여 할 수만 있다면 저 자신을 감추는 것보다 더 좋은 길이 없다고 마음먹고 있었습니다. 그러나 어디 외딴곳에 숨어 사제직을 떠날 수도 없어 침묵으로나마 제 안에 숨어 있었습니다.
+
+AMBROSIUS THEODOSIO imperatori. Silentium meum rupit sermo clementiae tuae; nihil enim in tam tristibus rebus melius facere in animum induxeram, quam si fieri posset, me ipsum abdere. Sed quia in secessu aliquo delitescere et sacerdotio exire non poteram, vel silentio intra me latebam.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-1
+
+§2
+고백하건대 저는 참으로 쓰라린 슬픔을 겪고 있습니다. 발렌티니아누스 아우구스투스가 아직 젊은 나이에 세상을 떠났기 때문만은 아닙니다. 그분은 믿음의 가르침과 폐하의 훈도를 받아 우리 하나님께 그토록 깊은 경건을 갖게 되고 제게도 그토록 깊은 애정을 쏟으셨습니다. 전에는 저를 박해하셨는데 이제는 사랑하셨고 전에는 적이라고 물리치셨는데 이제는 아버지처럼 여기셨습니다. 제가 이 말을 꺼낸 것은 옛날에 당한 모욕을 떠올리려는 것이 아니라 그분이 돌아서셨음을 증언하려는 것입니다. 예전 행동은 남의 뜻에서 나왔지만 나중 행동은 그분 자신의 뜻이었습니다. 그분은 폐하께서 심어 주신 가르침을 굳게 간직하여 어머니의 설득까지 물리치셨습니다. 제 보살핌을 받으며 자랐다고 자랑하셨고 자기를 살뜰히 돌보는 아버지처럼 저를 그리워하셨습니다. 누군가 제가 곧 도착한다고 거짓 소식을 알렸을 때는 초조하게 저를 기다리셨습니다. 온 백성이 슬퍼하게 된 바로 그 무렵에도 갈리아에 주님의 거룩하고 지체 높은 사제들이 계셨건만 저에게 세례의 성사를 받아 신앙에 입문하고 싶다며 편지를 써야겠다고 생각하셨습니다. 꼭 합리적인 선택은 아니었을지라도 저를 향한 그분의 정성이 얼마나 사랑스러운지 알 수 있었습니다.
+
+Doleo enim, fateor, dolore acerbo, non solum quod immatura aetate Valentinianus augustus decesserit, sed etiam quod informatus fide, ac tuis institutis tantam devotionem erga Deum nostrum induerat, atque tanto in me incubuerat affectu, ut quem ante persequebatur, nunc diligeret: quem ante ut adversarium repellebat, nunc ut parentem putaret. Quod ego non pro recordatione injuriae veteris exprompsi, sed pro testimonio conversionis. Illud enim alienum, hoc suum, quod a te infusum sibi ita tenuit, ut matris persuasionem excluderet. Ille se a me nutritum praeferebat; ille ut sedulum patrem desiderabat, ille simulato a quibusdam adventus mei nuntio, impatienter praestolabatur. Quin etiam illis ipsis publici doloris diebus, cum sanctos et summos sacerdotes Domini intra Gallias haberet; ut a me tamen sacramentis baptismatis initiaretur, scribendum arbitratus est: quod etsi non rationabiliter, amabiliter tamen erga me suum studium testificatus est.
+
+번역 주석
+1. 발렌티니아누스 2세는 392년에 죽었다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-2
+
+§3
+그러니 제가 어떻게 영혼 깊이 그분을 그리워하지 않겠으며 마음과 정신 깊숙이 그분을 품지 않겠습니까? 그분이 제게 죽었다고 여기겠습니까? 오히려 누구보다 제게 그분의 죽음이 뼈아픕니다. 그분이 제게 그토록 마음을 돌리시고 자신을 바로잡아 나이보다 훨씬 성숙한 품성을 갖추셨으니 제가 주님께 얼마나 감사드렸겠습니까! 그분에게 제국을 돌려주셨을 뿐 아니라 그보다 더 큰 일로 폐하의 믿음과 경건을 본받도록 가르쳐 주셨으니 자비로우신 폐하께 제가 얼마나 감사드렸겠습니까! 한창나이에 그토록 바라시던 성사의 은혜를 받기도 전에 갑자기 돌아가셨는데 제가 어찌 슬퍼하지 않겠습니까? 폐하께서도 제 슬픔이 얼마나 큰지 친히 증언해 주셔서 제 마음이 위로를 얻었습니다. 황제 폐하, 제 애정이 어떠했는지 판단해 주실 분도 제 마음을 헤아려 말씀해 주실 분도 폐하이십니다.
+
+Hunc ergo non intimo anhelem spiritu, secretisque mentis atque animi visceribus amplectar? Hunc mihi mortuum putem? Immo mihi magis mortuum. Quas ego Domino deferebam gratias, quod ita in me conversus esset, quod ita emendatus, quasi senioris cujusdam aetatis mores induisset: quas clementiae tuae, quod eum non solum regno reddidisses; sed etiam, quod est amplius, instituisses fidei et pietatis tuae disciplinis? Hunc ergo non doleam, aevi integrum, antequam sacramentorum quae desideravit, adipisceretur gratiam, repentina obisse morte? Refrigerasti animum, quod etiam ipse dignatus es ferre testimonium meo dolori. Te, Imperator, arbitrum teneo affectus mei, te meae mentis interpretem.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-3
+
+§4
+슬퍼하며 울 시간은 나중에도 얼마든지 있을 것입니다. 이제는 장례 문제를 말씀드리겠습니다. 자비로우신 폐하께서 이곳에서 장례를 마련하라고 써 보내셨기 때문입니다. 그분이 세례에 참여하지 못한 채 떠나셨는지에 대해 제가 아는 바는 지금 말씀을 아꼈습니다. 이곳에 무척 아름답고 이런 용도에 아주 알맞은 큰 수조가 하나 있습니다. 자줏빛 반암으로 만든 것입니다. 디오클레티아누스와 함께 다스렸던 막시미아누스도 이렇게 묻혔습니다. 황제의 유해를 모시고 덮을 뚜껑을 입힐 값비싼 반암 판들도 있습니다.
+
+Sed flendi tempora alias non deerunt: nunc de sepultura ejus, quoniam scripsit clementia tua ita hic procurandam. Si exsors recessit baptismatis, quid cognoverim, nunc repressi. Est hic porphyreticum labrum pulcherrimum, et in usus hujusmodi aptissimum; nam et Maximianus Diocletiani socius ita humatus est. Sunt tabulae porphyreticae pretiosissimae, quibus vestiatur operculum, quo regales exuviae claudantur.
+
+번역 주석
+1. 라틴어 labrum은 큰 대야나 수조를 뜻한다. 여기서는 유해를 안치할 용기다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-4
+
+§5
+준비는 이처럼 해 두었으나 자비로우신 폐하의 회신을 기다리고 있었습니다. 회신을 받고 나서야 폐하의 거룩한 따님들 곧 폐하께서 아들로 여기신 발렌티니아누스의 누이들이 기운을 되찾았습니다. 그분들은 몹시 괴로워하며 몸을 돌보지 않으셨습니다. 오랫동안 아무 편지도 오지 않아 더욱 마음을 졸이셨습니다. 그래서 이번 회신으로 적잖은 위로를 받으셨지만 유해를 매장하지 못한 동안에는 자신들을 조금도 아끼지 않으십니다. 날마다 친형제의 장례를 치르는 심정이신 모양입니다. 실제로도 언제나 많은 눈물을 흘리며 깊이 슬퍼하시지만 그곳에 다녀오실 때마다 얼굴에 핏기가 하나도 없습니다. 그러므로 여름 더위에 유해가 완전히 부패하기 전에 장례를 서두르는 것이 그분들을 위해서도, 사랑하는 이의 유해를 위해서도 좋겠습니다. 지난 더위도 겨우 넘겼기 때문입니다.
+
+Hoc fuerat praeparatum, sed exspectabatur rescriptum clementiae tuae: cujus perceptione recreatae sunt sanctae filiae tuae, filii tui Valentiniani sorores, quae se gravibus afficiunt modis; et amplius exagitabantur, quod diu nihil scriberetur sibi. Unde iis non parum accessit solatii, sed dum inhumatae sunt reliquiae, nequaquam sibi parcunt; videntur enim sibi germani sui quotidianum funus tenere. Et re vera cum sine fletu magno ac sine dolore gravi numquam sint; tamen quotiescumque eo accedunt, exsangues revertuntur. Et ipsis igitur consuletur, et charissimis exuviis, si acceleretur sepultura, ne aestivo penitus solvantur calore; vix enim superiorem aestatem transegimus.
+
+번역 주석
+1. 황제와 그 자매들을 테오도시우스의 자녀로 부르는 표현이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-5
+
+§6
+폐하의 명을 지키며 그 일을 주님께 맡겨 드립니다. 폐하께서 주님의 종들을 사랑하시니 주님께서도 폐하를 사랑하시기를 바랍니다.
+
+Mandatum tuum servo et commendo Domino. Diligat te Dominus, quia tu Domini servos diligis.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-6
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 53. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1215-1217. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167416.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

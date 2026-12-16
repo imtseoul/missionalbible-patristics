@@ -136,6 +136,14 @@
 - [서신 47번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-47/): 암브로시우스가 사비누스에게 읽기 쉬운 사본을 보내며 밤에 남에게 받아쓰게 하지 않고 직접 쓰는 이유를 설명합니다. 미뉴판 47번, CSEL 정규 서신 37번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 48번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-48/): 암브로시우스는 사비누스에게 책을 내기 전에 오해할 만한 표현을 표시해 달라고 청하고 자신이 고백하는 신앙을 밝힙니다. 미뉴판 48번, CSEL 정규 서신 32번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 49번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-49/): 암브로시우스는 사비누스에게 혼자 성경을 읽을 때 낙원을 거니시는 하나님을 어떻게 만나는지 이야기합니다. 미뉴판 49번, CSEL 정규 서신 33번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 50번 · 크로마티우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-50/): 암브로시우스는 민수기에서 발람에게 길을 떠나지 말라고 하신 하나님이 나중에 가라고 하신 까닭을 풀이합니다. 미뉴판 50번, CSEL 정규 서신 28번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 51번 · 테오도시우스 황제에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-51/): 암브로시우스는 데살로니가에서 무고한 이들이 죽은 뒤 황제의 행차를 피한 이유를 설명하고 테오도시우스에게 회개를 촉구합니다. 미뉴판 51번, CSEL 별집 11번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 52번 · 티티아누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-52/): 암브로시우스는 재판을 맡을 관리가 다른 지역으로 옮겨 간 뒤 티티아누스에게 가족 사이의 분쟁을 합의로 매듭지으라고 권합니다. 미뉴판 52번, CSEL 정규 서신 45번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 53번 · 테오도시우스 황제에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-53/): 암브로시우스는 발렌티니아누스 2세가 죽기 전 세례를 부탁했던 일을 회고하며 테오도시우스 황제에게 장례를 서둘러 달라고 청합니다. 미뉴판 53번, CSEL 정규 서신 25번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 54번 · 에우세비우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-54/): 암브로시우스는 항구 공사 때문에 문책받은 관리가 용서받은 소식과 어린 파우스티누스가 기침으로 고생하는 사정을 적습니다. 미뉴판 54번, CSEL 정규 서신 26번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 55번 · 에우세비우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-55/): 암브로시우스는 두 집안의 동명이인들을 노아와 그 아들들에 견주며 에우세비우스에게 문안합니다. 미뉴판 55번, CSEL 정규 서신 38번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 56번 · 테오필루스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-56/): 암브로시우스는 알렉산드리아의 테오필루스에게 안디옥의 에바그리우스와 플라비아누스 사이의 분쟁을 심리해 달라고 청합니다. 미뉴판 56번, CSEL 정규 서신 70번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [보노수스 사건에 관한 서신](https://patristics.missionalbible.org/works/bonosus-letter/): 이 편지는 카푸아 공의회가 보노수스 사건의 판결을 누구에게 맡겼는지 밝히고 마리아의 자녀들에 관한 보노수스의 견해를 비판합니다. 구판 56a, CSEL 71번. 저자 미상 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 
 ## 한국어 전문 TXT
 
@@ -263,6 +271,14 @@
 - [서신 47번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-47/text-ko-alpha-0.64-v1.txt): alpha-0.64
 - [서신 48번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-48/text-ko-alpha-0.64-v1.txt): alpha-0.64
 - [서신 49번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-49/text-ko-alpha-0.64-v1.txt): alpha-0.64
+- [서신 50번 · 크로마티우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-50/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 51번 · 테오도시우스 황제에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-51/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 52번 · 티티아누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-52/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 53번 · 테오도시우스 황제에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-53/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 54번 · 에우세비우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-54/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 55번 · 에우세비우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-55/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [서신 56번 · 테오필루스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-56/text-ko-alpha-0.65-v1.txt): alpha-0.65
+- [보노수스 사건에 관한 서신 TXT](https://patristics.missionalbible.org/works/bonosus-letter/text-ko-alpha-0.65-v1.txt): alpha-0.65
 
 ## 한국어·원어 전문 TXT
 
@@ -390,3 +406,11 @@
 - [서신 47번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-47/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
 - [서신 48번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-48/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
 - [서신 49번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-49/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
+- [서신 50번 · 크로마티우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-50/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 51번 · 테오도시우스 황제에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-51/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 52번 · 티티아누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-52/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 53번 · 테오도시우스 황제에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-53/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 54번 · 에우세비우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-54/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 55번 · 에우세비우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-55/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [서신 56번 · 테오필루스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-56/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
+- [보노수스 사건에 관한 서신 한국어·원어 TXT](https://patristics.missionalbible.org/works/bonosus-letter/text-bilingual-alpha-0.65-v1.txt): alpha-0.65
