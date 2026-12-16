@@ -1,0 +1,163 @@
+서신 76번 · 이레나이우스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.69
+수록 범위: 미뉴판 76번, CSEL 정규 서신 16번. 1-14절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html
+원자료 SHA-256: da67848edaae2b7a6fddcfacd7724136ba72f17e1b0ab2dabfa111117cffc214
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 이레나이우스에게 문안합니다. 그대는 에베소 사람들에게 보낸 편지의 요지를 마음에 깊이 새길 수 있게 해 달라고 부탁했습니다. 사도는 우리가 하나님 나라에 대한 희망을 버려서는 안 된다고 설득하려고 여러 갈래로 논증했습니다. 그 갈래들을 짚어 모으지 않으면 이 편지가 꽤 어렵게 느껴집니다.
+
+AMBROSIUS IRENAEO salutem. Poposcisti ut summam epistolae quae ad Ephesios scripta est, inculcaremus tibi, quae obscurior videtur, nisi ejus distinctiones colligas, quibus persuadendum putavit Apostolus de Dei regno nobis non desperandum.
+
+번역 주석
+1. 엡 1:5 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-1
+
+§2
+그래서 사도는 먼저 선한 사람들이 덕을 닦도록 가장 힘있게 북돋아 주는 것, 곧 상급에 대한 희망과 하늘에서 약속하신 유산을 내세웠습니다. 그리스도의 수난과 부활로 이 모든 것이 가까이 왔습니다.
+
+Proposuit itaque primum, quod bonis maximum solet esse ad studia virtutis incitamentum, praemiorum spem, et promissorum coelestium haereditatem, quae in passione Christi et resurrectione appropinquaverint.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-2
+
+§3
+이어서 그리스도를 통해 낙원으로 돌아갈 길이 다시 열렸고 그리스도의 몸에 참여함으로써 우리의 이 육신도 하늘 보좌의 영예를 받았다고 덧붙였습니다. 그대와 같은 육신이 그리스도의 육신 안에서 하늘나라에 잇닿아 있음을 안다면 그대도 올라갈 수 있을지 더는 의심하지 않을 것입니다. 그분의 피로 땅과 하늘에 있는 만물이 화해했습니다. 그분이 내려오신 것은 만물을 채우시려는 것이었습니다. 그분의 사도들과 예언자들과 사제들을 통해 모든 이가 굳세어지고 이방 민족들이 모여들었습니다. 우리 희망의 목표는 그분의 사랑입니다. 우리가 모든 면에서 그분 안에서 자라기 위해서입니다. 그분은 만물의 머리이시니 우리 모두가 저마다 일하는 분량에 따라 사랑으로 한 몸을 이루며 그분께 이르도록 자랍니다.
+
+Deinde subjecit non solum in paradisum reditum nobis reformatum esse per Christum: sed etiam coelestis solii honorem per consortium Christi corporis carni huic esse impertitum; ut de ascendendi possibilitate jam non dubites, qui consortia tua in carne Christi regno coelesti adhaerere cognoscas, per sanguinem ejus reconciliationem factam omnium, quae vel in terra, vel in coelo sunt (qui ideo descendit, ut impleret omnia), per ejus apostolos, prophetas, sacerdotes, confirmationem universorum, et congregationem gentium: finem autem spei nostrae charitatem ipsius, ut augeamur in ipso per omnia; quia ipse est caput universorum, ad quem omnes secundum mensuram operationis in unum corpus aedificatione charitatis assurgimus
+
+번역 주석
+1. 엡 4:10-16 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-3
+
+§4
+그러므로 지체들이 머리에 붙을 수 있다는 희망을 버려서는 안 됩니다. 우리는 처음부터 예수 그리스도를 통하여 그분 안에서 하나님의 자녀가 되도록 예정되어 있지 않습니까? 사도는 태초부터 예고하신 “사람이 아버지와 어머니를 떠나 아내와 결합하여 둘이 한 몸을 이룰 것이다”라는 말씀이 그리스도와 교회의 신비라고 밝혀 이 예정을 입증했습니다. 아담과 하와의 결합이 그리스도와 교회 안에서 큰 신비라면 하와가 남편의 뼈에서 나온 뼈요 살에서 나온 살이었듯이 우리도 그리스도의 몸을 이루는 지체로서 그분의 뼈에서 나온 뼈요 살에서 나온 살임이 확실합니다.
+
+Non ergo desperandum quod capiti suo membra adhaereant; praesertim cum in adoptionem filiorum Dei ab initio simus praedestinati per Jesum Christum in ipso: quam praedestinationem probavit, asserens illud quod ab initio praenuntiatum est, quia relinquet homo patrem et matrem, et adhaerebit uxori suae, et erunt ambo in carne una; sacramentum esse Christi et Ecclesiae. Si ergo Adae et Evae copula sacramentum magnum est in Christo et in Ecclesia, certum est quod sicut Eva os de ossibus viri fuit, et caro de carne ejus; et nos membra simus corporis Christi, os de ossibus, et caro de carne ejus.
+
+번역 주석
+1. 창 2:23-24 및 엡 5:30-32 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-4
+
+§5
+어느 편지도 이 편지만큼 하나님의 백성 가운데 많은 복을 울려 퍼지게 하지는 못했습니다. 하나님의 은혜를 풍성하게 증언하는 사도는 하나님께서 우리에게 복을 주셨다고 하면서 하늘에서 온갖 영적인 복을 다 주셨다고 밝혔습니다. 우리가 자녀가 되도록 미리 정하셨고 하나님의 아들 안에서 우리에게 은혜를 가득 베푸셔서 그 풍성함으로 영원한 뜻의 신비를 알게 하셨습니다. 나아가 때가 차 땅과 하늘에 있는 만물이 그리스도 안에서 평화를 이루었을 때 우리도 그분 안에서 제비를 뽑아 몫을 받았습니다. 율법에 속한 일과 은혜에 속한 일이 우리 안에서 이루어지게 하시려는 것입니다. 율법으로 보아도 우리는 청년의 나이 곧 흠 없는 삶을 살 때에 선택을 받은 셈입니다. 어린 시절의 방종도 노년의 쇠약함도 없습니다. 또 혈육을 상대로만 싸우지 않고 하늘에 있는 악한 영들의 온 군대와도 힘찬 덕으로 싸우는 법을 배웠습니다.
+
+Nulla autem epistola tantum benedictionis increpuit in plebe Dei, quantum ista, in qua non solum benedictos nos a Deo, sed in omni benedictione benedictos et spiritali et in coelestibus significavit divinae locuples gratiae testis, et praedestinatos nos in adoptionem filiorum, in Filio quoque Dei nos cumulatos gratia, abundasse ea ad cognoscendum mysterium aeternae voluntatis: tum praeterea in plenitudine temporum cum pacificarentur omnia in Christo, et quae in terra sunt, et quae in coelo, sorte nos in ipso constitutos; ut quae Legis sunt implerentur in nobis, et quae gratiae: cum etiam secundum Legem electi videremur in juventutis aetate, quae est vita immaculata, nihil habentes lasciviae puerilis, et senilis infirmitatis: docti quoque praelium non solum adversus carnem et sanguinem, sed etiam adversus omnem militiam spiritalis nequitiae, quae est in coelestibus, vividis gerere virtutibus.
+
+번역 주석
+1. 엡 1:3-11 및 엡 6:12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-5
+
+§6
+그들이 제비를 뽑아 원수에게서 빼앗은 땅을 차지했듯이 우리에게는 은혜의 제비가 떨어져 우리가 하나님의 소유가 되었습니다. 그분은 우리의 콩팥 곧 정결과 절제가 싹트는 곳을 소유하십니다. 이 제비가 무엇인지 알고 싶습니까? 맛디아에게 제비가 떨어져 열두 사도의 수를 채우게 된 일을 기억하십시오. 예언자 다윗도 “너희가 제비로 나눈 두 몫 사이에서 잠든다면”이라고 말합니다. 옛 계약과 새 계약의 몫 사이에 자리 잡아 양쪽에 기대어 쉬면 하늘나라의 평온에 들어가기 때문입니다. 슬로브핫의 딸들도 아버지의 유산 가운데 이 몫을 청했고 하나님께서는 그들의 청이 옳다고 판결하셨습니다. 다만 그들은 그림자 속에서 청했습니다. 살파라는 이름은 입의 그림자를 뜻합니다. 그러니 그들은 말의 그림자 속에서 청했고 아직 드러나지 않은 것을 말했습니다. 슬로브핫의 딸들이 말의 그림자 속에서 아버지의 유산을 청했다면 우리는 복음의 빛과 은혜의 계시 속에서 청합니다.
+
+Itaque sicut illis sortito obtigit captarum ex hoste terrarum possessio; ita nobis cecidit sors gratiae, ut simus possessio Dei, qui renes possidet nostros, id est, seminarium castitatis et temperantiae. Quaeris hanc sortem agnoscere? Recordare illam quae cecidit super Mathiam, ut in duodecimum apostolorum numerum subrogaretur. Sed etiam propheta David ait: Si dormiatis inter medias sortes; eo quod is qui medius inter veteris sortem et novi Testamenti est, recumbens in utroque, ad regni coelestis tranquillitatem adsciscitur. Hanc sortem filiae Salphae petebant haereditatis paternae, et earum petitio divino judicio probata est. Sed illae petebant in umbra; Salpha enim umbra oris significatur: in umbra ergo sermonis petebant, loquebantur quod non revelabatur. Paternae itaque haereditatis petitio Salphae filiabus in umbra sermonis erat; nobis autem est in Evangelii splendore, et revelatione gratiae.
+
+번역 주석
+1. 시 139:13 및 행 1:26, 시 68:13, 민 27:1-7 참조. 살파는 슬로브핫의 라틴어 이름이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-6
+
+§7
+그러므로 우리는 하나님의 소유가 되고 그분은 우리의 몫이 되시기를 바랍니다. 그분 안에는 그분의 영광과 유산이 풍성합니다. 만물을 창조하신 하나님 한 분 외에 누가 부유하겠습니까? 만민을 속량하신 그분은 자비가 더욱 풍성하십니다. 우리는 육신의 본성을 따라 진노의 자녀로서 쉽게 격분했지만 본성을 지으신 그분이 우리를 변화시켜 평화와 사랑의 자녀가 되게 하셨습니다. 본성을 창조하신 분 외에 누가 본성을 바꿀 수 있겠습니까? 그래서 죽은 우리를 일으키시고 그리스도 안에서 살리셔서 바로 그 주 예수 안에서 하늘에 앉히셨습니다.
+
+Simus itaque nos possessio Dei, et ille nobis portio, in quo sunt divitiae gloriae et haereditatis ejus. Quis enim dives, nisi solus Deus, qui omnia creavit? Sed multo magis dives misericordia, qui omnes redemit, et nos, secundum carnis naturam, irae filios et commotioni obnoxios mutavit quasi auctor naturae, ut simus filii pacis et charitatis. Quis enim naturam mutare potest, nisi qui creavit naturam? Itaque suscitavit mortuos, et vivificatos in Christo sedere fecit in coelestibus in ipso Domino Jesu.
+
+번역 주석
+1. 엡 2:4-6 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-7
+
+§8
+인간 중 누가 하나님의 그 자리에 앉을 특권을 누릴 자격을 얻었다는 뜻이 아닙니다. 아버지께서는 오직 아들에게만 “내 오른편에 앉아라”라고 말씀하셨습니다. 그리스도의 그 육신 안에서 온 인류의 육신이 같은 본성을 나누어 영예를 입은 것입니다. 성경에 그분이 우리의 육신을 입고 복종하셨다고 기록된 것은 우리와 한 육신을 지니시고 그 몸으로 죽기까지 순종하셨기 때문입니다. 그와 마찬가지로 우리도 그분의 육신 안에서 그분과 함께 하늘에 앉았습니다. 그러니 우리 스스로 앉은 것이 아니라 그리스도 안에서 그분과 함께 앉은 것입니다. 하나님의 오른편에 앉으신 분은 인자 한 분뿐입니다. “이제부터 너희는 인자가 하나님의 오른편에 앉아 있는 것을 볼 것이다”라고 친히 말씀하셨습니다. 우리의 행실로 죽었던 우리를 믿음으로 속량하시고 은혜로 구원하셔서 이토록 큰 자유를 선물하셨으니 그리스도 예수 안에서 그분의 은혜와 인자하심이 우리에게 넘쳐흘렀습니다. 이 선물 안에서 본성 자체도 다시 살아난 듯 새 창조의 은혜를 느꼈습니다. 지난날 우리는 대물림한 죄의 굴레 때문에 본래의 품위를 잃었으나 이제 그리스도 안에서 창조되어 선한 일을 하며 살아가게 되었습니다.
+
+Non quo quisquam hominum praerogativam sedendi meruerit in illa sede Dei, de qua Pater soli Filio dixit: Sede a dextris meis; sed quia in illa carne Christi, per consortium ejusdem naturae, caro omnis humani generis honorata est. Nam sicut ille in nostra carne subditus legitur, per unitatem carnis et obedientiam corporis, in quo fuit obediens usque ad mortem; sic et nos in illius carne consedimus in coelestibus. Non ergo sedimus, sed in Christo consedimus, qui solus sedet ad dexteram Dei Filius hominis, sicut ipse dixit: Amodo videbitis Filium hominis sedentem ad dexteram Dei. In eo enim abundavit gratia ejus et bonitas super nos in Christo Jesu, ut operibus mortuos, per fidem redemptos, salvatos gratia, tantae donaret libertatis munere, in quo velut resuscitata etiam ipsa natura, novae sensit creaturae gratiam: ut in bonis operibus ambulemus creati in Christo, qui ante obnoxiae haereditatis vitio degeneravimus.
+
+번역 주석
+1. 시 110:1 및 빌 2:8, 마 26:64 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-8
+
+§9
+전에 육신 안에 있던 적대감이 사라지자 하늘에서 만물이 평화를 이루었습니다. 사람들이 땅에서 천사들처럼 되고 이방인들과 이스라엘 사람들이 하나가 되며 한 사람 안에서도 새사람과 옛사람이 서로 화목하게 되었습니다. 불화의 장벽을 세워 둘을 갈라놓았던 담이 허물어졌기 때문입니다. 이 육신의 본성이 분노와 불화와 분열을 일으키고 율법은 유죄 판결을 받은 우리를 사슬에 묶어 두었습니다. 그리스도 예수께서는 죽음을 통해 육신의 오만과 방종을 억누르시고 여러 규정으로 이루어진 계명의 법을 폐하셨습니다. 안식일에 아무 일도 하지 않고 쉬는 관행과 육체의 할례에서 불필요한 부분을 없애시고 모든 사람에게 한 성령 안에서 아버지께 나아갈 길을 열어 주심으로써 영적인 율법의 가르침을 문자대로 해석할 수 없음을 밝히셨습니다. 부르심이 하나요 몸도 하나요 성령도 한 분이신데 어떻게 불화가 있을 수 있겠습니까?
+
+Etenim, sublatis inimicitiis quae erant ante in carne, pax facta est universitatis in coelo; ut essent homines sicut angeli in terra, ut essent gentes unum atque Israelitae, ut in homine uno et novus homo et vetus, sublato pariete maceriae, qui utrumque dissidioso obice dividebat, inter se convenirent. Nam cum hujus natura carnis, iram et discordias ac dissensiones excitavisset, Lex nos damnatorum nexuisset vinculis, Christus Jesus insolentiam atque intemperantiam carnis, mortificatione compressit, legem mandatorum in decretis evacuavit, in quibus ostendit non secundum litteram interpretanda legis spiritalis dogmata; cum et sabbati ignava otia, et corporalis superflua destrueret circumcisionis, atque omnibus accessum ad Patrem in uno reseraret spiritu. Quomodo enim potest discordia esse, ubi una vocatio, unum corpus, et unus spiritus est?
+
+번역 주석
+1. 엡 2:14-18 및 엡 4:4 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-9
+
+§10
+주 예수께서 내려오셔서 하신 일이 무엇입니까? 포로가 된 우리를 풀어 자유를 주시고 불신의 사슬에 묶였던 포로들을 당신의 포로로 삼아 지혜의 차꼬로 묶으신 일입니다. 성경에 기록된 대로 분별 있는 사람은 저마다 지혜의 차꼬에 발을 들여놓습니다. 그분은 내려오셨다가 만물을 채우시려고 다시 올라가셨습니다. 그리하여 우리 모두가 그분의 충만함에서 받게 되었습니다.
+
+Quid enim aliud descendens operatus est Dominus Jesus, nisi ut de captivitate nos in libertatem vindicaret, et illam captivitatem vinctam perfidiae vinculis sibi captivam faceret, alligatam sapientiae compedibus, mittente unoquoque prudente pedes suos in compedes ejus, sicut scriptum est: et cum descendisset, et ascenderet, ut impleret omnia, et nos omnes de plenitudine ejus acciperemus?
+
+번역 주석
+1. 엡 4:8-10 및 요 1:16 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-10
+
+§11
+그래서 성령으로 충만한 이들을 교회에 세우셨습니다. 먼저 사도들을 세우시고 어떤 이들은 예언자로, 어떤 이들은 복음 전도자로, 또 어떤 이들은 목자와 교사로 세우셨습니다. 그들의 권면으로 믿는 이들이 온전히 자라고 신실하게 섬기는 일이 더 많아지게 하시려는 것이었습니다. 사람은 저마다 덕을 쌓으며 속사람의 나이에 맞는 분량까지 자라납니다. 흠 없는 삶 곧 다 자란 사람에게 어울리는 이 더욱 완전한 분량은 그리스도의 충만함에서 받아 은혜로 가득 차게 됩니다.
+
+Ideoque primum repletos Spiritu sancto posuit in Ecclesia apostolos, prophetas alios, alios evangelistas, alios autem pastores et doctores, ut eorum adhortationibus consummaretur profectus credentium, et ministerii fidelis opus cresceret. Aedificatur unusquisque aedificatione virtutum in mensuram aetatis interioris, quae mensura perfectior vitae immaculatae, id est, perfecti viri, accipiens de plenitudine Christi recepit gratiae plenitudinem.
+
+번역 주석
+1. 엡 4:11-13 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-11
+
+§12
+온전히 자란 사람이란 누구입니까? 어린아이의 철없는 마음과 소년기의 불안하고 미끄러지기 쉬운 상태와 청년기의 지나친 열기를 벗어나 장성한 사람의 굳건함을 갖추고 품행이 무르익은 사람입니다. 잘못된 길을 가는 논객의 말에 쉽게 흔들리지 않으며 터무니없는 가르침이 사나운 폭풍처럼 몰아쳐도 암초에 내던져지지 않고 오류를 고칠 방도를 찾습니다. 말과 행실로 진리를 따르며 자기 안에 사랑이 쌓이게 합니다. 그리하여 믿음과 지식에서 하나가 되고 지체로서 자기 머리 곧 만물의 머리이신 그리스도에게서 떨어지지 않습니다. 그분에게서 믿는 이들과 지혜로운 이들의 온몸이 말씀의 이치에 맞는 조화를 이루어 자랍니다. 그리스어 쉬나르몰로구메논은 ‘말씀의 조화로 묶인’ 곧 말씀의 조화로 짜이고 단단히 맞물리고 이어졌다는 뜻입니다. 온몸은 도움을 주고받는 모든 마디를 통해 각 부분의 분량만큼 자라며 사랑 안에서 자신을 세웁니다. 그리하여 모든 이 가운데 하나님의 성전 하나가 솟아오르고 모든 이의 영 안에 하늘의 거처 하나가 마련됩니다.
+
+Quis autem vir perfectus est, nisi ille qui absolutus infantia puerilis ingenii, atque adolescentiae incerto ac lubrico, et immoderato juventutis calore, in viri perfecti firmitatem successerit, atque ad illam morum maturitatem adoleverit; ut non facile devii disputatoris alloquio flectatur, et quasi quadam doctrinae irrationabilis turbidiore in scopulos jactetur procella, ad erroris remedia se conferens: et qui veritatem non solum in sermone, sed etiam in operibus sequatur suis, et aedificationem charitatis in se suscipiat; ut in unitate fidei et agnitionis occurrat, et quasi membrum non desit capiti suo, id est Christo, qui est caput omnium, ex quo totum corpus fidelium et sapientium per harmoniam rationabilem Verbi, hoc est enim συναρμολογούμενον, ἀρμονίᾳ τοῦ λόγου δεδεμένον, id est, harmonia Verbi compaginatum et compactum atque connexum, per omnem juncturam ministrationis, in mensuram uniuscujusque partis augmentum corporis facit, in aedificationem sui, in charitate; ut assurgat unum templum Dei in omnibus, et unum domicilii coelestis habitaculum in spiritu universorum.
+
+번역 주석
+1. 엡 4:14-16 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-12
+
+§13
+나는 여기서 성인들은 물론 모든 신자와 저 위에서 이성을 지닌 모든 능력과 권세까지도 믿음과 영으로 이어져 있다고 이해합니다. 능력과 직무가 조화를 이루어 이성을 지닌 모든 영이 한 몸을 이루고 자기 머리이신 그리스도께 붙습니다. 건물의 골조가 어찌나 잘 맞물렸는지 하나하나 이어진 곳을 손으로 만져 보아도 어긋난 데가 없을 정도입니다. 그리스어 본문이 ‘접촉’을 뜻하는 하펜에 이어 ‘공급하는 활동에 따라 각자의 분량대로’라고 한 뜻이 이것입니다. 그토록 위대한 건축가께서 각 사람의 공로와 믿음의 분량에 맞추어 서로 어울리게 이어 붙이시는 일은 어렵지 않습니다. 사랑으로 세운 건물이 서로 걸려 넘어지게 하는 틈을 막아 없애기 때문입니다. 그러니 이 성전을 짓는 데 하늘의 권세들도 참여하리라는 데는 의심의 여지가 없습니다. 사람의 사랑이 하나님의 성전으로 자라 우리 안에는 성령을 통해 하나님이 거하실 곳이 생기는데 하늘의 권세들 가운데는 그런 곳이 없다고 이해하면 이치에 맞지 않습니다.
+
+In quo non solum sanctorum hominum, sed omnium credentium, omnium etiam superiorum rationabilium Virtutum ac Potestatum, connexionem fidei, spiritusque accipiendam arbitror; ut per harmoniam quamdam virtutum ac ministeriorum, corpus unum ex omnibus rationabilis naturae spiritibus adhaereat capiti suo Christo, ita aedificationis compage connexa, ut ne tactu quidem junctura singulorum adhaerentium discrepare videatur. Hoc est enim quod ἁφὴν dixit Graecus, τῆς χορηγίας κατ' ἐνέργειαν ἐν μέτρῳ: quod non difficile erit tanto architecto secundum mensuram uniuscujusque meritorum ac fidei convenientem sibi connectere; cum aedificatio charitatis rimam offensionis excludat, atque obstruat. Non est ergo dubitandum coelestium potestatum adhaesura ad hoc templum aedificandum consortia; incongruum quippe intelligi quod ita assurgat humanae charitatis aedificatio in templum Dei, ut fiat in nobis habitatio Dei in spiritu, non sit autem in coelestibus potestatibus.
+
+번역 주석
+1. 엡 4:16 참조. 마디를 가리키는 그리스어를 접촉의 의미로도 풀이한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-13
+
+§14
+이러한 건축이 우리 안에서 더 빨리 진척되도록 사도는 우리에게 권합니다. 마음의 눈을 열어 위를 바라보고 하나님을 알기를 간절히 구하며 진리를 살피고 하나님의 계명을 마음에 간직하십시오. 그릇된 욕망과 남몰래 저지르는 부끄러운 일을 벗어 버리고 성사의 은혜로 새로워지십시오. 노여움을 억제하고 해가 지기 전에 격한 마음을 푸십시오. 원수 곧 권세를 지닌 저 영이 그대의 높은 곳을 차지하지 못하게 조심하십시오. 그 영은 유다의 마음에 깊이 들어가 그의 영혼의 문들을 부수었습니다. 그 때문에 유다는 맞서지도 도둑을 막지도 거짓말쟁이를 물리치지도 죽은 이들 가운데서 일어나지도 정신을 차리지도 못했습니다. 아내는 교회가 그리스도께 복종하듯 남편에게 복종해야 합니다. 남편은 그리스도께서 교회를 위해 자신을 내주셨듯이 아내를 위해 목숨을 바쳐야 합니다. 끝으로 훌륭한 전사처럼 하나님의 무장을 갖추고 언제나 혈육과 악한 영들에 맞서 방비하십시오. 가까운 이들 때문에 마음이 약해지거나 낯선 이들에게 사로잡히지 않도록 하십시오. 내가 할 수 있는 대로 요지만 짧게 짚었습니다. 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오.
+
+Cujus rei gratia, ut maturius in nobis aedificatio hujusmodi procederet, hortatur nos Apostolus aperire oculos cordis, elevare ad superiora, agnitionem Dei impense quaerere, veritatem discutere, abscondere in corde mandata Dei, deponere erroris desideria, dedecoris occulta, renovari per gratiam sacramentorum, temperare iracundiam, commotionem ante occasum solis relaxare, cavere ne superiora tua occupet adversarius, spiritus ille habens potestatem, qui se immersit in cor Judae, et comminuit animae ejus januas; ne posset resistere, furem excludere, mendacem avertere, exsurgere a mortuis, sobrietatem assumere: uxorem viro, ut Ecclesiam Christo, debere esse subditam; virum pro uxore animam suam offerre, sicut se pro Ecclesia tradidit Christus: postremo quasi bonum bellatorem sumere arma Dei, ac praetendere semper, non solum adversus carnem et sanguinem, sed etiam adversum spiritales nequitias; ne a suis emolliri, ab extraneis capi possit. Haec breviter comprehensa, ut potui, perstrinxi. Vale, fili, et nos dilige; quia nos te diligimus.
+
+번역 주석
+1. 엡 4:26-27 및 요 13:27, 엡 5:22-25, 엡 6:11-12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-76/index.html#p-14
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 76. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1314-1318. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

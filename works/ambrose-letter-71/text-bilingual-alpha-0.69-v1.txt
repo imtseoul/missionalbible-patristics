@@ -1,0 +1,123 @@
+서신 71번 · 오론티아누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.69
+수록 범위: 미뉴판 71번, CSEL 정규 서신 19번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html
+원자료 SHA-256: ffe84876a158c60183ab5a91bee036684e90ea2f070a29a8564f8b608ab70d21
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 오론티아누스에게. 앞 편지에서 우리는 길을 가며 이따금 굽은 샛길로 빠졌던 영혼에 관하여 이야기를 나누었습니다. 옛 이스라엘이 육신을 따라 흔들렸던 것과 같습니다. 이방 민족들의 충만한 수가 들어오면 이스라엘 자신도 우리 주 예수 그리스도의 은혜로 풀려날 것입니다. 다만 그 영혼의 잘못은 한층 가벼워서 스스로 돌이켜 제 모습을 되찾았습니다. 이번 편지에서는 교회의 딸을 두고 이야기를 나누어 봅시다. 주 예수께서 당신의 복음에서 처음에 그를 어떻게 맞아들이시고 가르치시고 온전하게 하셨는지 살펴봅시다.
+
+AMBROSIUS HORONTIANO. Superiore epistola de ea anima sermonem contulimus, quae itineris sui devios aliquos habuerit anfractus, ut vetus Israel secundum carnem fluctuans; quia et ipse liberabitur per Domini nostri Jesu Christi gratiam, cum intraverit plenitudo gentium: licet ista leviore errore conversione sese reformaverit. Hac vero epistola de Ecclesiae filia nobis sermo sit, quam Dominus Jesus quemadmodum primo susceperit, erudierit, consummaverit in suo Evangelio, consideremus.
+
+번역 주석
+1. 롬 11:25-26 참조. 앞 편지는 미뉴판 70번이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-1
+
+§2
+그분은 먼저 혼란에 빠진 영혼을 맞아들여 보호하셨습니다. 저마다의 영혼이 낙원에서 쫓겨난 뒤 혼란 속이 아니면 어디에서 살았겠습니까? 그분은 영혼을 베들레헴으로 이끄셨습니다. 영혼이 그분에게 받아들여진 뒤 빵의 집으로 올라갔다는 사실 자체가 벌써 그 영혼이 진보했음을 가리킵니다. 그 집에서는 믿음이 굶주리거나 열매를 맺지 못하는 일을 겪지 않을 것입니다. 나는 우리가 살아 움직이게 하는 우리 영혼들의 공통된 본성과 질서를 말합니다. 어느 특정한 영혼을 가리키는 것은 아닙니다. 앞서 말한 대로 우리는 어느 한 영혼의 고유한 특성과 모습보다 영혼 전체를 두고 논할 생각입니다.
+
+Suscepit itaque eam primo tuendam in confusione positam; exsul enim paradisi ubi nisi in confusione degeret anima uniuscujusque hominis? deduxitque eam in Bethleem. Jam profectus susceptae animae significatur, quod ascendit ad domum panis, in qua famem fidei et sterilitatem nesciat. De nostrarum animarum genere et ordine loquor, quibus nos vivimus et movemur, non de aliqua specialiter; non enim de proprietate et specie alicujus, sed de genere, ut dixi, animarum disputandum putamus.
+
+번역 주석
+1. 창 3:23 및 마 2:1 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-2
+
+§3
+그리스도께서는 우리 영혼을 보호하고 이끌어 주시며 이집트로 내려가셨다가 거기서 유대로 돌아오셨습니다. 광야에도 계셨고 가버나움에도 계셨습니다. 스불론의 경계 부근과 바닷가에도 계셨고 곡식밭을 지나셨으며 벳바게에도, 에브라임에도, 베다니에도 계셨습니다. 거기서 동산으로 건너가 스스로 붙잡히도록 내어 주셨고 골고다에서 고난을 겪으셨습니다.
+
+Descendit in Aegyptum Christus, patrocinium et ductum nostrae animae ferens, inde rediit in Judaeam. Fuit in deserto, fuit in Capharnaum, fuit juxta fines Zabulon, circa maritima, transivit per sata, fuit in Bethphage, fuit in Ephraem, in Bethania; inde transivit in paradisum, ubi se capiendum dedit, passus est in Golgotha.
+
+번역 주석
+1. 마 2:14 및 마 4:1 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-3
+
+§4
+이 모든 행로는 우리 영혼이 나아가는 단계입니다. 영혼은 이 과정을 거치며 단련되어 경건한 가르침의 은혜를 얻습니다. 아담과 하와 안에서 인류가 낙원 밖으로 쫓겨나 한 마을로 유배된 뒤부터 이리저리 떠돌며 갈 곳을 가리지 못하고 발길 닿는 대로 헤매기 시작했습니다. 그런데 주 예수께서는 당신이 기뻐하시는 때에 자신을 비우셨습니다. 쫓겨난 영혼을 당신 안에 받아들여 예전의 은혜를 되찾아 주시기 위해서였습니다. 그리하여 그분은 영혼을 찾아내시고 영혼이 잘못 들어섰던 굽은 길을 되짚어 낙원으로 불러들이셨습니다. 복음서의 본문이 이렇게 가르칩니다.
+
+Omnes isti processus animae nostrae sunt, per quos exercitata gratiam piae institutionis invenit. Nam posteaquam exclusa de paradiso conditio humana in Adam et Eva, in castellum relegata est, vagari coepit huc atque illuc, errabunda circumferens vestigia sine ullo delectu: sed tempore complacito sibi exinanivit se Dominus Jesus, ut exsulem in se susciperet, et veteri reformaret gratiae. Itaque inventam recurso anfractu erroris revocavit ad paradisum, ut Evangelii docet lectio.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-4
+
+§5
+그분은 굶주린 영혼을 먹이시려고 곡식밭 사이로 이끄셨습니다. 처음에는 광야에서, 그 뒤에는 가버나움에서, 도시가 아니라 들에 머물며 그렇게 하셨습니다. 그러고 나서 스불론 경계의 밤에 흘러나오는 물가로 영혼을 이끄셨습니다. 이 물은 예언자들의 어두운 수수께끼를 가리킵니다. 모든 이가 모여들 곳인 이방 민족들의 경계까지 손을 뻗는 법을 배우고 이 삶의 파도와 폭풍을 두려워하지 않도록 하시려는 것이었습니다. 그리스도께는 다시스의 배들 곧 바다를 두루 다니며 성전 건축을 위해 거룩한 물품을 실어 올 영적인 배들이 있기 때문입니다. 그리스도께서는 이런 배들을 타고 다니시며 훌륭한 키잡이처럼 바다가 잔잔할 때에는 배의 고물에서 쉬십니다. 바다가 사나워지면 일어나 바람을 꾸짖어 당신의 사람들에게 평온을 돌려주십니다. 또 이방 민족들에게 건너가시면서 영혼이 다른 민족들과 친교를 나누러 건너가지 못하도록 율법의 사슬에 묶여 있던 이 영혼을 풀어 주십니다.
+
+Per sata eam duxit, ut jejunam pasceret, primum in deserto, deinde in Capharnaum, agri non urbis incolatu: deinde juxta fines Zabulon, circa nocturna profluvia, id est, prophetarum obscuriora aenigmata; ut disceret praetendere ad fines gentium, quo omnes convenirent, nec timeret fluctus vitae hujus et procellas; quia habet Christus naves Tharsis, intelligibiles scilicet, quae percurrant mare, et ad templi constructionem pias merces advehant. In hujusmodi navibus navigat Christus, et in puppi tamquam bonus gubernator tranquillo quiescit mari: commoto excitatur, et increpat ventos, ut suis tranquillitatem refundat. Transiens quoque ad gentes, hanc animam liberat, quae Legis vinculis tenebatur; ne transiret ad nationum consortia.
+
+번역 주석
+1. 왕상 10:22 및 마 8:26 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-5
+
+§6
+그분은 순종의 장소인 베다니에 오셨습니다. 그래서 거기서 죽은 이가 다시 살아납니다. 육신이 영혼에 복종하면 인간은 더 이상 죽은 듯이 자기 무덤에 묻혀 있지 않고 그리스도의 은혜로 다시 살아납니다. 영혼은 그곳에서 하나님의 이름을 위해 자신을 고난에 내놓는 법도 배웁니다. 요한이 가르치는 대로 영혼은 순종의 장소에서 에브라임으로 곧 좋은 열매를 풍성히 맺는 곳으로 이끌려 갑니다. 거기서 다시 베다니로 곧 순종으로 돌아옵니다. 경건하게 복종하는 열매를 한 번 맛본 영혼은 그 순종을 지키고 그 안에서 여러 차례 시험받기를 조금도 거부하지 않기 때문입니다.
+
+Venit in Bethaniam, in locum obeditionis, ideo ibi mortuus suscitatur: cum enim caro subdita fuerit animae, tunc jam non quasi mortua jacet in sepulcro suo conditio humana, sed resuscitatur per gratiam Christi: ibi etiam se pro Dei nomine passioni discit offerre. De loco obeditionis, ut Joannes docet, in Ephraem ducitur, id est, ad bonorum fructuum fecunditatem: inde in Bethaniam reducitur, id est, obedientiam; semel enim quae piae subjectionis fructum gustaverit, servare eam, et in ea probari saepius nequaquam recusat.
+
+번역 주석
+1. 요 11:17 및 요 12:1 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-6
+
+§7
+이제 검증을 마친 영혼은 그곳에서 예루살렘에 이릅니다. 영혼은 그리스도께서 안에 거하실 하나님의 성전이 되기에 합당합니다. 실제로 주 예수께서 나귀 새끼 위에 앉아 오시자 천진한 아이들이 환성과 기쁨으로 맞아들입니다.
+
+Unde jam probata Hierosolymam venit, digna quae sit in templum Dei, in qua Christus habitaret. Denique sedens super pullum asinae Dominus Jesus cum gratulatione et gaudio innocentis suscipitur aetatis.
+
+번역 주석
+1. 요 12:14 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-7
+
+§8
+그 뒤 동산에서 영생의 말씀을 가르치십니다. 복음서 기자 요한이 기록하듯이 주님께서도 그 동산에서 붙잡히도록 자신을 내어 주셨습니다. 우리 영혼이, 더 정확히 말하면 인류가 잘못의 사슬에서 풀려 아담 안에서 쫓겨났던 바로 그곳으로 그리스도를 통해 돌아왔음을 뜻합니다. 그래서 신앙을 고백한 저 강도에게도 “진실로 진실로 네게 말한다. 오늘 네가 나와 함께 낙원에 있을 것이다”라고 하십니다. 강도는 “주님께서 주님의 나라에 들어가실 때 저를 기억해 주십시오”라고 했습니다. 그리스도께서는 나라에 관해서가 아니라 당면한 문제에 답하셨습니다. “오늘 네가 나와 함께 낙원에 있을 것이다.” 먼저 잃어버린 것을 회복한 뒤에 더 얹어 줄 것을 주어야 한다는 뜻입니다. 낙원을 거쳐 나라에 이르는 것이지 나라를 거쳐 낙원에 이르는 것이 아닙니다.
+
+Postea in paradiso verba vitae aeternae docentur; unde etiam Dominus se permisit capi, sicut Joannes scribit evangelista, significans animam nostram, vel potius conditionem humanam, solutis erroris vinculis, eo unde ejecta erat in Adam, per Christum regressam. Unde et latroni illi confitenti dicitur: Amen, amen dico tibi, hodie mecum eris in paradiso. Ille dixerat: Memento mei, cum veneris in regnum tuum; Christus non de regno respondit, sed ad causam: Hodie mecum eris in paradiso, id est, reformandum est ante quod amissum est, postea conferendum id quod augendum est, ut per paradisum ad regnum perveniatur, non per regnum ad paradisum.
+
+번역 주석
+1. 요 18:8 및 눅 23:42-43 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-8
+
+§9
+수고에 따라 더 많이 주실 몫은 제자들을 위하여 남겨 두셨습니다. 그래서 강도에게는 낙원에 살게 해 주시겠다고 약속하시되 나라는 뒤로 미루셨습니다. 이처럼 죽음이 닥친 순간에 돌이켜 주 예수를 고백한 이는 낙원에 살 자격을 얻습니다. 그러나 훨씬 전부터 자신을 단련하고 그리스도를 섬기며 여러 백성의 영혼을 얻고 그리스도께 자신을 바친 이에게는 그가 복무한 대가로 하나님의 나라가 마련되어 있어 그 상을 선물로 받고 기뻐하게 됩니다. 그래서 베드로에게는 “내가 네게 하늘나라의 열쇠를 주겠다”라고 하십니다. 강도질을 하다가 돌이킨 이는 안식을 얻었고 사도직에서 검증받은 이는 권한을 받았습니다.
+
+Servatur discipulis, quod plus conferatur pro laboribus, ideoque incolatum promisit, regnum distulit. Itaque is qui sub ictu mortis convertitur, et confitetur Dominum Jesum, mereatur incolatum paradisi: qui vero multo ante se exercuit, et Christo militavit, acquisivit populorum animas, pro Christo se obtulit, habeat paratum stipendiis suis Dei regnum, cujus se remuneratione donatum gaudeat. Ideoque Petro dicitur: Tibi dabo claves regni coelorum. Ex latrocinio conversus requiem habet, in apostolatu probatus accepit potestatem.
+
+번역 주석
+1. 마 16:19 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-9
+
+§10
+이것이 복음의 영혼이며 이방 민족 출신의 영혼이고 교회의 딸입니다. 이 영혼이 걸어온 길은 유대에서 쫓겨난 저 영혼이 걸어온 길보다 훨씬 낫습니다. 이 영혼은 선한 생각과 행동으로 주 예수께로, 높은 곳으로 자신을 들어 올립니다. 그리스도께서는 골고다에서 이 영혼을 받아들이셨습니다. 거기에 아담의 무덤이 있습니다. 그리스도께서 당신의 십자가 위에서 죽은 아담을 살리시려는 것이었습니다. 그러므로 아담 안에서 모든 이의 죽음이 있던 그곳에 그리스도 안에서 모든 이의 부활이 있습니다. 내 아들이여, 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+Haec est anima Evangelica, haec est de gentibus, haec filia Ecclesiae, longe melior e cursu, quam illa ex Judaea projecta, ad Dominum Jesum, et ad superiora se bonis consiliis et operibus attollens, quam suscepit in Golgotha Christus. Ibi Adae sepulcrum; ut illum mortuum in sua cruce resuscitaret. Ubi ergo in Adam mors omnium, ibi in Christo omnium resurrectio. Vale, fili, et nos dilige; quia nos te diligimus.
+
+번역 주석
+1. 고전 15:22 참조. 골고다를 아담의 무덤으로 보는 전승을 따른다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-71/index.html#p-10
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 71. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1294-1297. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
