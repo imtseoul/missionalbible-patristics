@@ -1,0 +1,121 @@
+서신 60번 · 파테르누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.66
+수록 범위: 미뉴판 60번, CSEL 정규 서신 58번. 1-11절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html
+원자료 SHA-256: cec55aee7514e7e4658e117ed165be3bdbcf0a5a8a60acfd30ef46f1cf8aa852
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 파테르누스에게. 마음이 통하는 나의 벗 파테르누스가 보낸 인사말을 읽었습니다. 그런데 그대가 물어 온 일은 그 이름의 뜻과 달리 전혀 아버지답지 않습니다. 자기 딸에게서 난 외손녀를 자기 아들과 혼인시키고 싶다니 할아버지에게도 아버지에게도 어울리지 않는 제안입니다. 그대가 무엇을 물었는지 생각해 보십시오. 우리는 무슨 일이든 하려고 할 때 먼저 그 행위의 이름을 묻고 나서 그 일이 칭찬받을 만한지 비난받을 만한지 가늠해야 합니다. 가령 여자와 관계를 맺는 일을 즐거워하는 이들도 있고 의술을 배우는 이들은 몸에 유익하다고까지 합니다. 그러나 그 여자가 자기 아내인지 아닌지, 또 혼인한 여자인지 아닌지를 살펴야 합니다. 자기와 약혼하고 자기에게 시집온 여자와 관계를 맺으면 혼인이라 부릅니다. 남의 아내의 정절을 무너뜨리면 간음하는 것입니다. 그 이름만 들어도 감히 시도해 볼 엄두를 못 내는 일이 많습니다. 적을 치면 승리이고 죄인을 벌하면 정의이며 무고한 이를 치면 살인입니다. 마음으로 이 점을 똑똑히 살피면 손을 거둡니다. 그러니 그대도 무엇을 묻고 있는지 다시 깊이 생각해 주십시오.
+
+AMBROSIUS PATERNO. Paterni quidem unanimi mei salutationem legi, sed consultationem haudquaquam paternam; ut velis filio neptem copulare ex filia: sed nec avo te, nec patre dignam. Itaque quid consulueris, considera; omne enim quod agere volumus, prius nomen facti ejus interrogemus, et tunc utrum laude an vituperatione dignum sit, aestimabimus. Verbi gratia, misceri mulieri quibusdam voluptas est, medicorum etiam pueri corporibus utile ferunt: sed considerandum utrum conjugi, an extraneae; deinde nuptae, an innuptae. Si quis desponsata sibi et tradita utatur, conjugium vocat: qui alienae expugnat pudorem, adulterium facit, cujus vel solo nomine reprimitur plerumque tentandi audacia. Hostem ferire victoria est, reum aequitas, innocentem homicidium: quod si quis perspiciat animo, revocat manum. Ergo etiam tu quid consulas, quaeso tecum retractes.
+
+번역 주석
+1. 수신자 이름 Paternus와 아버지답다는 뜻의 라틴어 형용사 paternus를 연결한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-1
+
+§2
+그대는 우리 아이들 사이에 혼사를 맺어 주고 싶어 합니다. 내가 묻겠습니다. 서로 어울리는 짝을 맺어야 합니까, 맞지 않는 짝을 맺어야 합니까? 내가 잘못 알지 않았다면 부부를 서로 맞는 짝이라고 부르지요. 소를 쟁기에 매고 말을 수레에 매는 이도 짝이 맞도록 고릅니다. 나이와 생김새가 어울리고 성질이 다르지 않으며 차이가 두드러져 보기에 흉하지 않게 합니다. 그런데 그대는 자기 아들과 자기 딸에게서 난 외손녀를 짝지으려 합니다. 장모가 될 그 누이와 어머니가 다르기는 하지만 자기 누이의 딸을 아내로 맞게 하려는 것입니다. 친족을 부르는 이름에 담긴 엄숙한 뜻을 생각해 보십시오. 그는 그 아이의 외삼촌이고 그 아이는 그의 조카딸입니다. 그 호칭이 울리는 소리만으로도 마음을 돌리시지 않겠습니까? 남자를 부르는 이름에는 할아버지라는 말이 울리고 여자를 부르는 이름은 외삼촌에게나 외할아버지에게나 똑같습니다. 게다가 나머지 호칭도 얼마나 뒤엉키겠습니까! 그대 한 사람을 할아버지이면서 시아버지라고 부를 것이고 그 여자아이도 그대에게 외손녀와 며느리라는 두 이름으로 불릴 것입니다. 남매도 서로 다른 호칭을 주고받게 되어 누이가 남동생의 장모가 되고 남동생이 누이의 사위가 될 것입니다. 조카딸이 자기 외삼촌과 혼인하게 해 보십시오. 흠 없는 자녀들 사이의 사랑이 욕정을 자극하는 사랑으로 바뀔 것입니다.
+
+Conjugium vis inter filios nostros componere. Quaero utrum pares copulandi, an impares sint? Sed, nisi fallor, compares appellari solent. Boves qui jungit ad aratrum, equos ad currum, pares eligit, et ut aetas conveniat et forma, nec natura discrepet, nec decoloret diversitas. Tu copulare paras filium tuum, et neptem ex filia, hoc est, ut accipiat sororis suae filiam, diversa licet matre quam socrus editus. Interroga nominum religionem: nempe avunculus iste illius, illa hujus neptis vocatur. Nec ipse te revocat sonus nominum; cum hic avum resonet, illa hoc nomen ad avunculum, quod ad avum referat? Quanta deinde etiam reliquorum confusio vocabulorum? Idem avus et socer vocabere, ea quoque tibi neptis et nurus diverso nomine nuncupabitur. Mutuabuntur etiam fratres diversa vocabula, ut illa socrus fratris sit, iste gener sororis. Nubat avunculo suo neptis, et immaculatorum pignorum charitas illecebroso amore mutetur.
+
+번역 주석
+1. 라틴어로 neptis는 손녀와 조카딸을 모두 가리킨다. 외삼촌을 뜻하는 avunculus와 외할아버지를 뜻하는 avus도 연결해 풀이한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-2
+
+§3
+이 문제에 관하여 그대들의 감독이신 거룩한 분이 나의 판단을 기다리신다고 그대는 말합니다. 나는 그렇게 생각하지도 믿지도 않습니다. 그렇다면 그분도 직접 편지를 써야겠다고 생각하셨겠지요. 편지를 쓰지 않으심으로써 이 일에는 조금도 의심할 여지가 없다고 여기셨음을 밝히셨습니다. 하나님의 율법이 사촌 사이 곧 네 단계로 이어지는 친족끼리의 혼인까지 금하는데 무슨 의심이 있을 수 있습니까? 이 경우에는 세 단계이고 세속의 법에서도 혼인이 허용되는 관계에서 제외되는 것으로 보입니다.
+
+Super hoc igitur meam a sancto viro episcopo vestro exspectari sententiam dicis. Non opinor, neque arbitror. Nam si ita esset, et ipse scribendum putasset: non scribendo autem significavit quod nequaquam hinc dubitandum arbitraretur. Quid enim est, quod dubitari queat; cum lex divina etiam patrueles fratres prohibeat convenire in conjugalem copulam, qui sibi quarto sociantur gradu? Hic autem gradus tertius est, qui etiam civili jure a consortio conjugii exceptus videtur.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-3
+
+§4
+그래도 먼저 거룩한 율법의 규정에 물어봅시다. 그대는 편지에서 이런 관계에 있는 자녀들의 혼인이 하나님의 법으로 금지되지 않았으니 허용된 것으로 보아야 한다고 내세우셨습니다. 그러나 나는 이것도 금지되었다고 주장합니다. 사촌 사이의 혼인처럼 더 가벼운 경우도 막았으면 혈연이 더 가까운 이 경우는 더더욱 금했다고 생각하기 때문입니다. 가벼운 일에도 제약을 두는 이는 중한 일을 풀어 주지 않고 묶어 둡니다.
+
+Sed prius sacrae legis scita interrogemus; praetendis enim in tuis litteris, quod permissum hoc divino jure connubium hujusmodi pignoribus existimetur, eo quod non sit prohibitum. Ego autem et prohibitum assero; quia cum leviora interdicta sint de patruelibus fratribus, multo magis hoc quod arctioris est plenum necessitudinis, interdictum arbitror. Qui enim leviora astringit, graviora non solvit, sed alligat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-4
+
+§5
+특별히 금하는 조항이 없어서 허용된 것이라고 생각하신다면 아버지가 자기 딸을 아내로 맞아서는 안 된다는 금지 조항도 율법의 문구에서 찾지 못하실 것입니다. 금지 조항이 없다고 해서 허용됩니까? 결코 그렇지 않습니다. 본성의 법이 금하고 각자의 마음속에 있는 법이 금합니다. 가족을 존중해야 한다는 침범할 수 없는 규범과 친족이라는 이름이 금합니다. 모세를 통해 선포된 율법에는 금지 조항이 없으나 본성 자체의 목소리가 금하는 일을 얼마나 많이 찾아볼 수 있겠습니까!
+
+Quod si ideo permissum putas, quia specialiter non est prohibitum; nec illud prohibitum sermone Legis reperies, ne pater filiam suam accipiat uxorem. Numquid ideo licet, quia non est prohibitum? Minime; interdictum est enim naturae jure, interdictum est lege, quae est in cordibus singulorum: interdictum est inviolabili praescriptione pietatis, titulo necessitudinis. Quanta hujusmodi invenies non esse interdicta lege per Moysen edita, et tamen interdicta sunt quadam voce naturae!
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-5
+
+§6
+또 허용되는 일이라도 유익하지 않은 일이 많습니다. “모든 것이 허용되지만 모든 것이 다 유익하지는 않습니다. 모든 것이 허용되지만 모든 것이 다 덕을 세우지는 않습니다.” 사도는 덕을 세우지 않는 일에서도 우리를 돌아서게 합니다. 그런데 율법의 말씀으로도 허용되지 않고 가족을 존중하는 질서에 어긋나 덕을 세우지도 못하는 일을 어떻게 해야 한다고 생각합니까? 물론 옛 규정 가운데 가혹했던 것들은 주 예수의 복음을 통해 누그러졌습니다. “옛것은 지나갔습니다. 보십시오, 새것이 되었습니다.”
+
+Multaque sunt, quae licet facere, sed non expedit; omnia enim licent, sed non expediunt: omnia licent, sed non aedificant. Si ergo etiam ab iis nos revocat Apostolus, quae non aedificant; quomodo faciendum putamus, quod et non licet Legis oraculo, et non aedificat, discrepante pietatis ordine? Et tamen illa ipsa vetera, quae fuerant duriora, temperata sunt per Evangelium Domini Jesu: Transierunt vetera, ecce facta sunt nova.
+
+번역 주석
+1. 고전 10:23 및 고후 5:17 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-6
+
+§7
+외삼촌과 조카딸이 입맞춤으로 인사하는 일만큼 자연스러운 관례가 어디 있습니까? 외삼촌은 딸을 대하듯이, 조카딸은 어버이를 대하듯이 그렇게 하는 것이 마땅합니다. 그런데 그대는 그런 혼인을 생각함으로써 흠 없는 가족애에서 우러난 이 입맞춤을 의심의 대상으로 만들고 사랑하는 아이들에게서 더없이 거룩한 유대를 빼앗을 셈입니다.
+
+Quid tam solemne quam osculum inter avunculum et neptem, quod iste quasi filiae debet, haec quasi parenti? Hoc igitur inoffensae pietatis osculum suspectum facies de talibus cogitando nuptiis, et religiosissimum sacramentum caris pignoribus eripies.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-7
+
+§8
+하나님의 규정이 그대의 눈을 비켜 갔다 하더라도 적어도 그대에게 그토록 높은 영예를 내린 황제들의 명령만은 결코 지나쳐서는 안 되었습니다. 테오도시우스 황제는 아버지 쪽 사촌과 어머니 쪽 사촌끼리도 서로 혼인하지 못하게 하셨습니다. 형제들 사이의 소중한 유대를 감히 더럽히려 한다면 누구든지 더없이 엄하게 처벌하도록 정하셨습니다. 그런데 사촌들은 서로 항렬이 같습니다. 다만 가까운 혈연과 형제애의 끈으로 이어져 있으므로 황제는 그들이 태어나면서부터 누린 관계를 가족에 대한 공경으로 지키기를 바라셨습니다.
+
+Sed si divina et praetereunt, saltem imperatorum praecepta, a quibus amplissimum accepisti honorem, haudquaquam praeterire te debuerunt. Nam Theodosius imperator etiam patrueles fratres et consobrinos vetuit inter se conjugii convenire nomine, et severissimam poenam statuit, si quis temerare ausus esset fratrum pia pignora; et tamen illi invicem sibi aequales sunt: tantummodo quia propinquitatis necessitudine et fraternae societatis ligantur vinculo, pietati eos voluit debere, quod nati sunt.
+
+번역 주석
+1. 암브로시우스가 자기 시대의 황제 법령을 두고 한 설명이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-8
+
+§9
+그대는 어떤 이에게 예외를 허락한 적이 있다고 말합니다. 그러나 그것으로 법의 효력이 흔들리지는 않습니다. 모두에게 적용하도록 정한 규정에서 예외를 인정한 혜택은 그것을 허락받은 이에게만 돌아가며 두 경우가 불러올 비난의 무게도 크게 다릅니다. 구약을 읽어 보면 누군가 자기 아내를 누이라고 부른 적은 있습니다. 그러나 자기 조카딸을 아내로 맞아 배우자라고 불렀다는 말은 들어 본 적도 없습니다.
+
+Sed dicis alicui relaxatum. Verum hoc legi non praejudicat; quod enim in commune statuitur, ei tantum proficit, cui relaxatum videtur, longe diversa invidia. Illud tamen licet in veteri Testamento legimus, ut aliquis uxorem suam sororem diceret; istud inauditum, ut quisquam neptem suam in uxorem accipiat, et conjugem dicat.
+
+번역 주석
+1. 창 12:13 및 창 20:2 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-9
+
+§10
+그대의 주장 가운데서도 특히 기막힌 것은 그대의 외손녀가 자기 외삼촌인 그대의 아들과 부계 혈족으로 이어지지 않으므로 가까운 혈통이 아니라고 한 말입니다. 그런 식이라면 한 태에서 난 형제들 곧 아버지는 다르나 어머니가 같은 남매도 서로 혼인할 수 있다는 말입니까? 그들도 부계 친족의 권리는 없고 혈족이라는 이름으로만 이어져 있지 않습니까?
+
+Jam illud pulcherrimum, quod negasti neptem tuam avunculo suo tuo filio propinquo semini convenire; quia non agnationis copuletur necessitudine. Quasi vero et uterini fratres, id est, diverso patre, sed eadem matre geniti, possint diverso sexu inter se in conjugium convenire; cum et ipsi agnationis jus habere non queant, sed cognationis tantum sibi titulo connexi sint.
+
+번역 주석
+1. 부계를 통한 법적 친족과 혈족을 구별해 논한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-10
+
+§11
+그러니 그대는 그 계획을 거두어야 합니다. 설령 허용된다 하더라도 그대 집안의 대를 더 널리 이어 주지 못할 일입니다. 우리 아들 같은 그 아이는 그대에게 손주들을 안겨 드려야 하고 더없이 사랑스러운 외손녀도 그대에게 증손주들을 안겨 드려야 합니다. 온 가족과 더불어 평안하십시오.
+
+Unde oportet ab ea discedas intentione, quae etiamsi liceret, tamen tuam familiam non propagaret: debet enim tibi filius noster nepotes, debet etiam neptis charissima pronepotes. Vale cum tuis omnibus.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-60/index.html#p-11
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 60. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1234-1237. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167433.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

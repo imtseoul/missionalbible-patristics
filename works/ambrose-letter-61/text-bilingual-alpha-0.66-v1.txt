@@ -1,0 +1,84 @@
+서신 61번 · 테오도시우스 황제에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.66
+수록 범위: 미뉴판 61번, CSEL 별집 2번. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html
+원자료 SHA-256: 15adcb2584b40607f91decf25e0755304f1e4a6b9c801a21f9f042f7acc8e03c
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 테오도시우스 황제 폐하께 올립니다. 지극히 복되신 황제 폐하, 폐하의 존엄하신 서신을 읽어 보니 제가 하나님께서 폐하의 일을 저버리시리라 믿었기에 밀라노성을 멀리 떠나 있었다고 생각하신 듯합니다. 그러나 제가 자리를 비웠어도 그렇게 분별이 없거나 폐하의 용기와 공적을 잊은 것은 아닙니다. 폐하께서 야만적인 약탈자의 잔혹함과 자격 없는 찬탈자의 지배에서 로마 제국을 구하시도록 하늘이 경건하신 폐하를 도우리라 확신했습니다.
+
+AMBROSIUS THEODOSIO imperatori. Arbitratus es, beatissime imperator, quantum ex augustis litteris tuis comperi, me longe abesse ab urbe Mediolanensium; quia res tuas crederem a Deo destitui. Sed non ego ita imprudens, aut virtutis et meritorum tuorum immemor abfui, ut non praesumerem coeleste auxilium pietati tuae adfore, quo Romanum imperium a barbari latronis immanitate et ab usurpatoris indigni solio vindicares.
+
+번역 주석
+1. 394년 프리기두스 전투에서 에우게니우스에게 승리한 테오도시우스 1세에게 보낸 편지다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-1
+
+§2
+그러므로 제가 멀리하는 것이 마땅하다고 생각했던 그자가 이미 떠났다는 소식을 듣자마자 서둘러 돌아왔습니다. 저는 주님의 판단에 따라 제게 맡겨진 밀라노 교회를 버린 것이 아니었습니다. 신성 모독에 가담한 그자와 마주치기를 피했을 뿐입니다. 그래서 8월 초하루 무렵에 돌아와 그날부터 여기에 머물렀습니다. 존엄하신 폐하, 자비로우신 폐하의 서신은 이곳에서 받았습니다.
+
+Festinavi igitur illico reverti, posteaquam illum, quem jure declinandum putaveram, jam abesse cognovi; non enim ego Ecclesiam Mediolanensem dereliqueram Domini judicio mihi commissam: sed ejus vitabam praesentiam, qui se sacrilegio miscuisset. Redii itaque circiter kalendas Augustas, ex illo die hic resedi. Hic me, Auguste, clementiae tuae apices repererunt.
+
+번역 주석
+1. 암브로시우스가 피한 상대는 에우게니우스다. 미뉴판 서신 57번 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-2
+
+§3
+폐하의 믿음과 경건에 응답하시고 옛날의 거룩한 모습을 되살려 주신 우리 주 하나님께 감사드립니다. 우리가 성경을 읽으며 경탄하던 일을 우리 시대에 직접 보게 하셨습니다. 전투에서 하나님의 도우심이 그토록 가까이 있었기에 아무리 높은 산봉우리도 폐하의 진군을 늦추지 못했고 적의 무기도 조금도 방해가 되지 못했습니다.
+
+Gratias Domino Deo nostro, qui fidei tuae pietatique respondit; et formam veteris restituit sanctitatis; ut videremus nostro tempore, quod in Scripturarum lectione miramur, tantam in praeliis divini auxilii fuisse praesentiam, ut nulli vertices montium adventus tui cursum retardarent, non hostilia arma impedimentum aliquod afferrent.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-3
+
+§4
+폐하께서는 이 일들을 두고 제가 우리 주 하나님께 감사드려야 한다고 여기십니다. 폐하의 공적을 아는 터라 기꺼이 그렇게 하겠습니다. 폐하의 이름으로 바치는 제물이 하나님의 마음에 든다는 것은 확실합니다. 이 얼마나 큰 헌신과 믿음입니까! 다른 황제들은 승리를 거두자마자 개선문이나 그 밖의 승리 기념물을 마련하라고 명합니다. 자비로우신 폐하께서는 하나님께 바칠 제물을 준비하시고 사제들이 주님께 예물을 바치고 감사를 드리는 예식을 거행하기를 바라십니다.
+
+Pro his gratias me censes agere oportere Domino Deo nostro: faciam libenter conscius meriti tui. Certum est placitam Deo esse hostiam, quae vestro offertur nomine, et hoc quantae devotionis et fidei est! Alii imperatores in exordio victoriae arcus triumphales parari jubent, aut alia insignia triumphorum: clementia tua hostiam Deo parat, oblationem et gratiarum actionem per sacerdotes celebrari Domino desiderat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-4
+
+§5
+저는 그토록 큰 직무와 그토록 성대한 서원의 예식을 감당하기에 자격도 역량도 모자랍니다. 그래도 제가 무슨 일을 했는지 적어 올립니다. 경건하신 폐하의 편지를 제가 직접 제단으로 가지고 가서 제단 위에 올려놓았습니다. 제사를 드릴 때에는 그 편지를 손에 들었습니다. 폐하의 믿음이 제 목소리로 말하고 황제의 글이 사제가 바치는 예물의 구실을 하게 하려는 뜻이었습니다.
+
+Etsi ego indignus atque impar tanto muneri et tantorum votorum celebritati; tamen quid fecerim scribo. Epistolam pietatis tuae mecum ad altare detuli, ipsam altari imposui, ipsam gestavi manu, cum offerrem sacrificium; ut fides tua in mea voce loqueretur, et apices Augusti sacerdotalis oblationis munere fungerentur.
+
+번역 주석
+1. 황제의 편지를 제단에 두고 제사를 드린 대목이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-5
+
+§6
+참으로 주님께서 로마 제국에 은혜를 베푸십니다. 이런 황제이자 황제들의 아버지를 택하셨으니 말입니다. 승리로 제국의 정점에 오르신 폐하의 용기와 권력은 깊은 겸손에 뿌리내려 폐하께서는 용기로는 황제들을, 겸손으로는 사제들을 이기셨습니다. 제가 무엇을 더 빌겠습니까? 무엇을 더 바라겠습니까? 폐하께서는 모든 것을 갖추셨습니다. 그러니 제가 드리는 기도의 으뜸가는 소원도 폐하께서 지니신 것에서 찾겠습니다. 황제 폐하께서는 경건하시고 더없이 큰 자비를 지니셨습니다.
+
+Vere Dominus propitius est imperio Romano; quandoquidem talem principem et parentem principum elegit, cujus virtus et potestas in tanto imperii constituta culmine triumphali, tanta sit humilitate subnixa, ut virtute imperatores, humilitate vicerit sacerdotes. Quid exoptem? quidve desiderem? Omnia habes: ex tuis itaque summam votorum capessam, pius es, Imperator, clementiam habes maximam.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-6
+
+§7
+그래도 저는 주님께서 주신 선물 가운데 가장 뛰어난 경건이 폐하 안에서 더욱더 자라기를 기도합니다. 그리하여 하나님의 교회가 죄 없는 이들의 평화와 안식을 기뻐하듯이 폐하의 자비로 죄지은 이들이 풀려나는 것도 기뻐하게 해 주십시오. 특히 전에는 죄를 짓지 않았던 이들을 용서해 주십시오. 주님께서 자비로우신 폐하를 지켜 주시기를 바랍니다. 아멘.
+
+Opto tamen tibi etiam atque etiam incrementa pietatis, qua nihil Dominus praestantius dedit; ut per tuam clementiam Ecclesia Dei sicut innocentium pace et tranquillitate gratulatur, ita etiam reorum absolutione laetetur. Ignosce maxime his, qui non ante peccarunt. Dominus clementiam tuam conservet, Amen.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-61/index.html#p-7
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 61. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1237-1238. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167433.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

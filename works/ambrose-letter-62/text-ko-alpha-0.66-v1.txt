@@ -1,0 +1,52 @@
+서신 62번 · 테오도시우스 황제에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.66
+수록 범위: 미뉴판 62번, CSEL 별집 3번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html
+원자료 SHA-256: 3340a80f2583ce2e28e2390c9d7173ccd2bd55c14de857e15cf56c19115c5775
+
+형식: 한국어
+
+§1
+암브로시우스가 테오도시우스 황제 폐하께 올립니다. 지극히 복되고 존엄하신 황제 폐하, 제가 얼마 전에도 자비로우신 폐하께 두 번이나 글을 올렸지만 그저 받은 말씀에 걸맞게 답례를 했다는 것만으로는 제 마음이 차지 않았습니다. 자비로우신 폐하께서 제게 베풀어 주신 은혜가 너무도 많아 무슨 일을 해도 제가 진 빚을 다 갚을 길이 없기 때문입니다.
+
+번역 주석
+1. 미뉴판 1238열의 발신자 표기는 Ambrosius다. CSEL 별집 3번으로 수록되었다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-1
+
+§2
+그래서 폐하의 침실을 맡은 관리를 통해 자비로우신 폐하께 감사드리고 문안의 도리를 다할 첫 기회를 놓칠 수 없었습니다. 특히 그 전에 제가 편지를 올리지 못한 것이 피치 못할 사정 때문이 아니라 게으름 때문이었다고 생각하실까 염려했습니다. 그러므로 경건하신 폐하께 마땅히 드려야 할 문안을 올릴 기회를 찾아야 했습니다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-2
+
+§3
+그래서 제 아들인 펠릭스 집사에게 이 편지를 가지고 가게 했습니다. 그가 저를 대신하여 문안의 도리를 다하고 자비를 구하며 폐하의 어머니인 교회로 피신한 이들의 사정도 말씀드리도록 했습니다. 그들의 눈물을 차마 지켜볼 수 없어 자비로우신 폐하께서 오시기 전에 제 간청부터 먼저 올리지 않을 수 없었습니다.
+
+번역 주석
+1. 황제에게 피신한 이들의 사정을 알리도록 펠릭스 집사를 보낸다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-3
+
+§4
+저희가 청하는 일은 큽니다. 그러나 저희가 청을 올리는 분은 주님께서 유례없는 놀라운 일을 허락하셨고 그 자비를 저희가 잘 아는 분입니다. 저희에게는 폐하의 경건이 보증입니다. 그래서 더 큰 기대를 품고 있음을 고백합니다. 폐하께서 용기로 스스로를 이기셨듯이 경건으로도 스스로를 이기셔야 하기 때문입니다. 폐하의 승리는 옛날 거룩한 모세와 눈의 아들 여호수아와 사무엘과 다윗이 받은 승리처럼 옛일과 옛 기적들의 전례를 따라 사람의 셈으로가 아니라 하늘의 은혜가 쏟아져 주어진 것으로 여겨집니다. 이 일에도 그토록 큰 승리를 얻게 해 주었던 경건을 한결같이 베풀어 주시기를 청합니다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-4
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 62. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1238-1239. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167433.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

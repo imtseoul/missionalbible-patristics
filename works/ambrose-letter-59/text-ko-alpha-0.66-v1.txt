@@ -1,0 +1,55 @@
+서신 59번 · 세베루스 감독에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.66
+수록 범위: 미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html
+원자료 SHA-256: 6b47e1642c2832901307ef736f60e050e57bcdaeb184108e5b010479b6784c86
+
+형식: 한국어
+
+§1
+암브로시우스가 세베루스 감독에게. 우리 형제요 동료 장로인 야고보가 페르시아의 가장 깊숙한 곳에서 길을 떠나 쉴 곳으로 캄파니아의 해안과 그대들 고장의 아름다운 경치를 택했습니다. 오랜 수고를 마친 뒤 여생을 보낼 곳으로 그가 어디에 가면 이 세상의 풍파와는 상관없는 듯한 평안을 누릴 수 있으리라고 믿었는지 그대도 아시겠지요.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-1
+
+§2
+그대들 고장의 바닷가는 위험에서 멀리 떨어져 있을 뿐 아니라 온갖 소음에서도 벗어나 있어 감각에 평온을 불어넣습니다. 걱정이 무섭고 사납게 들끓던 마음을 품위 있는 안식으로 이끕니다. 그래서 다윗이 거룩한 교회를 두고 한 말이 모두에게 해당하면서도 그대들에게 특히 꼭 들어맞는 듯합니다. “그분이 바다 위에 그 터를 닦으시고 강물 위에 그 자리를 마련하셨다.” 이민족의 침입과 전쟁의 참혹함에서 자유로운 마음은 기도할 여유를 얻어 하나님을 섬기고 주님의 일을 돌보며 평화롭고 고요한 삶에 보탬이 되는 일을 가꿉니다.
+
+번역 주석
+1. 시 24:2 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-2
+
+§3
+그러나 우리는 이민족의 소요와 전쟁의 폭풍에 그대로 노출되어 온갖 괴로움이 들끓는 바다 한복판에 있습니다. 이런 수고와 위험을 겪는 대가로 도리어 장차 올 삶에 더 큰 위험을 쌓아 갑니다. 그러니 예언자의 이 노래가 우리를 두고 한 말처럼 들립니다. “나는 수고의 대가로 에티오피아 사람들의 장막을 보았다.”
+
+번역 주석
+1. 합 3:7 참조. 암브로시우스는 그리스어 성경에 따라 에티오피아 사람들의 장막이라고 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-3
+
+§4
+장차 이루어질 완성의 실상이 이 세상의 어둠에 가려져 있습니다. 우리는 이 몸 안에서 이미 오래전부터 그토록 무겁게 탄식하고 있으며 나도 이 몸을 입고 이제 쉰세 해를 보냈습니다. 이런 어둠 속에서 우리가 에티오피아 사람들의 장막에 천막을 치고 미디안 주민들과 함께 사는 셈이 아니겠습니까? 그들은 어두운 행위를 저질렀음을 스스로 알기에 죽을 수밖에 없는 사람에게서조차 심판받기를 두려워합니다. “영에 속한 사람은 모든 것을 판단하지만 자신은 누구에게도 판단받지 않습니다.” 형제여, 평안하십시오. 지금까지 그랬듯이 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+번역 주석
+1. 고전 2:15 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-4
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 59. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1232-1233. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167416.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
