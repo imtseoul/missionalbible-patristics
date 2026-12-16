@@ -1,0 +1,114 @@
+서신 65번 · 심플리키아누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.68
+수록 범위: 미뉴판 65번, CSEL 정규 서신 2번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html
+원자료 SHA-256: fad18944e95e85b3f6305054954156e7ebcabd46601e59cfd77d80faf03b15de
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 심플리키아누스에게 문안합니다. 그대는 모세가 제사를 드리고 주님께 화목의 제물들을 바친 뒤 피의 절반은 대접들에 담고 절반은 제단에 쏟은 대목을 읽다가 그 뜻이 궁금해졌다고 내게 알려 왔습니다. 그런데 그대 자신이 무엇을 의아해하셔서 우리에게 물으십니까? 그대는 신앙을 위하여, 또 하나님을 아는 지식을 얻으려고 온 세상을 두루 다니셨고 이 삶의 모든 시간을 낮에도 밤에도 날마다 이어지는 독서에 바치셨습니다. 특히 지성이 예리하여 정신으로만 파악할 수 있는 것들까지 꿰뚫어 보십니다. 철학자들의 책이 진리에서 얼마나 벗어났는지를 자주 밝혀 주시지 않았습니까? 또 그 책들 가운데는 어찌나 내용이 빈약한지 저자들의 목숨이 다하기 전에 글에서 할 말부터 떨어진 책이 많다는 것도 밝혀 주셨습니다.
+
+AMBROSIUS SIMPLICIANO salutem. Motum te, cum legeres, significasti mihi, quid sibi velit, quod Moyses post oblatum sacrificium, et immolatas Domino salutares hostias, dimidiam partem sanguinis in crateras miserit, dimidiam autem ad altare effuderit. Sed quid est, quod ipse dubites, et a nobis requiras; cum fidei et acquirendae cognitionis divinae gratia totum orbem peragraveris, et quotidianae lectioni nocturnis ac diurnis vicibus omne vitae hujus tempus deputaveris, acri praesertim ingenio etiam intelligibilia complectens, ut pote qui etiam philosophiae libros, quam a vero sint devii demonstrare soleas et plerosque tam inanes esse, ut prius scribentium in suis scriptis sermo, quam vita eorum defecerit.
+
+번역 주석
+1. 출 24:5-8 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-1
+
+§2
+그러나 돈을 한데 모으는 것처럼 서로 말을 나누는 일도 큰 쓸모가 있고 이런 교류에서 모두에게 유익한 가장 큰 성과를 얻으니 저렇게 피를 나누는 일이 얼마나 놀라운지 말하지 않을 수 없습니다. 피의 한 부분은 행실에 관한 지혜의 가르침을, 나머지 한 부분은 신비에 관한 가르침을 가리키는 듯합니다. 대접들에 담긴 쪽은 행실에 관한 것이고 제단에 쏟는 쪽은 신비에 관한 것입니다. 후자는 하나님의 선물과 영감으로 사람들의 마음에 부어져 그들이 하나님께 합당하고 믿음이 충만한 생각을 품게 하기 때문입니다.
+
+Tamen quia collatio sermonis, ut pecuniae, magno est usui, atque ea maximus in commune emolumentum negotiationis profectus paratur, quam mirabilis sit ista sanguinis divisio, reticere non queo. Pars enim ejus moralem sapientiae disciplinam videtur significare, pars mysticam. Illa quae in crateras mittitur, moralis est: haec quae ad altare effunditur, mystica; eo quod divino munere et aspiratione quadam humanis infundatur mentibus, ut convenientia et fidei plena de Deo sentiant.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-2
+
+§3
+실제로 그분의 위엄과 하늘의 일들을 말한 사도들이나 거룩한 예언자들은 계시를 통해 자신에게 드러난 것만 감히 말했습니다. 그래서 바울은 자기가 낙원에 이끌려 올라갔고 사람이 입에 담아서는 안 되는 말을 들었다고 편지에 증언했습니다. 스데반 역시 하늘이 열리고 예수께서 하나님 오른쪽에 서 계시는 모습을 보았습니다. 예언자 다윗은 앉아 계시는 모습을 보았습니다. 모세야 더 말해서 무엇하겠습니까? 성경은 이집트 땅에서 행한 온갖 표징과 기적 가운데 주님과 얼굴을 마주하여 그분을 알았던 모세 같은 예언자가 이스라엘에 다시 일어나지 않았다고 합니다.
+
+Denique qui locuti sunt de ejus majestate, et de coelestibus, vel apostoli, vel sancti prophetae, nonnisi ex revelatione demonstrata sibi loqui ausi sunt. Unde Paulus et raptum se in paradisum, et audisse se verba, quae non licet homini loqui, in epistola sua testificatus est: Stephanus quoque vidit coelos apertos, et Jesum ad dexteram Dei stantem: et David propheta vidit sedentem. Nam de Moyse quid loquar, de quo dicit Scriptura, quod non surrexit amplius propheta in Israel, sicut Moyses, qui scivit Dominum facie ad faciem, in omnibus signis et prodigiis, quae fecit in terra Aegypti.
+
+번역 주석
+1. 고후 12:4 및 행 7:56, 신 34:10-12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-3
+
+§4
+그러므로 신비에 속한 몫은 하나님께 부어 드립니다. 하나님께서는 당신이 아버지로서 낳으신 신적 지혜의 광채로 영혼의 활력에 불을 붙이고 정신을 비추십니다. 하나님의 지혜는 그리스도이십니다. 요한은 그리스도의 가슴에 기대어 있었습니다. 지혜의 그 으뜸가는 은밀한 곳에서 하나님의 신비들을 길어 올렸다는 사실이 드러나게 하려는 것이었습니다. 실로 요한 자신이 받은 선물을 알았기에 이 사실을 기록했습니다. 자기가 받은 것을 제 것이라고 주장하거나 자기 재능 덕분으로 돌리기를 두려워했기 때문입니다. 또 주님 자신도 입을 열어 사도들에게 “성령을 받으십시오”라고 하셨습니다. 이로써 모세에게 “내가 네 입을 열고 무슨 말을 해야 할지 가르쳐 주겠다”라고 하신 분이 바로 자신임을 밝히셨습니다. 그러므로 이 신적 지혜는 말로 다 할 수 없고 아무것도 섞이지 않고 썩지 않으며 성도들의 영혼에 자신의 은혜를 부어 주고 지식을 열어 보여 자신의 영광을 바라보게 합니다.
+
+Mystica ergo Deo libatur, qui splendore divinae sapientiae, cujus pater et genitor est, inflammat animae vigorem ac mentem illuminat. Sapientia autem Dei Christus, in cujus pectore recumbebat Joannes, ut de principali illo secretoque sapientiae hausisse divina proderetur mysteria. Denique ipse conscius muneris hoc scripsit, qui sibi, quod acceperat, vindicare, et suo assignare ingenio reformidabat. Sed et ipse Dominus dicebat apostolis, os suum aperiens: Accipite Spiritum sanctum; quo declaravit se esse, qui Moysi dixerat: Ego aperiam os tuum, et instruam te quid debeas loqui. Ergo haec sapientia divina, inenarrabilis, impermixta atque incorrupta sanctorum animis sui infundit gratiam, et cognitionem revelat, ut speculentur ejus gloriam.
+
+번역 주석
+1. 요 13:23 및 요 20:22, 출 4:12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-4
+
+§5
+반면에 대접들에 붓고 거기서 받아 마시는 것은 행실에 관한 지혜의 가르침입니다. 그러므로 대접들은 감각을 받아들이는 그릇입니다. 두 눈이 대접이고 귀와 코와 입도 대접이며 제 기능에 맞는 다른 지체들도 그렇습니다. 눈은 시각을 받아 보고 귀는 청각을 받아 듣고 코는 냄새를 맡으며 입은 맛을 봅니다. 다른 지체들도 마찬가지입니다. 사제직과 예언자 직무의 으뜸이신 저 말씀이 이 대접들에 당신 피를 나누어 부어 주십니다. 이성이 없는 부분에 생명을 주고 숨을 불어넣어 이성을 지니게 하시려는 것입니다.
+
+Illa autem moralis sapientiae disciplina est, quae mittitur in crateras, et ex illis percipitur atque hauritur. Crateres igitur sensuum receptacula. Crateres oculi sunt duo, aures sunt, nares sunt, os quoque, et aliae partes convenientes muneri; oculi enim visum recipiunt et ministrant, auditum aures, odorem nares, ora gustatum, et caetera. In istos crateres Verbum illud, in quo est principatus sacerdotii vel prophetiae, effundit sanguinis sui partes, ut vivificet atque animet irrationabiles portiones, et faciat rationabiles.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-5
+
+§6
+실제로 모세는 율법의 계명들을 하나하나 들어 백성에게 선포한 뒤 지성으로 깨닫는 저 증거궤와 등잔대와 분향단에 관한 관상의 뜻을 말하려 할 때 제물을 잡고 부어 드리는 제사를 드렸습니다. 피의 일부는 거룩한 제단에 쏟고 일부는 대접들에 부었습니다.
+
+Denique ubi Legis praecepta enumeravit atque annuntiavit populo, theoriam postea intelligibilis illius arcae testimonii, vel candelabri, vel thymiamaterii locuturus, immolavit hostias et libavit, sanguinis partem affundens altaribus sacris, partem autem infundens crateribus.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-6
+
+§7
+이처럼 신비에 속한 지혜 곧 신적인 지혜와 행실에 관한 지혜가 나뉩니다. 로고스는 영혼들과 덕을 가르시는 분입니다. 로고스 곧 하나님의 말씀은 힘 있고 날카로워 영혼을 가르기까지 꿰뚫고 들어가며 덕도 구별하고 나눕니다. 그분을 섬기는 모세는 피를 나누어 덕의 종류를 구분했습니다.
+
+Fit ergo divisio mysticae illius, hoc est, divinae moralisque sapientiae. Λόγος enim divisor est animarum atque virtutum: λόγος autem verbum Dei validum et acutum, quod pertransit ac penetrat usque ad divisionem animae, virtutes quoque distinguit et dividit; cujus minister Moyses divisione sanguinis virtutum genera distinxit.
+
+번역 주석
+1. 히 4:12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-7
+
+§8
+율법이 무엇보다 앞서 선포하는 것은 그리스도의 오심이며 미리 그려 보이는 것은 그분의 수난입니다. 그러니 이 화목의 제물이 바로 하나님이신 말씀께서 자신 안에서 바치시고 당신 몸으로 희생하신 그 제물인지 살펴보십시오. 말씀께서는 먼저 복음에서, 더 일찍이는 율법에서도 행실에 관한 가르침을 주셨습니다. 또 몸소 인내하시며 직접 행하신 일로 그 가르침을 보여 주셨습니다. 마치 대접들에 붓듯이 우리의 품행과 감각 속에 지혜의 실체와 생명 자체를 쏟아부으신 것입니다. 그 힘으로 사람들의 정신을 살려 덕의 씨를 기르고 경건의 가르침을 따르게 하셨습니다. 그러고 나서 제단으로 나아가 당신이 바친 제물의 피를 쏟으셨습니다.
+
+Et quia nihil prae caeteris in Lege, nisi Christi adventus annuntiatur, atque ejus praefiguratur passio; vide ne ista sit hostia salutaris, quam Verbum Deus in semetipso obtulit, atque in suo immolavit corpore: quod primo moralem in Evangelio, sed etiam in Lege docuit disciplinam, et in sua patientia atque in ipso actu et opere monstravit, tamquam in crateras, ita in mores nostros sensusque transfundens velut substantiam quamdam et vitalia ipsa sapientiae, quibus mentes hominum vivificavit ad virtutis seminarium, et instituta pietatis: deinde accedens ad altare, effudit hostiae suae sanguinem.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-8
+
+§9
+이 대목을 이렇게 받아들이더라도 내 생각에는 경건한 해석입니다. 솔로몬을 따라 읽으려 하셔도 똑같이 잘 들어맞습니다. 예언자 모세가 대접들에 피를 담았으므로 그대는 그 피가 바로 지혜에 관하여 기록한 말씀에 나오는 것임을 알아볼 수 있습니다. 지혜가 자기 대접에 포도주를 섞고 어리석음을 버리고 지혜를 구하라고 했습니다. 그러므로 대접에서 지혜를 길어 마시고 가르침을 길어 마시며 깨달음과 꾸지람을 길어 마십니다. 삶을 바로잡는 힘, 품행과 생각을 절제하는 힘, 경건의 은혜, 덕의 성장과 풍요의 샘도 거기서 길어 마십니다.
+
+Itaque sive ita haec accipias, pius, ut arbitror, sensus est: sive secundum Salomonem velis, concurrit aeque, ut quia sanguinem misit in crateras Moyses propheta, cognoscas ipsum esse sanguinem, de quo scriptum est quia sapientia miscuit in cratere vinum suum, dicens ut relinquerent insipientiam, et quaererent sapientiam. Hauritur ergo de cratere sapientia, hauritur disciplina, hauritur intellectus, hauritur correctio, hauritur vitae emendatio, hauritur morum et consiliorum temperatio, pietatis gratia, virtutis incrementum, fons ubertatis.
+
+번역 주석
+1. 잠 9:2-6 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-9
+
+§10
+피를 제단에 쏟는 일은 세상을 씻는 일, 모든 죄를 용서하는 일로 이해할 수 있습니다. 많은 이의 죄를 없애기 위해 그 피를 제물로 제단에 쏟으시기 때문입니다. 제물은 어린양입니다. 그러나 이성이 없는 짐승의 본성을 지닌 양이 아니라 하나님의 권능을 지닌 어린양이십니다. 그분을 두고 “보라, 하나님의 어린양이시다. 보라, 세상의 죄를 없애시는 분이시다”라고 했습니다. 그분은 피로 모든 이의 잘못을 씻으셨을 뿐 아니라 하나님의 권세로 용서하셨습니다. 수난의 제단 바로 위에서 그분의 옆구리에서 물과 피가 흘러나왔는데 그대가 보기에도 그분이 당신의 피를 쏟으신 것이 아닙니까? 평안하십시오. 지금까지 그랬듯이 부모의 정으로 우리를 사랑해 주십시오.
+
+Quod vero ad altare effundit sanguinem, ut intelligas licet ablutionem mundi, remissionem omnium peccatorum. Etenim sanguinem illum ad altare quasi hostiam effundit ad multorum exhaurienda peccata. Agnus enim hostia est, sed agnus non irrationabilis naturae, sed divinae potentiae, de quo dictum est: Ecce agnus Dei, ecce qui tollit peccata mundi. Non solum enim mundavit sanguine delicta universorum, sed etiam divina potestate donavit. An non tibi videtur effudisse sanguinem suum, de cujus latere supra ipsum passionis altare aqua cucurrit et sanguis? Vale, et nos parentis affectu dilige, ut facis.
+
+번역 주석
+1. 요 1:29 및 요 19:34 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-65/index.html#p-10
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 65. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1274-1277. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167435.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

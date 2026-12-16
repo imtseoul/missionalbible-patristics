@@ -1,0 +1,52 @@
+서신 68번 · 로물루스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.68
+수록 범위: 미뉴판 68번, CSEL 정규 서신 44번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-68/index.html
+원자료 SHA-256: ca0cc39e51dd0ce91d84f07607531cd94da64e8abb6327a2be3d1215df184921
+
+형식: 한국어
+
+§1
+암브로시우스가 로물루스에게. 시골에 계신 그대가 어째서 하나님이 “내가 하늘을 놋으로, 땅을 쇠로 만들겠다”라고 하신 까닭을 굳이 내게 물어야겠다고 생각하셨는지 의아합니다. 하나님께서 기꺼이 풍요를 베푸실 때 날씨가 얼마나 온화하고 하늘이 얼마나 너그러운지는 밭의 모습과 지금 눈앞의 풍작이 가르쳐 줄 수 있기 때문입니다. 반대로 흉년이 들면 만물이 얼마나 굳게 닫히며 공기는 얼마나 빽빽해져 놋처럼 단단하게 굳은 듯 보이는지도 알 수 있습니다. 그래서 다른 곳에서도 엘리야 시대에 삼 년 육 개월 동안 하늘이 닫혔다고 읽습니다.
+
+번역 주석
+1. 신 28:23 및 눅 4:25 참조. 라틴어 aes는 놋을, aer는 공기를 뜻한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-68/index.html#p-1
+
+§2
+그러므로 놋 하늘은 하늘이 닫혀 땅이 그 혜택을 누리지 못한다는 뜻입니다. 땅도 소출을 내지 않고 평소에는 자상한 어머니처럼 품에 안아 기르던 씨앗을 뿌려 주어도 마치 원수처럼 매정하게 생명을 길러 낼 밭에서 밀어낼 때에는 쇠가 됩니다. 쇠가 언제 열매를 맺습니까? 놋이 언제 큰비를 쏟습니까?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-68/index.html#p-2
+
+§3
+그러므로 하나님께서는 이 말씀으로 불경한 이들에게 비참한 기근이 닥치리라고 경고하십니다. 모든 이의 주인이요 아버지이신 분께 자녀로서 공경을 바칠 줄 모르니 아버지의 자애로 받던 양식을 잃을 것입니다. 그들에게는 공기가 엉겨 금속처럼 딱딱해져 하늘이 놋이 될 것입니다. 땅은 쇠가 되어 제 소산을 낼 줄 모르고 궁핍에 으레 따르는 불화의 씨를 뿌릴 것입니다. 먹을 것이 없으면 남이 입는 손해로 자기 굶주림을 덜려고 남의 것을 빼앗아 쓰기 때문입니다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-68/index.html#p-3
+
+§4
+게다가 주민들이 저지른 잘못 때문에 하나님의 진노로 전쟁까지 닥친다면 땅은 참으로 쇠가 됩니다. 곡식처럼 빽빽이 선 무기들이 흉흉하게 솟고 땅이 본래 내던 열매는 자취를 감춥니다. 형벌을 내는 데는 비옥하고 양식을 내는 데는 메마른 땅입니다. 그러면 풍요는 어디 있습니까? 주님께서 말씀하십니다. “보라, 내가 너희에게 빵을 비처럼 내린다.” 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+번역 주석
+1. 출 16:4 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.68/ambrose-letter-68/index.html#p-4
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 68. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1284-1285. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167435.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
