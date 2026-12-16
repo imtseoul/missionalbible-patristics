@@ -8,14 +8,12 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.61/ambrose-letter-37/passages.json",
-    "releases/alpha-0.61/ambrose-letter-38/passages.json",
-    "releases/alpha-0.61/ambrose-letter-39/passages.json"
+    "releases/alpha-0.62/ambrose-letter-40/passages.json",
+    "releases/alpha-0.62/ambrose-letter-41/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.61/ambrose-letter-37/passages.jsonl",
-    "releases/alpha-0.61/ambrose-letter-38/passages.jsonl",
-    "releases/alpha-0.61/ambrose-letter-39/passages.jsonl"
+    "releases/alpha-0.62/ambrose-letter-40/passages.jsonl",
+    "releases/alpha-0.62/ambrose-letter-41/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -1059,6 +1057,10 @@
     "releases/alpha-0.61/ambrose-letter-38/passages.jsonl",
     "releases/alpha-0.61/ambrose-letter-39/passages.json",
     "releases/alpha-0.61/ambrose-letter-39/passages.jsonl",
+    "releases/alpha-0.62/ambrose-letter-40/passages.json",
+    "releases/alpha-0.62/ambrose-letter-40/passages.jsonl",
+    "releases/alpha-0.62/ambrose-letter-41/passages.json",
+    "releases/alpha-0.62/ambrose-letter-41/passages.jsonl",
     "releases/alpha-0.7/clement-1-corinthians/passages.json",
     "releases/alpha-0.7/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.7/didache/passages.jsonl",
@@ -6311,6 +6313,26 @@
       "sha256": "57ba11ba503fe5d651453176bd1d2241d7092e20512c6b928f1e116c12e51bb2",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/ce0d35661019cc876e06f01041f34db8a0cbfc24/releases/alpha-0.61/ambrose-letter-39/passages.jsonl"
     },
+    "releases/alpha-0.62/ambrose-letter-40/passages.json": {
+      "git_blob": "574a662ae6009e5e82c58f7db78ed0e8d2510e97",
+      "sha256": "d7db8fe2c5ab0c8bd29f846430684f191592f21a3de5229a0541f4ee578c6320",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/releases/alpha-0.62/ambrose-letter-40/passages.json"
+    },
+    "releases/alpha-0.62/ambrose-letter-40/passages.jsonl": {
+      "git_blob": "9d8566bdbbbb2f0c0c0d1e72a7c5d01ac933220e",
+      "sha256": "3e0631de26f1b7e8835fb01590f386c85dbd2aa936df4369fcde8efab2fa2493",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/releases/alpha-0.62/ambrose-letter-40/passages.jsonl"
+    },
+    "releases/alpha-0.62/ambrose-letter-41/passages.json": {
+      "git_blob": "aa0a73e8f2e1262abcf8eec0915be7e051d838f6",
+      "sha256": "e564c4d49cf440080a2b412dac4a1d85bbea2e68dac7ff805205f49dbf6d2ae5",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/releases/alpha-0.62/ambrose-letter-41/passages.json"
+    },
+    "releases/alpha-0.62/ambrose-letter-41/passages.jsonl": {
+      "git_blob": "2beac6faeef8a1a485b803986f82087c15dc7323",
+      "sha256": "c1a9847ee0d4160a5ca8594c174b78ae7759baadba4b277d461f32929566f2d4",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/releases/alpha-0.62/ambrose-letter-41/passages.jsonl"
+    },
     "releases/alpha-0.7/clement-1-corinthians/passages.json": {
       "git_blob": "e53dc68fbdf7b1d723c462a8ea9c3294b9b3d6f2",
       "sha256": "1e7e91d142a7506be3edac511bdfb8e09e8f3c0f0114bb29244ee528704e4367",
@@ -6543,7 +6565,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.61",
+  "latest_release": "alpha-0.62",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/ce0d35661019cc876e06f01041f34db8a0cbfc24/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/"
 }
