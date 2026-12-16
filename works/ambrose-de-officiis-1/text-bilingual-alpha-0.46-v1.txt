@@ -1,0 +1,103 @@
+직무론 1권
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.46
+수록 범위: 전 3권 가운데 제1권 제21장 90-97절 발췌. 21장 전체를 수록한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html
+원자료 SHA-256: 372cbab5e330eac122ee04d1dd797b5f3a8e71c2a1d0163c053097ddd4cda543
+
+형식: 한국어·원어 병기
+
+21.90
+화를 내지 않도록 조심하십시오. 미리 막을 수 없다면 억누르십시오. 분노는 사람을 죄로 꾀는 나쁜 유혹입니다. 마음을 송두리째 뒤흔들어 이성이 발붙일 틈도 주지 않습니다. 가장 좋은 길은 할 수 있는 대로 몸에 익히고 마음을 기울이고 뜻을 세워 평온한 품행이 제 본성이 되게 하는 것입니다. 그러나 마음의 격동은 대개 타고난 성품과 습관에 깊이 뿌리내려 뽑아 버릴 수도 피할 수도 없습니다. 그럴 때는 기미를 알아차리는 대로 이성으로 누르십시오. 어떻게 피할지 미처 내다보고 대책을 세우기도 전에 분노가 그대 마음을 사로잡았다면, 그 격한 감정을 어떻게 이기고 화를 가라앉힐지 깊이 생각하십시오. 할 수 있으면 분노에 맞서고, 할 수 없으면 한발 물러서십시오. “진노에 자리를 내어 드리십시오”라고 기록되어 있습니다.
+
+Caveatur iracundia, aut si praecaveri non potest, cohibeatur; mala enim illex peccati indignatio est: quae ita animum perturbat, ut rationi non relinquat locum. Primum est igitur, si fieri potest, ut morum tranquillitas usu quodam, affectione, proposito, in naturam vertatur. Deinde quoniam ita plerumque motus infixus est naturae ac moribus, ut evelli atque evitari non queat: si praevideri potuerit, ratione reprimatur. Aut si prius occupatus fuerit animus ab indignatione, quam consilio prospici ac provideri potuerit, ne occuparetur: meditare quomodo motum animi tui vincas, iracundiam temperes. Resiste irae, si potes: cede, si non potes; quia scriptum est: Date locum irae.
+
+번역 주석
+1. 롬 12:19의 “진노에 자리를 내어 드리십시오”를 분노가 커지기 전에 물러서라는 권면에 적용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-90
+
+21.91
+야곱은 화가 난 형에게 경건한 마음으로 양보했습니다. 그는 리브가, 곧 인내의 권고를 받아 형의 분노를 더 돋우느니 차라리 집을 떠나 타향살이를 하다가 형의 화가 누그러졌다고 여길 때 돌아오기로 했습니다. 그 때문에 야곱은 하나님께 그토록 큰 은혜를 입었습니다. 그 뒤에는 또 얼마나 정성껏 형을 섬기고 얼마나 많은 선물을 바쳐 형과 화해했습니까! 형은 동생에게 축복을 빼앗긴 일은 잊고 동생이 찾아와 용서를 구한 일을 기억했습니다.
+
+Jacob fratri indignanti pie cessit, et Rebeccae, id est, patientiae instructus consilio, abesse maluit et peregrinari, quam excitare fratris indignationem; et tunc redire, cum fratrem mitigatum putaret. Et ideo tantam apud Deum invenit gratiam. Quibus deinde obsequiis, quantis muneribus fratrem ipsum reconciliavit sibi; ut ille praereptae benedictionis non meminisset, meminisset delatae satisfactionis!
+
+번역 주석
+1. 야곱이 에서를 떠나는 장면은 창 27:41-45, 선물을 준비하고 형과 화해하는 장면은 창 32:13-21과 창 33:1-11 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-91
+
+21.92
+그러므로 분노가 그대를 앞질러 와서 마음을 사로잡고 그대 안에 치밀어 올라도 그대의 자리를 떠나지 마십시오. 그대의 자리는 인내입니다. 그대의 자리는 지혜입니다. 그대의 자리는 이성입니다. 그대의 자리는 분노를 가라앉히는 데 있습니다. 말대꾸하는 상대의 고집에 마음이 흔들리고 그 비뚤어진 태도에 화가 나거든, 마음을 가라앉힐 수 없다 해도 혀는 억누르십시오. 성경에 이렇게 기록되어 있습니다. “그대의 혀가 악한 말을 하지 못하게 하고 입술이 속이는 말을 하지 못하게 하십시오. 그런 다음 평화를 찾고 그 뒤를 따르십시오.” 거룩한 야곱이 누린 저 평화를 보십시오. 그 평화로 우선 그대의 마음을 가라앉히십시오. 그럴 힘이 없거든 그대의 혀에 재갈을 물리십시오. 그런 다음 화해하기에 힘쓰는 일을 소홀히 하지 마십시오. 세상의 웅변가들은 우리 선조들에게서 이런 가르침을 가져다 자기들 책에 실었습니다. 그러나 이 생각을 처음 말한 분에게 그 영예가 돌아갑니다.
+
+Ergo si praevenerit et praeoccupaverit mentem tuam iracundia, et ascenderit in te, non relinquas locum tuum. Locus tuus patientia est, locus tuus sapientia est, locus tuus ratio est, locus tuus sedatio indignationis est. Aut si te contumacia respondentis moverit, et perversitas impulerit ad indignationem: si non potueris mitigare mentem, reprime linguam tuam. Sic enim scriptum est: Cohibe linguam tuam a malo, et labia tua ne loquantur dolum. Deinde inquire pacem, et sequere eam. Pacem illam sancti Jacob vide, qua tu primum sedato animum: si non praevalueris, frenos linguae impone tuae: deinde reconciliationis studium non praetermittas. Haec oratores saeculi de nostris usurpata in suis posuere libris: sed ille sensus hujus habet gratiam, qui prior dixit.
+
+번역 주석
+1. 시 34:13-14에서 혀를 악에서 지키라는 가르침과 평화를 찾으라는 가르침을 잇는다. 라틴어판에서는 시편 33편이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-92
+
+21.93
+그러므로 화내기를 피합시다. 아니면 적어도 화를 다스립시다. 분노 때문에 칭찬받을 일이 깎이거나 잘못이 더 커지지 않도록 합시다. 화를 가라앉히는 것은 결코 작은 일이 아닙니다. 처음부터 전혀 동요하지 않는 것에 못지않습니다. 하나는 우리 노력에 달렸고 다른 하나는 타고난 성품에 달렸습니다. 아이들이 화를 내는 모습에는 해가 없습니다. 씁쓸하기보다는 오히려 사랑스럽습니다. 아이들은 서로 금세 화를 내도 쉽게 풀고 전보다 더 다정하게 서로에게 달려갑니다. 속임수를 쓰거나 꾀를 부려 서로를 대할 줄 모릅니다. 그런 아이들을 업신여기지 마십시오. 주님께서 이 아이들을 두고 말씀하셨습니다. “너희가 돌아서서 이 아이와 같이 되지 않으면 하늘나라에 들어가지 못할 것이다.” 하나님의 능력이신 주님 자신도 어린아이처럼 모욕을 당하셔도 모욕으로 갚지 않으셨고, 매를 맞으셔도 맞받아치지 않으셨습니다. 그러므로 그대도 아이처럼 당한 모욕을 마음에 담아 두지 말고 악의를 품고 행동하지 않도록 자신을 다스리십시오. 그대에게서 나오는 것은 모두 순수해야 합니다. 남들이 그대에게 어떻게 갚는지 따지지 마십시오. 그대의 자리를 지키고 마음의 꾸밈없음과 깨끗함을 지키십시오. 상대가 화를 낸다고 화로 응수하지 말고, 어리석게 군다고 어리석음으로 맞서지 마십시오. 한 가지 잘못이 금세 다른 잘못을 불러냅니다. 돌을 서로 문지르면 불꽃이 튀지 않습니까?
+
+Vitemus ergo, aut temperemus iracundiam; ne sit ejus aut in laudibus exceptio, aut in vitiis exaggeratio. Non mediocre est mitigare iracundiam: non inferius quam omnino non commoveri. Hoc nostrum est, naturae illud. Denique commotiones in pueris innoxiae sunt, quae plus habent gratiae, quam amaritudinis. Et si cito pueri inter se moventur, facile sedantur, et majori suavitate in se recurrunt. Nesciunt se subdole artificioseque tractare. Nolite hos contemnere pueros, de quibus Dominus ait: Nisi conversi fueritis, et efficiamini sicut puer iste, non intrabitis in regnum coelorum. Itaque et ipse Dominus, hoc est, Dei virtus, sicut puer, cum malediceretur, non remaledixit: cum percuteretur non repercussit. Ita ergo te compara, ut quasi puer injuriam non teneas, malitiam non exerceas: omnia a te innocenter proficiscantur. Non consideres quid ab aliis in te revertatur. Locum tuum serva, simplicitatem et puritatem tui pectoris custodi. Noli respondere irato ad iracundiam ejus, sive imprudenti ad imprudentiam. Cito culpa culpam excutit. Si lapides teras, nonne ignis erumpit?
+
+번역 주석
+1. 마 18:3과 벧전 2:23 참조. 암브로시우스는 주님께서 모욕을 되갚지 않으신 일에 매를 맞고도 맞받아치지 않으신 일을 덧붙인다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-93
+
+21.94
+이교도들은 으레 무슨 일이든 말로 부풀리곤 합니다. 그들은 타렌툼의 철학자 아르키타스가 자기 농장 관리인에게 했다는 말을 대단하게 여깁니다. “이 딱한 녀석아, 내가 화만 나지 않았어도 너를 호되게 벌했을 것이다!” 그러나 이미 그보다 앞서 다윗은 분노에 차서도 무기를 든 오른손을 멈추었습니다. 보복을 삼가는 것도 큰일인데 모욕하는 말조차 되돌려 주지 않는 것은 얼마나 더 큰일입니까? 나발에게 보복하려고 전사들이 채비를 마쳤지만 아비가일이 간청하여 그들까지 돌려세웠습니다. 여기서 우리는 제때 나서서 말리는 이의 말을 받아들일 뿐 아니라 기쁘게 여겨야 한다는 것을 배웁니다. 다윗은 얼마나 기뻤던지 보복하려는 자기 마음을 돌려놓았다며 중간에 나선 아비가일을 축복했습니다.
+
+Ferunt gentiles, ut in majus omnia verbis extollere solent Archytae Tarentini dictum philosophi, quod ad villicum suum dixerit: O te infelicem, quem afflictarem, nisi iratus essem! Sed jam David et armatam dexteram in indignatione compresserat. Et quanto plus est non remaledicere, quam non vindicare? Et bellatores adversus Nabal ad ultionem paratos, Abigail deprecatione revocaverat. Unde advertimus tempestivis quoque intercessionibus non solum cedere nos, sed etiam delectari oportere. Eo usque autem delectatus est, ut benediceret intervenientem, quod ab studio vindictae revocatus foret.
+
+번역 주석
+1. 삼상 25:18-35 참조. 그리스도께서는 모욕을 모욕으로 갚지 않으셨다. 다윗은 보복하러 나섰다가 아비가일의 간청을 듣고 멈추었으며 그를 축복했다. 암브로시우스는 분을 가라앉히는 일과 남의 만류를 기쁘게 받아들이는 일을 나란히 가르친다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-94
+
+21.95
+다윗은 이미 원수들을 두고 “그들이 내게 불의를 뒤집어씌우고 분노로 나를 괴롭혔습니다”라고 했습니다. 분노로 마음이 흔들렸을 때 그가 무슨 말을 했는지 들어 봅시다. “누가 내게 비둘기 같은 날개를 주랴? 그러면 내가 날아가 쉬련만!” 그들은 화를 돋웠으나 다윗은 평온을 택했습니다.
+
+Jam dixerat de inimicis suis: Quoniam declinaverunt in me iniquitatem, et in ira molesti erant mihi. Audiamus turbatus in ira quid dixerit: Quis dabit mihi pennas sicut columbae, et volabo, et requiescam? Illi ad iracundiam provocabant, hic tranquillitatem eligebat.
+
+번역 주석
+1. 시 55:3, 6 참조. 비둘기처럼 날아가 쉬고 싶다는 다윗의 말에서 그가 택한 평온을 읽는다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-95
+
+21.96
+그는 벌써 “화를 내되 죄를 짓지 마십시오”라고 말했습니다. 삶의 스승인 그는 타고난 감정을 뿌리 뽑기보다 가르침의 이치로 그 방향을 돌려야 한다는 것을 알고 이렇게 처신하라고 가르칩니다. “마땅히 화를 내야 할 잘못이 있을 때 화를 내십시오.” 부당한 일을 보고도 아무런 동요를 느끼지 않기란 불가능합니다. 만일 그렇다면 그것은 덕이 아니라 무감각과 무기력이라고 판단할 것입니다. 그러니 화를 내더라도 잘못을 저지르지 않도록 하십시오. 또는 이렇게 풀이할 수 있습니다. 화가 나더라도 죄를 짓지 말고 이성으로 분노를 이기십시오. 또 이렇게도 볼 수 있습니다. 화가 나면 마음이 흔들렸다는 사실을 두고 자신에게 화를 내십시오. 그러면 죄를 짓지 않을 것입니다. 자신이 쉽사리 흥분한 데 화가 나면 남에게 화내기를 그칩니다. 반대로 자기 분노가 정당하다고 입증하려 들면 화가 더 치밀어 금세 잘못을 저지릅니다. 솔로몬의 말대로 화를 다스리는 것이 성을 함락하는 것보다 낫습니다. 분노는 강한 이들마저 속이기 때문입니다.
+
+Jam dixerat: Irascimini, et nolite peccare. Moralis magister, qui naturalem affectum inflectendum magis ratione doctrinae, quam extirpandum noverat, moralia docet; hoc est, Irascimini ubi culpa est, cui irasci debeatis. Non potest enim fieri, ut non rerum indignitate moveamur: alioquin non virtus, sed lentitudo et remissio judicatur. Irascimini ergo ita, ut a culpa abstineatis. Vel sic: Si irascimini, nolite peccare, sed vincite ratione iracundiam. Vel certe sic: Si irascimini, vobis irascamini, quia commoti estis, et non peccabitis. Qui enim sibi irascitur, quia cito commotus est, desinit irasci alteri: qui autem vult iram suam justam probare, plus inflammatur, et cito in culpam cadit. Melior est autem secundum Salomonem, qui iracundiam continet, quam qui urbem capit; quia ira etiam fortes decipit.
+
+번역 주석
+1. 시 4:4와 잠 16:32 참조. 분노의 대상을 잘못된 일이나 자신의 성급함으로 돌리는 해석도 제시한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-96
+
+21.97
+그러므로 이성이 우리 마음을 가다듬기도 전에 혼란에 빠지지 않도록 조심해야 합니다. 분노나 슬픔이나 죽음에 대한 두려움이 흔히 정신을 빼놓고 뜻밖의 일격으로 우리를 쓰러뜨리기 때문입니다. 그래서 미리 생각해 두는 것이 좋습니다. 이리저리 생각하며 마음을 단련해야 갑자기 감정이 일어도 동요하지 않고 이성의 멍에와 고삐에 매여 온순해질 수 있습니다.
+
+Cavere igitur debemus, ne in perturbationes prius incidamus, quam animos nostros ratio componat; exanimat enim mentem plerumque aut ira, aut dolor, aut formido mortis, et improviso percellit ictu. Ideo praevenire pulchrum est cogitatione, quae volvendo mentem exerceat; ne repentinis excitetur commotionibus, sed jugo quodam rationis et habenis astricta mitescat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.46/ambrose-de-officiis-1/index.html#p-21-97
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, De officiis ministrorum, liber I. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 55-57. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=230903.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+전자 전사본을 미뉴의 1880년판 인쇄면에 맞춰 교정했다. 합자를 풀고 편집자 참조와 본문 안의 다른 판 쪽수를 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
