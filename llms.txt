@@ -71,7 +71,7 @@
 - [아리우스와 그 추종자들에 대한 칙령 · 콘스탄티누스 1세](https://patristics.missionalbible.org/works/constantine-arius-edict/): 콘스탄티누스 황제가 감독들과 백성에게 아리우스의 저술을 불태우라고 명령한 칙령입니다. 저술을 숨긴 사람에게는 사형을 선고하겠다고 경고합니다.
 - [니코메디아 교회에 보낸 편지 · 콘스탄티누스 1세](https://patristics.missionalbible.org/works/constantine-nicomedia-letter/): 콘스탄티누스 황제가 니코메디아 교회에 유세비우스와 테오그니스를 유배한 이유를 밝히고 새 감독을 맞으라고 촉구한 편지입니다.
 - [라오디게아의 테오도토스에게 보낸 편지 · 콘스탄티누스 1세](https://patristics.missionalbible.org/works/constantine-theodotus-letter/): 콘스탄티누스가 테오도토스에게 보낸 짧은 경고문입니다. 황제는 유세비우스와 테오그니스가 받은 처분을 들어 두 사람의 권고를 따르지 말라고 요구합니다.
-- [직무론 1권 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/): 『직무론』(『성직자의 의무』) 1권에서 1-15장과 21장, 38장을 발췌했습니다. 아비가일이 다윗을 설득한 이야기는 21장 94절에 나옵니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [직무론 1권 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/): 암브로시우스의 『직무론』(『성직자의 의무』) 1권 50장 전문입니다. 아비가일이 다윗의 보복을 막은 이야기는 21장 94절에 나옵니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 31번 · 이레나이우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-31/): 미뉴판 31번은 이레나이우스에게 보낸 편지로 CSEL 13번, 베옌카 74번에 해당합니다. 5-7절에서 참다윗은 그리스도를, 아비가일은 이방 민족 출신의 영혼과 교회를 가리킵니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 84번 · 키네기우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-84/): 키네기우스는 아버지가 원하는 혼인에 동의하지 않으면서도 자식의 도리를 지키려고 암브로시우스에게 조언을 청했습니다. 미뉴판 84번, CSEL 59번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 85번 · 시리키우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-85/): 암브로시우스는 편지를 가져온 장로 시루스가 도착하자마자 자기 직무로 돌아가려 한 일을 칭찬합니다. 미뉴판 85번, CSEL 46번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
@@ -144,7 +144,7 @@
 - [아리우스와 그 추종자들에 대한 칙령 TXT](https://patristics.missionalbible.org/works/constantine-arius-edict/text-ko-alpha-0.45-v1.txt): alpha-0.45
 - [니코메디아 교회에 보낸 편지 TXT](https://patristics.missionalbible.org/works/constantine-nicomedia-letter/text-ko-alpha-0.45-v1.txt): alpha-0.45
 - [라오디게아의 테오도토스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/constantine-theodotus-letter/text-ko-alpha-0.45-v1.txt): alpha-0.45
-- [직무론 1권 TXT](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/text-ko-alpha-0.48-v1.txt): alpha-0.48
+- [직무론 1권 TXT](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/text-ko-alpha-0.49-v1.txt): alpha-0.49
 - [서신 31번 · 이레나이우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-31/text-ko-alpha-0.46-v1.txt): alpha-0.46
 - [서신 84번 · 키네기우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-84/text-ko-alpha-0.47-v1.txt): alpha-0.47
 - [서신 85번 · 시리키우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-85/text-ko-alpha-0.47-v1.txt): alpha-0.47
@@ -217,7 +217,7 @@
 - [아리우스와 그 추종자들에 대한 칙령 한국어·원어 TXT](https://patristics.missionalbible.org/works/constantine-arius-edict/text-bilingual-alpha-0.45-v1.txt): alpha-0.45
 - [니코메디아 교회에 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/constantine-nicomedia-letter/text-bilingual-alpha-0.45-v1.txt): alpha-0.45
 - [라오디게아의 테오도토스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/constantine-theodotus-letter/text-bilingual-alpha-0.45-v1.txt): alpha-0.45
-- [직무론 1권 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/text-bilingual-alpha-0.48-v1.txt): alpha-0.48
+- [직무론 1권 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-de-officiis-1/text-bilingual-alpha-0.49-v1.txt): alpha-0.49
 - [서신 31번 · 이레나이우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-31/text-bilingual-alpha-0.46-v1.txt): alpha-0.46
 - [서신 84번 · 키네기우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-84/text-bilingual-alpha-0.47-v1.txt): alpha-0.47
 - [서신 85번 · 시리키우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-85/text-bilingual-alpha-0.47-v1.txt): alpha-0.47
