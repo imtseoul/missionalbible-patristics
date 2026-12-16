@@ -1,0 +1,44 @@
+서신 90번 · 안토니우스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.47
+수록 범위: 미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html
+원자료 SHA-256: b8615845785cf03ad7524a1e3fa55ed4da2faf4b0289f6207281141d273b2098
+
+형식: 한국어
+
+§1
+암브로시우스가 안토니우스에게 보냅니다. 그대는 내게 한 번도 침묵한 적이 없습니다. 그대의 마음속에 내가 있음을 알기에 그대가 소식 한 번 없이 나를 지나쳐 버렸다고 불평할 일도 결코 없습니다. 그대가 더 귀한 것을 내게 주시는데 어찌 그보다 못한 것을 주지 않으시겠습니까? 편지야 깊이 사랑하는 사이가 아니어도 예의를 주고받느라 많은 이에게 보내는 일이 흔하지요.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-1
+
+§2
+나는 내 마음에 비추어 그대의 마음을 헤아립니다. 우리 마음은 늘 맞닿아 있으니 내가 그대에게서, 그대가 내게서 떨어져 있다고는 생각하지 않습니다. 내게 그대의 편지가 아쉽다거나 그대에게 내 편지가 아쉬우리라는 생각도 들지 않습니다. 나는 날마다 그대를 마주하고 이야기하며 내 눈길과 관심과 온갖 정성을 그대에게 쏟고 있으니까요.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-2
+
+§3
+이렇게 그대와 만나는 일이 즐겁습니다. 내 마음에서 떼어 낼 수 없는 그대에게 솔직히 말씀드리자면, 그대의 편지는 나를 부끄럽게 합니다. 그러니 이제는 고맙다는 말씀을 그만해 주십시오. 그대들에게 마땅히 해야 할 일을 소홀히 하지 않았다고 여길 수만 있다면, 내게는 그것이 그대들을 섬긴 가장 큰 보람입니다. 평안히 지내고 우리를 사랑해 주십시오. 나도 그대를 사랑합니다.
+
+번역 주석
+1. 편지의 수신자를 한 사람으로 부르다가 마지막 단락에서 복수형 vos를 쓴다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-3
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 90. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1341-1342. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+합자와 공백을 정규화하고 별도 쪽수와 편집자 성경 참조를 본문에서 분리했다. 꺾쇠는 1880년판의 누락을 보충한 부분이다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

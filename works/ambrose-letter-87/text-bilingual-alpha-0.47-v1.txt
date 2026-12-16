@@ -1,0 +1,53 @@
+서신 87번 · 세가티우스와 델피누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.47
+수록 범위: 미뉴판 서신 87번 1-3절 전문. CSEL 82의 정규 서신 47번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-87/index.html
+원자료 SHA-256: d7b98a0d29c9440c551dbdd1e5041aac6ee875d33453ccd8919472b98caeb206
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 세가티우스와 델피누스 두 감독에게 보냅니다. 우리 아들 폴리비우스는 아프리카에서 총독으로서 재판 업무를 훌륭히 수행하고 돌아와 우리와 며칠을 보냈습니다. 그 며칠 사이에 그는 내 마음 깊이 더없이 사랑스러운 벗으로 자리 잡았습니다.
+
+AMBROSIUS SEGATIO et DELPHINO episcopis. Polybius filius noster cum de Africanis regressus partibus, in quibus proconsularem jurisdictionem egregie repraesentavit, aliquantulos nobiscum exegisset dies, summa gratia se meis visceribus infudit.
+
+번역 주석
+1. 세가티우스는 채택한 미뉴판의 수신자 표기를 따른 이름이다. 편집주에는 다른 철자도 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-87/index.html#p-1
+
+§2
+이곳을 떠나 돌아갈 때가 되자 그가 두 분께 각각 편지를 써 달라고 청했습니다. 나는 그렇게 하겠다고 약속했습니다. 그래서 편지를 한 통 구술하여 두 분의 이름을 나란히 적어 건넸습니다. 그랬더니 한 통을 더 달라고 하더군요. 나는 늘 하던 관례대로 두 분께 한 통을 보낸 것이라고 했습니다. 거룩한 두 분이 기뻐하실 일은 편지의 수가 많아지는 데 있지 않고 두 분의 이름이 한데 적히는 데 있기 때문입니다. 정을 나누며 한마음으로 지내시는 두 분은 이름이 따로 적히는 것조차 견디지 못하실 테니, 내게 맡겨진 이 일에도 사랑을 따라 한 통으로 줄이는 법을 적용해야 한다고 했습니다.
+
+Deinde cum abire hinc et demeare vellet, poposcit ut utrique vestrum scriberem. Promisi futurum. Itaque dictavi epistolam, et utriusque conscriptam nomine dedi. Postulavit alteram. Dixi ad utrumque vestrum datam more, usuque nostro; eo quod sancta mens vestra non epistolarum numero, sed conjunctione nominum delectaretur: nec perpeti posset, ut fieret vocabulorum separatio, quorum affectus conveniret; idque praescriptum nostro muneri, ut uteremur charitatis compendio.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-87/index.html#p-2
+
+§3
+더 말해 무엇하겠습니까? 그가 한 통을 더 내놓으라고 해서 주었습니다. 그가 청하는 것을 거절하지도 않고 내 관례를 바꾸지도 않으려는 뜻이었습니다. 이제 그에게는 두 분께 각각 드릴 것이 있습니다. 한 분께 편지를 건네고 나면 다른 분께는 빈손으로 가게 된다는 것이 그가 내세운 유일한 이유였으니까요. 나도 두 분 중 누군가의 마음을 상하게 할 위험도, 두 분을 갈라놓았다는 꺼림칙함도 없이 한결같은 사랑의 선물을 드릴 수 있게 되었습니다. 사도들도 이렇게 편지를 썼습니다. 바울이 갈라디아인들에게 썼듯이 한 사람이 여러 사람에게 쓸 수도 있고 두 사람이 한 사람에게 쓸 수도 있습니다. 기록된 대로입니다. “예수 그리스도 때문에 갇힌 바울과 형제 디모데가 빌레몬에게.” 두 분께 문안드립니다. 우리를 사랑하고 우리를 위해 기도해 주십시오. 나도 두 분을 사랑합니다.
+
+Quid plura? Exegit alteram, dedi; ut neque illi negarem, quod posceret: nec mihi immutarem, quod in usum venerat. Ita et ille habet quod utrique reddat; quia id solum praetendit, ne cum alteri reddidisset, alteri vacuus foret. Et ego vobis indivisae gratiae munus sine ullo dependam offensionis periculo, et divisionis scrupulo; cum praesertim etiam haec forma scriptionis Apostolicae sit, ut et unus ad plures, ut Paulus ad Galatas: et duo ad unum possint scribere, sicut scriptum est: Paulus vinctus Jesu Christi, et Timotheus frater, Philemoni. Salutem vobis dico: diligite nos, et orate pro nobis; quia ego vos diligo.
+
+번역 주석
+1. 갈 1:1-2와 몬 1:1 참조. 한 통의 편지에 수신자가 여럿인 경우와 발신자가 둘인 경우를 견준다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-87/index.html#p-3
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 87. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1339-1340. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+합자와 공백을 정규화하고 별도 쪽수와 편집자 성경 참조를 본문에서 분리했다. 꺾쇠는 1880년판의 누락을 보충한 부분이다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

@@ -1,0 +1,39 @@
+서신 84번 · 키네기우스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.47
+수록 범위: 미뉴판 서신 84번 1-2절 전문. CSEL 82의 정규 서신 59번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-84/index.html
+원자료 SHA-256: dea144f8651afac31a6e933b3c4c4b1936af097dab4429447fe25eb2ebb7268e
+
+형식: 한국어
+
+§1
+암브로시우스가 키네기우스에게 보냅니다. 그대는 얼마나 솔직하고도 조심스럽게 사정을 털어놓았는지요! 그대 자신도 찬성하지 않는 일을 내게 물은 것은 아버지께 순종하여 자식의 도리를 저버리지 않으려는 뜻이었습니다. 그대는 내가 거룩한 가족 관계에 어울리는 대답만 하리라 확신했습니다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-84/index.html#p-1
+
+§2
+나는 기꺼이 그대의 짐을 떠맡았고, 내 생각에는 할아버지에게 손녀를 손녀로 되돌려 드린 듯합니다. 그런데 할아버지가 무슨 생각으로 그 아이를 자기 며느리로 삼고 싶어 했는지 도무지 모르겠습니다. 그렇게 되면 아이에게는 할아버지가 시아버지로 바뀔 텐데요. 더 이야기해서 그대를 한층 더 난처하게 만들 필요는 없겠지요. 아들이여, 평안히 지내고 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+번역 주석
+1. 할아버지와 시아버지를 대조한 표현은 같은 여성이 혼인으로 두 친족 관계에 놓이는 상황을 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-84/index.html#p-2
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 84. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1338. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+합자와 공백을 정규화하고 별도 쪽수와 편집자 성경 참조를 본문에서 분리했다. 꺾쇠는 1880년판의 누락을 보충한 부분이다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

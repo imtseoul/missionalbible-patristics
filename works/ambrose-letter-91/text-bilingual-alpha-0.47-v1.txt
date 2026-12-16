@@ -1,0 +1,36 @@
+서신 91번 · 칸디디아누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.47
+수록 범위: 미뉴판 서신 91번 단일 절 전문. CSEL 82의 정규 서신 53번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-91/index.html
+원자료 SHA-256: 49611721fb5e0a0ad012e3d4b8bfcecde3b3f79f5130ea91cb3c26e793b634d1
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 형제 칸디디아누스에게 보냅니다. 그대의 문장은 더없이 빛나지만, 내게는 그 말에 담긴 애정이 더욱 환하게 빛납니다. 지극히 사랑하고 복된 형제여, 그대의 편지를 읽으며 나는 그대 마음의 광채를 봅니다. 주님께서 그대에게 복을 주시고 은혜를 베푸시기 바랍니다. 그대의 편지에서 내 눈에 들어오는 것은 내 공로보다 그대의 바람입니다. 내게 무슨 공로가 있어 그처럼 후한 말씀에 걸맞겠습니까? 형제여, 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+AMBROSIUS CANDIDIANO fratri. Summus quidem splendor in sermone est tuo, sed magis in affectu elucet mihi; nam in epistolis mentis tuae aspicio fulgorem, dilectissime frater ac beatissime. Dominus te benedicat, et det tibi suam gratiam; nam et ipse in epistolis tuis vota magis, quam mea merita recognosco. Quae enim merita mea tantis tuis aequentur sermonibus? Dilige nos, frater; quia nos te diligimus.
+
+번역 주석
+1. 라틴어 vota는 여기서 편지를 쓴 벗이 상대에게 품은 바람을 뜻한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-91/index.html#p-1
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 91. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1342. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+합자와 공백을 정규화하고 별도 쪽수와 편집자 성경 참조를 본문에서 분리했다. 꺾쇠는 1880년판의 누락을 보충한 부분이다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
