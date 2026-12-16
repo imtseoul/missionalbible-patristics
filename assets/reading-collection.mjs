@@ -1,5 +1,5 @@
 import {readSaved,saveReadings,mergeSaved,parseSavedFile,savedFile,removeSaved,storageProblem} from './saved-readings.mjs?v=cc89cfac9055';
-import {canonicalSaved} from './passage-tools.mjs?v=b3209e8d02a4';
+import {canonicalSaved} from './passage-tools.mjs?v=c584e813e98d';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
 
 export function installReadingCollection() {

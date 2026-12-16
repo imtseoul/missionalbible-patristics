@@ -131,6 +131,11 @@
 - [시리키우스가 밀라노 교회에 보낸 편지](https://patristics.missionalbible.org/works/siricius-milan-letter/): 로마의 시리키우스가 밀라노 교회에 요비니아누스와 그 동료들에 관해 로마 성직자들이 내린 결정을 알립니다. 미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 42번 · 시리키우스 교황에게 보낸 편지 · 밀라노 공의회](https://patristics.missionalbible.org/works/ambrose-letter-42/): 암브로시우스와 밀라노 공의회의 감독들이 시리키우스에게 혼인과 동정, 마리아의 출산과 금식에 관한 견해를 밝힙니다. 미뉴판 42번, CSEL 별집 15번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 43번 · 오론티아누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-43/): 오론티아누스가 창조의 순서를 묻자 암브로시우스는 잔치에 초대받은 친구와 경기장에 들어서는 선수에 비추어 답합니다. 미뉴판 43번, CSEL 정규 서신 29번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 45번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-45/): 사비누스가 낙원의 위치와 의미를 묻자 암브로시우스는 사람의 마음에 뿌리내린 생명나무와 지식의 나무를 설명합니다. 미뉴판 45번, CSEL 정규 서신 34번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 46번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-46/): 암브로시우스는 그리스도의 종살이라는 표현을 비판한 사람에게 빌립보서와 시편, 예언서의 구절을 들어 답합니다. 미뉴판 46번, CSEL 정규 서신 39번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 47번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-47/): 암브로시우스가 사비누스에게 읽기 쉬운 사본을 보내며 밤에 남에게 받아쓰게 하지 않고 직접 쓰는 이유를 설명합니다. 미뉴판 47번, CSEL 정규 서신 37번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 48번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-48/): 암브로시우스는 사비누스에게 책을 내기 전에 오해할 만한 표현을 표시해 달라고 청하고 자신이 고백하는 신앙을 밝힙니다. 미뉴판 48번, CSEL 정규 서신 32번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 49번 · 사비누스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-49/): 암브로시우스는 사비누스에게 혼자 성경을 읽을 때 낙원을 거니시는 하나님을 어떻게 만나는지 이야기합니다. 미뉴판 49번, CSEL 정규 서신 33번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 
 ## 한국어 전문 TXT
 
@@ -253,6 +258,11 @@
 - [시리키우스가 밀라노 교회에 보낸 편지 TXT](https://patristics.missionalbible.org/works/siricius-milan-letter/text-ko-alpha-0.63-v1.txt): alpha-0.63
 - [서신 42번 · 시리키우스 교황에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-42/text-ko-alpha-0.63-v1.txt): alpha-0.63
 - [서신 43번 · 오론티아누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-43/text-ko-alpha-0.63-v1.txt): alpha-0.63
+- [서신 45번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-45/text-ko-alpha-0.64-v1.txt): alpha-0.64
+- [서신 46번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-46/text-ko-alpha-0.64-v1.txt): alpha-0.64
+- [서신 47번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-47/text-ko-alpha-0.64-v1.txt): alpha-0.64
+- [서신 48번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-48/text-ko-alpha-0.64-v1.txt): alpha-0.64
+- [서신 49번 · 사비누스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-49/text-ko-alpha-0.64-v1.txt): alpha-0.64
 
 ## 한국어·원어 전문 TXT
 
@@ -375,3 +385,8 @@
 - [시리키우스가 밀라노 교회에 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/siricius-milan-letter/text-bilingual-alpha-0.63-v1.txt): alpha-0.63
 - [서신 42번 · 시리키우스 교황에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-42/text-bilingual-alpha-0.63-v1.txt): alpha-0.63
 - [서신 43번 · 오론티아누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-43/text-bilingual-alpha-0.63-v1.txt): alpha-0.63
+- [서신 45번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-45/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
+- [서신 46번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-46/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
+- [서신 47번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-47/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
+- [서신 48번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-48/text-bilingual-alpha-0.64-v1.txt): alpha-0.64
+- [서신 49번 · 사비누스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-49/text-bilingual-alpha-0.64-v1.txt): alpha-0.64

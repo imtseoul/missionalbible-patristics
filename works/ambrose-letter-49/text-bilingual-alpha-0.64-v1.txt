@@ -1,0 +1,76 @@
+서신 49번 · 사비누스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.64
+수록 범위: 미뉴판 49번, CSEL 정규 서신 33번. 1-5절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html
+원자료 SHA-256: d3e738b90d00fbabff40ad4aef5408d07274e41503cdc637d206e26f04aaebfe
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 사비누스에게. 멀리 떨어져 있으면서도 곁에 있는 듯 대화를 나누는 우리의 편지 왕래가 그대도 마음에 드셨다니 이제 혼자 있을 때에도 더 자주 글로 그대에게 말을 걸겠습니다. 혼자 있는 듯 보일 때만큼 혼자가 아닐 때도 없고 한가할 때만큼 바쁠 때도 없습니다. 내가 원하면 누구든지 불러올 수 있으니까요. 더 사랑하는 이들이나 더 알맞다고 여기는 이들을 내 곁에 앉힙니다. 아무도 끼어들지 않고 아무도 말을 끊지 않습니다. 그럴 때 나는 그대를 더욱 가까이 붙들고 성경을 두고 의견을 나누며 둘이서 더 긴 이야기를 이어 갑니다.
+
+AMBROSIUS SABINO. Quoniam tibi quoque complacuit nostrarum usus epistolarum, in quibus quidam inter absentes praesentium sermo est, pergam frequentius te in meis scriptis et cum solus sum, alloqui. Numquam enim minus solus sum, quam cum solus esse videor: nec minus otiosus, quam cum otiosus. Certe pro arbitrio accerso, quos volo, atque adjungo mihi, quos magis diligo, aut quos aptiores arbitror: nemo interpellat, nemo interpolat. Tunc ergo te magis teneo, et de Scripturis confero, et prolixiorem simul sermonem caedimus.
+
+번역 주석
+1. 서신 47번 4-5절에서도 멀리 있는 친구와 편지로 나누는 대화를 말한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html#p-1
+
+§2
+마리아는 혼자서 천사와 이야기했습니다. 성령이 그에게 임하시고 지극히 높으신 분의 능력이 그를 감싸셨을 때도 혼자였습니다. 혼자서 세상의 구원을 이루는 일에 나섰고 온 인류의 구속을 태에 품었습니다. 베드로는 혼자서 온 세상의 이방 민족들이 거룩하게 구별될 신비를 깨달았습니다. 아담도 혼자 있을 때에는 계명을 어기지 않았습니다. 그의 마음이 하나님께 굳게 붙어 있었기 때문입니다. 그런데 여자가 그의 짝이 된 뒤에는 하늘의 명령을 굳게 지키지 못했습니다. 그래서 하나님께서 낙원을 거니실 때 그는 몸을 숨겼습니다.
+
+Sola erat Maria, et loquebatur cum angelo. Sola erat quando supervenit in eam Spiritus sanctus, et virtus Altissimi obumbravit eam. Sola erat, et operata est mundi salutem, et concepit redemptionem universorum. Solus erat Petrus, et totum per orbem consecrandarum gentium cognovit mysteria. Solus erat Adam, et non est praevaricatus; quia mens ejus adhaerebat Deo. Postquam vero ei mulier adjuncta est, non potuit inhaerere mandatis coelestibus; et ideo se abscondebat, quando Deus deambulabat in paradiso.
+
+번역 주석
+1. 눅 1:35 및 행 10:9-16, 창 3:8 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html#p-2
+
+§3
+내가 성경을 읽을 때 지금도 하나님께서 낙원을 거니십니다. 족장들의 덕이 싹트는 창세기가 낙원입니다. 율법의 계명들이 움트는 신명기가 낙원입니다. 생명나무가 좋은 열매를 맺고 영원한 소망의 계명을 모든 백성에게 널리 펴는 복음서가 낙원입니다.
+
+Et nunc deambulat in paradiso Deus, quando divinas Scripturas lego. Paradisus est Genesis liber, in quo virtutes pullulant patriarcharum: paradisus Deuteronomium, in quo germinant Legis praecepta; paradisus Evangelium, in quo arbor vitae bonos fructus facit; et aeternae spei mandata diffundit per universos populos.
+
+번역 주석
+1. 서신 45번의 낙원 해석과 이어지는 대목이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html#p-3
+
+§4
+“너희 원수들을 사랑하여라”라는 말씀을 듣습니다. “네 것을 모두 버리고 나를 따라라”라는 말씀을 듣습니다. “누가 네 뺨을 때리거든 다른 쪽 뺨도 내주어라”라는 말씀을 듣습니다. 그런데도 나는 그렇게 하지 않습니다. 나를 사랑하는 이마저 겨우 사랑하고 내가 가진 것을 버리지 않으며 모욕을 당하면 앙갚음하려 하고 빼앗긴 것은 기어이 되찾으려 합니다. 성경은 다른 것까지 곧 남이 요구하거나 빼앗은 것보다 더 많이 내주라고 하는데 말입니다. 나는 내가 하나님의 명령을 거슬러 행동하고 있음을 봅니다. 양심의 눈을 뜨고 보니 하나님께서 바로 내 곁을 거닐고 계십니다. 나는 숨고 싶고 몸을 가리고 싶습니다. 그러나 만물이 벌거벗은 채 아무 가림 없이 드러나는 하나님 앞에서 나도 벌거벗었습니다. 그래서 부끄러워 내 몸의 은밀한 곳을 가리듯 내 행위의 수치스러운 부분을 덮고 싶습니다. 그러나 하나님께서는 모든 것을 보십니다. 나뭇잎으로 가리고 은신처에 숨어도 나는 보입니다. 다만 몸을 옷처럼 걸치고 있기에 스스로 숨었다고 생각합니다. 이 몸이 바로 아담이 낙원에서 쫓겨날 때 입었던 가죽옷입니다. 추위도 막지 못하고 치욕도 가려 주지 못하여 해를 입거나 죄를 짓기 쉬운 상태로 내버려 두는 옷입니다.
+
+Audiens itaque: Diligite inimicos; audiens: Dimitte omnia tua, et sequere me; audiens: Qui te percutit in maxilla, praebe ei et alteram; et haec non faciens, et vix diligens eum, qui me diligat, non dimittens quae habeo, injuriam acceptam ulcisci volens, et sublatum mihi extorquere; cum Scriptura dicat etiam aliud, id est, plus quam petitum aut ereptum est, concedendum, video me contra mandata Dei facere. Et aperiens oculos conscientiae, deambulare mihi Deum praesentem recognosco: cupio me abdere, cupio velare, sed nudus sum Deo, apud quem nuda et intecta sunt omnia. Erubescens itaque tegere pudenda facinorum desidero, quasi membra mei corporis: sed quia Deus omnia videt, quia foliis obumbratus, latebris tectus appareo, puto me abscondi; quia corpore amictus sum. Ipsa est tunica pellicea, cum qua Adam de paradiso ejectus est, nec a frigore tutus, nec tectus ab opprobrio, sed et injuriae et culpae patens.
+
+번역 주석
+1. 마 5:39-44 및 마 19:21, 히 4:13, 창 3:21-23 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html#p-4
+
+§5
+그러니 우리가 혼자 있을 때야말로 하나님께 자신을 내어 드리고 그분께 마음을 열고 거짓의 옷을 벗는다는 사실이 분명합니다. 아담은 낙원에 자리 잡을 때 혼자였고 하나님의 형상대로 지어질 때에도 혼자였습니다. 그러나 낙원에서 쫓겨날 때에는 혼자가 아니었습니다. 주 예수께서 세상을 속량하실 때에는 혼자셨습니다. 사절도 전령도 아닌 주님께서 홀로 친히 자기 백성을 구원하셨습니다. 물론 아버지께서 늘 그분 안에 계시니 그분은 결코 혼자가 아니십니다. 그러므로 우리도 주님께서 우리와 함께 계시도록 혼자 있읍시다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.
+
+Liquet igitur ex his, quia soli cum sumus, tunc nos offerimus Deo, tunc mentem ei nostram aperimus, tunc amictum fraudis exuimus. Solus erat Adam, quando in paradiso constitutus est, solus erat et quando ad imaginem Dei factus est: sed non erat solus, quando de paradiso ejectus est. Solus erat Dominus Jesus, quando mundum redemit; non enim legatus neque nuntius, sed ipse Dominus solus salvum fecit populum suum: etsi numquam solus est ille, in quo Pater est semper. Unde et nos soli simus, ut Dominus nobiscum sit. Vale, et nos dilige; quia nos te diligimus.
+
+번역 주석
+1. 요 16:32 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-49/index.html#p-5
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 49. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1203-1204. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167414.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
