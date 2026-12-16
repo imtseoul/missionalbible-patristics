@@ -1,6 +1,6 @@
 import {installReaderToolbar} from './reader-toolbar.mjs?v=dd5cd401afb9';
-import {installReaderFeatures} from './reader-features.mjs?v=ae513b0e4a36';
-import {installReaderSearch} from './reader-search.mjs?v=c4143cc66a6d';
+import {installReaderFeatures} from './reader-features.mjs?v=a2b44c4af6ce';
+import {installReaderSearch} from './reader-search.mjs?v=87e412eb9fa5';
 const chapterMenu = document.querySelector('.chapter-menu');
 chapterMenu?.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => { chapterMenu.open = false; });
@@ -49,7 +49,7 @@ async function installTopicContext() {
   };
   try {
     const [{default:navigation},{topicBrowseURL,topicReaderURL,topicReadingPosition}] = await Promise.all([
-      import('./topic-navigation.mjs?v=b8e400dcafb7'), import('./topics.mjs?v=19c1aa83d719'),
+      import('./topic-navigation.mjs?v=b8e400dcafb7'), import('./topics.mjs?v=54736294b267'),
     ]);
     const topic = navigation.topics.find(t=>t.id===id);
     if (!topic?.passages.length) return;

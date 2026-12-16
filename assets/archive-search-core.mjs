@@ -106,7 +106,8 @@ export function workReference(works,query,selected='',numbering='edition') {
   // Try the longest registered title first. Never split a multi-digit number.
   for(const {index} of [...input.matchAll(/§|(?<![\d§])\d+/g)].reverse()) {
     const tail=input.slice(index);
-    if(!suffix.test(tail))continue;
+    const range=/^(?:§\s*)?(\d+)\s*-\s*(\d+)\s*절?$/.exec(tail);
+    if(!range&&!suffix.test(tail))continue;
     const stem=identity(input.slice(0,index));
     const parts=tail.match(/\d+/g).map(Number);
     let matches=candidates.filter(w=>(selected&&!stem)||named(w,stem,[...titles(w),...(w.authors||[])]));
@@ -123,6 +124,10 @@ export function workReference(works,query,selected='',numbering='edition') {
     if(!matches.length)continue;
     const ids=matches.map(w=>w.id);
     if(parts.some(n=>n<1)||parts.length>3)return {invalid:true,scheme,works:ids,parts};
+    if(range){
+      if(parts[0]>parts[1]||scheme!=='edition'&&matches.some(w=>w.has_conventional))return {invalid:true,scheme,works:ids,parts};
+      return {works:ids,parts:[parts[0]],end:parts[1],preface:false,scheme:'edition'};
+    }
     // PL 16 prints a separate 101* after 101 in De officiis III.17.
     if(tail.includes('*'))parts[parts.length-1]+='*';
     const hasAlternative=matches.some(work=>work.has_conventional);
@@ -145,6 +150,13 @@ export function referenceMatches(row,query) {
   if(query.invalid)return [];
   if(query.scheme==='edition') {
     if(query.preface)return row.location.startsWith(query.parts[0]+'.praef')||row.id==='athanasius-incarnation:10.0'&&query.parts[0]===10?[{label:row.label}]:[];
+    // A printed paragraph can carry two section numbers, as in PL 22.19-20.
+    if(query.end!==undefined||row.location?.includes('-')){
+      const span=/^(\d+)(?:-(\d+))?$/.exec(row.location);
+      const [start]=query.parts;
+      if(!span||query.parts.length!==1||!Number.isInteger(start))return [];
+      return Number(span[1])<=(query.end??start)&&Number(span[2]??span[1])>=start?[{label:row.label}]:[];
+    }
     const parts=row.location?.endsWith('*')?row.location.split('.').map(n=>n.endsWith('*')?n:Number(n)):row.numbers;
     return query.parts.every((number,index)=>parts[index]===number)?[{label:row.label}]:[];
   }

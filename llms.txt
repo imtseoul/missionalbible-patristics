@@ -105,6 +105,11 @@
 - [서신 17번 · 발렌티니아누스 황제에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-17/): 암브로시우스는 발렌티니아누스 2세에게 로마 원로원 의사당의 제단을 복구해 달라는 요청을 받아들이지 말라고 간청합니다. 미뉴판 17번, CSEL 정규 서신 72번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [심마쿠스 보고서 3번 · 승리의 제단](https://patristics.missionalbible.org/works/symmachus-relatio-3/): 로마의 도성 장관 심마쿠스가 원로원을 대표해 발렌티니아누스, 테오도시우스, 아르카디우스에게 옛 제의의 복구를 청합니다. 미뉴판 17a번, CSEL 보고서 72a번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 - [서신 18번 · 발렌티니아누스 황제에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-18/): 암브로시우스가 로마의 옛 제의, 사제들의 수당, 기근의 원인에 관한 심마쿠스의 주장을 반박합니다. 미뉴판 18번, CSEL 정규 서신 73번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 19번 · 비길리우스에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-19/): 암브로시우스는 비길리우스에게 품삯과 이자, 나그네를 대접하는 일을 가르치고 삼손의 생애를 들어 혼인 문제를 설명합니다. 미뉴판 19번, CSEL 정규 서신 62번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 20번 · 누이 마르켈리나에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-20/): 암브로시우스는 황실이 바실리카를 넘기라고 요구한 날부터 군인들이 물러갈 때까지 밀라노에서 벌어진 일을 누이에게 알립니다. 미뉴판 20번, CSEL 정규 서신 76번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 21번 · 발렌티니아누스 황제에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-21/): 암브로시우스는 발렌티니아누스 2세에게 아욱센티우스와의 신앙 논쟁을 교회나 공의회에서 다루어야 한다고 답합니다. 미뉴판 21번, CSEL 정규 서신 75번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [교회당 인도에 관한 아욱센티우스 반박 설교 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-contra-auxentium/): 암브로시우스는 밀라노 회중에게 나봇의 포도원 이야기를 들려주며 교회당을 넘겨줄 수 없는 이유를 밝힙니다. 미뉴판 21a번, CSEL 부속 설교 75a번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+- [서신 22번 · 누이 마르켈리나에게 보낸 편지 · 암브로시우스](https://patristics.missionalbible.org/works/ambrose-letter-22/): 암브로시우스는 순교자 게르바시우스와 프로타시우스의 유해를 발견한 경위와 이틀에 걸쳐 회중에게 한 설교를 누이에게 보냅니다. 미뉴판 22번, CSEL 정규 서신 77번 전문입니다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
 
 ## 한국어 전문 TXT
 
@@ -201,6 +206,11 @@
 - [서신 17번 · 발렌티니아누스 황제에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-17/text-ko-alpha-0.56-v1.txt): alpha-0.56
 - [심마쿠스 보고서 3번 · 승리의 제단 TXT](https://patristics.missionalbible.org/works/symmachus-relatio-3/text-ko-alpha-0.56-v1.txt): alpha-0.56
 - [서신 18번 · 발렌티니아누스 황제에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-18/text-ko-alpha-0.56-v1.txt): alpha-0.56
+- [서신 19번 · 비길리우스에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-19/text-ko-alpha-0.57-v1.txt): alpha-0.57
+- [서신 20번 · 누이 마르켈리나에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-20/text-ko-alpha-0.57-v1.txt): alpha-0.57
+- [서신 21번 · 발렌티니아누스 황제에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-21/text-ko-alpha-0.57-v1.txt): alpha-0.57
+- [교회당 인도에 관한 아욱센티우스 반박 설교 TXT](https://patristics.missionalbible.org/works/ambrose-contra-auxentium/text-ko-alpha-0.57-v1.txt): alpha-0.57
+- [서신 22번 · 누이 마르켈리나에게 보낸 편지 TXT](https://patristics.missionalbible.org/works/ambrose-letter-22/text-ko-alpha-0.57-v1.txt): alpha-0.57
 
 ## 한국어·원어 전문 TXT
 
@@ -297,3 +307,8 @@
 - [서신 17번 · 발렌티니아누스 황제에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-17/text-bilingual-alpha-0.56-v1.txt): alpha-0.56
 - [심마쿠스 보고서 3번 · 승리의 제단 한국어·원어 TXT](https://patristics.missionalbible.org/works/symmachus-relatio-3/text-bilingual-alpha-0.56-v1.txt): alpha-0.56
 - [서신 18번 · 발렌티니아누스 황제에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-18/text-bilingual-alpha-0.56-v1.txt): alpha-0.56
+- [서신 19번 · 비길리우스에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-19/text-bilingual-alpha-0.57-v1.txt): alpha-0.57
+- [서신 20번 · 누이 마르켈리나에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-20/text-bilingual-alpha-0.57-v1.txt): alpha-0.57
+- [서신 21번 · 발렌티니아누스 황제에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-21/text-bilingual-alpha-0.57-v1.txt): alpha-0.57
+- [교회당 인도에 관한 아욱센티우스 반박 설교 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-contra-auxentium/text-bilingual-alpha-0.57-v1.txt): alpha-0.57
+- [서신 22번 · 누이 마르켈리나에게 보낸 편지 한국어·원어 TXT](https://patristics.missionalbible.org/works/ambrose-letter-22/text-bilingual-alpha-0.57-v1.txt): alpha-0.57

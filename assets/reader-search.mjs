@@ -1,4 +1,4 @@
-import {searchReturnURL,searchState,textMatches} from './archive-search-core.mjs?v=5cc1aa91b781';
+import {searchReturnURL,searchState,textMatches} from './archive-search-core.mjs?v=2ff090a99c54';
 import {matchRanges} from './text-matches.mjs?v=149147752b85';
 
 export function selectedTextGroups(nodes,language='') {
