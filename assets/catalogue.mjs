@@ -1,6 +1,6 @@
 // Native anchors still reach every author when JavaScript is unavailable.
 import {installRecentReading} from './reading-progress.mjs?v=4de45bea83f7';
-import {catalogueMatch} from './catalogue-search.mjs?v=71d83a0edc6e';
+import {catalogueMatch} from './catalogue-search.mjs?v=65d06535ee27';
 const catalogue = document.getElementById('author-catalogue');
 const sections = [...document.querySelectorAll('[data-author]')];
 const links = [...document.querySelectorAll('[data-author-filter]')];
