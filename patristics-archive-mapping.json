@@ -8,20 +8,14 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.54/ambrose-letter-10/passages.json",
-    "releases/alpha-0.54/ambrose-letter-11/passages.json",
-    "releases/alpha-0.54/ambrose-letter-12/passages.json",
-    "releases/alpha-0.54/ambrose-letter-13/passages.json",
-    "releases/alpha-0.54/ambrose-letter-14/passages.json",
-    "releases/alpha-0.54/ambrose-letter-9/passages.json"
+    "releases/alpha-0.55/ambrose-extra-7/passages.json",
+    "releases/alpha-0.55/ambrose-letter-15/passages.json",
+    "releases/alpha-0.55/ambrose-letter-16/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.54/ambrose-letter-10/passages.jsonl",
-    "releases/alpha-0.54/ambrose-letter-11/passages.jsonl",
-    "releases/alpha-0.54/ambrose-letter-12/passages.jsonl",
-    "releases/alpha-0.54/ambrose-letter-13/passages.jsonl",
-    "releases/alpha-0.54/ambrose-letter-14/passages.jsonl",
-    "releases/alpha-0.54/ambrose-letter-9/passages.jsonl"
+    "releases/alpha-0.55/ambrose-extra-7/passages.jsonl",
+    "releases/alpha-0.55/ambrose-letter-15/passages.jsonl",
+    "releases/alpha-0.55/ambrose-letter-16/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -999,6 +993,12 @@
     "releases/alpha-0.54/ambrose-letter-14/passages.jsonl",
     "releases/alpha-0.54/ambrose-letter-9/passages.json",
     "releases/alpha-0.54/ambrose-letter-9/passages.jsonl",
+    "releases/alpha-0.55/ambrose-extra-7/passages.json",
+    "releases/alpha-0.55/ambrose-extra-7/passages.jsonl",
+    "releases/alpha-0.55/ambrose-letter-15/passages.json",
+    "releases/alpha-0.55/ambrose-letter-15/passages.jsonl",
+    "releases/alpha-0.55/ambrose-letter-16/passages.json",
+    "releases/alpha-0.55/ambrose-letter-16/passages.jsonl",
     "releases/alpha-0.6/clement-1-corinthians/passages.json",
     "releases/alpha-0.6/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.6/didache/passages.jsonl",
@@ -5933,6 +5933,36 @@
       "sha256": "8da9005979666b56b4d95b07c946a02349155b0bcba1a42a9496ba73118e7049",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/33e8d2fe5c0bfd9a222c6834be105c13beae49c4/releases/alpha-0.54/ambrose-letter-9/passages.jsonl"
     },
+    "releases/alpha-0.55/ambrose-extra-7/passages.json": {
+      "git_blob": "c310e5e3f902155b3ab1d2fe221e5c70a2bd5016",
+      "sha256": "6635922b4f2810af3b5976aa56b556aa7385c041365093b84f0d9ab9c8fc0bf6",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-extra-7/passages.json"
+    },
+    "releases/alpha-0.55/ambrose-extra-7/passages.jsonl": {
+      "git_blob": "70714a0f19f0006d866426fcd4d08480e6bad1fe",
+      "sha256": "dcbd3cb63a22fcb93c632400006850d75edabaeb83bae8227b86c32e31e539e0",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-extra-7/passages.jsonl"
+    },
+    "releases/alpha-0.55/ambrose-letter-15/passages.json": {
+      "git_blob": "2d0018f8f10d3bf25a2455904f85238f0f7ee3e1",
+      "sha256": "a898a3e1fb5908bebb44615d6c437f60fd4e1b9daf624c3462b42ec840b7b1fb",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-letter-15/passages.json"
+    },
+    "releases/alpha-0.55/ambrose-letter-15/passages.jsonl": {
+      "git_blob": "22a0e89697d484601e3d132decc100254a647ca2",
+      "sha256": "97c4b909c024fabaa8dd2a66c5b7493f5a5908d5374666a9fe4911532a2149dc",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-letter-15/passages.jsonl"
+    },
+    "releases/alpha-0.55/ambrose-letter-16/passages.json": {
+      "git_blob": "9e3b65bc0650d662be5dbfe891627cbf97300c58",
+      "sha256": "3d5d63284b662527aa444cd5fa4fe13a144c4d76148d6b4468595554b4eea259",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-letter-16/passages.json"
+    },
+    "releases/alpha-0.55/ambrose-letter-16/passages.jsonl": {
+      "git_blob": "9427c99eb6c8674aab0ef8e4096456cb26c670e5",
+      "sha256": "2a312222a92fc4565b5447c15263cfca15e7606f92e7a3851364544363c17a30",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/releases/alpha-0.55/ambrose-letter-16/passages.jsonl"
+    },
     "releases/alpha-0.6/clement-1-corinthians/passages.json": {
       "git_blob": "11472795686c4ff1ae89e40e4d78ad0513c3e0be",
       "sha256": "ad922a33b0cc855efaf72fb3c62de809b0f3b934db77ed33ce270867f38756bd",
@@ -6225,7 +6255,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.54",
+  "latest_release": "alpha-0.55",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/33e8d2fe5c0bfd9a222c6834be105c13beae49c4/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/098428ee907429fbb3f1d062f186d2f4069f1ef8/"
 }
