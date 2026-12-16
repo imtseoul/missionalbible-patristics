@@ -1,13 +1,13 @@
-import {createArchiveSearchClient} from './archive-search-client.mjs?v=eedacc379b90';
+import {createArchiveSearchClient} from './archive-search-client.mjs?v=af8333ffb9ad';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-export {archiveResults} from './archive-search-engine.mjs?v=5b93e04dd79b';
-import index from './archive-search-index.mjs?v=f573470b5079';
+export {archiveResults} from './archive-search-engine.mjs?v=1b92c0fea844';
+import index from './archive-search-index.mjs?v=973f0b89cdce';
 import {dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 import {markedText,matchExcerpts} from './text-matches.mjs?v=149147752b85';
 import {parseScriptureQuery,scriptureReferenceLabel} from './scripture-search.mjs?v=d3a6eee04e2e';
-import {workInformationURL} from './work-information.mjs?v=00ecd5c51c97';
+import {workInformationURL} from './work-information.mjs?v=6516cd397dfa';
 import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=5cc1aa91b781';
-import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=b77d590044ca';
+import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=49b827609126';
 
 const works=new Map(index.works.map(work=>[work.id,work]));
 const EXCERPT={ignoreMarks:true,caseSensitive:false,collapseWhitespace:true,before:48,after:96,limit:240};

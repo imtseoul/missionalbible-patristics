@@ -1,0 +1,354 @@
+서신 18번 · 발렌티니아누스 황제에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.56
+수록 범위: 미뉴판 18번, CSEL 정규 서신 73번. 1-39절과 11*절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html
+원자료 SHA-256: e9ca3a274a00264e20bac42a89e76053d43f8b01aefe0b0dd49d63ad3a3b4089
+
+형식: 한국어·원어 병기
+
+§1
+감독 암브로시우스가 지극히 복되신 군주요 더없이 자비로우신 황제 발렌티니아누스 아우구스투스 폐하께 올립니다. 존귀한 도성 장관 심마쿠스가 로마 시의 원로원 의사당에서 철거된 제단을 제자리에 돌려놓아 달라고 자비로우신 폐하께 보고서를 올렸습니다. 황제 폐하께서는 아직 꽃다운 어린 나이로 이제 막 일을 익히시는 새내기이시면서도 믿음의 덕에서는 노련한 분답게 이교도들의 청을 옳게 여기지 않으셨습니다. 저는 이 일을 알게 된 즉시 청원서를 올렸습니다. 거기에 아뢰어야겠다고 생각한 내용을 적어 넣기는 했으나 그래도 그 보고서의 사본을 제게 달라고 요청했습니다.
+
+AMBROSIUS episcopus beatissimo principi, et clementissimo imperatori VALENTINIANO augusto. Cum vir clarissimus praefectus urbis Symmachus ad clementiam tuam retulisset, ut ara quae de urbis Romae curia sublata fuerat, redderetur loco; et tu, imperator, licet adhuc in minoris aevi tirocinio florentibus novus annis, fidei tamen virtute veteranus obsecrata gentilium non probares; eodem, quo comperi, puncto libellum obtuli: quo licet comprehenderim, quae suggestioni necessaria viderentur; poposci tamen exemplum mihi relationis dari.
+
+번역 주석
+1. 미뉴판 17번 13절에서 사본을 요청한 보고서에 대한 답변이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-1
+
+§2
+그래서 폐하의 믿음을 의심해서가 아니라 미리 신중을 기하고 폐하께서 경건하게 살펴 주실 것을 확신하여 이 글로 보고서의 주장에 답합니다. 한 가지만 청합니다. 말의 아름다움보다 사실 자체가 지닌 힘을 보아 주십시오. 성경이 가르치듯 학식이 풍부하고 지혜로운 이들의 혀는 황금입니다. 화려한 말로 장식하고 값진 빛깔인 양 눈부신 웅변의 광채를 반사하여 아름다운 모습으로 마음의 눈을 사로잡고 시야를 어지럽힙니다. 그러나 이 금을 손에 들고 좀 더 꼼꼼히 살펴보면 겉에는 값진 빛이 있지만 속은 쇠붙이입니다. 이교도들의 주장을 이리저리 돌려 보며 샅샅이 검토해 주십시오. 그들이 하는 말은 값지고 웅장하게 들리지만 옹호하는 것은 진실이 말라 버린 것들입니다. 입으로는 하나님을 말하고 절은 우상에게 합니다.
+
+Itaque non fidei tuae ambiguus, sed providus cautionis, et pii certus examinis, hoc sermone relationis assertioni respondeo, hoc unum petens, ut non verborum elegantiam, sed vim rerum exspectandam putes. Aurea enim, sicut Scriptura divina docet, est lingua sapientium litteratorum, quae phaleratis dotata sermonibus, et quodam splendentis eloquii velut coloris pretiosi corusco resultans, capit animorum oculos specie formosi, visuque perstringit. Sed aurum hoc, si diligentius manu tractes, foris pretium, intus metallum est. Volve, quaeso, atque excute sectam gentilium: pretiosa et grandia sonant, veri effeta defendunt: Deum loquuntur, simulacrum adorant.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-2
+
+§3
+존귀한 도성 장관은 자기 보고서에서 설득력이 있다고 여긴 세 가지 주장을 내놓았습니다. 그의 말로는 로마가 옛 제의들을 되찾고자 한다는 것, 로마의 사제들과 베스타의 처녀들에게 수당을 주어야 한다는 것, 사제들에게 주던 수당을 거절한 뒤 온 나라에 기근이 닥쳤다는 것입니다.
+
+Tria igitur in relatione sua vir clarissimus praefectus urbis proposuit, quae valida putavit: quod Roma veteres, ut ait, suos cultus requirat, et quod sacerdotibus suis virginibusque Vestalibus emolumenta tribuenda sint, et quod emolumentis sacerdotum negatis, fames secuta publica sit.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-3
+
+§4
+첫 번째 주장에서는 그가 말하는 로마가 구슬픈 목소리로 탄식하며 옛 예배 의식을 되찾고 싶다고 눈물을 흘립니다. 그가 말합니다. “이 성스러운 예식이 한니발을 성벽에서 물리치고 세노네스족을 카피톨리움에서 몰아냈습니다.” 그런데 제의의 힘을 자랑하는 사이에 도리어 그 무력함이 드러납니다. 그렇다면 한니발은 오랫동안 로마의 제의를 조롱했고 신들이 자기를 상대로 싸우는데도 승리를 이어 가며 도성의 성벽까지 쳐들어왔다는 말입니다. 자기네 신들의 무기가 대신 싸워 주는데 왜 포위당하도록 내버려 두었습니까?
+
+In prima propositione, flebili Roma quaestu sermonis illacrymat, veteres, ut ait, cultus ceremoniarum requirens. Haec sacra, inquit, Annibalem a moenibus, a Capitolio Senonas repulerunt. Itaque dum sacrorum potentia praedicatur, infirmitas proditur. Ergo Annibal diu sacris insultavit Romanis, et diis contra se dimicantibus, usque ad muros urbis vincendo pervenit. Cur se obsideri passi sunt, pro quibus deorum suorum arma pugnabant?
+
+번역 주석
+1. 심마쿠스의 보고서 9절에 답한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-4
+
+§5
+세노네스족 이야기는 또 어떻게 할까요? 그들이 카피톨리움 깊은 곳까지 파고들었을 때 거위가 겁에 질려 소란스럽게 울며 그들이 온 것을 알리지 않았더라면 살아남은 로마인들은 당해 내지 못했을 것입니다. 보십시오. 로마의 신전들을 지키는 수호자들이 이렇습니다. 그때 유피테르는 어디 있었습니까? 혹시 거위 안에서 말을 했습니까?
+
+Nam de Senonibus quid loquar, quos Capitolii secreta penetrantes Romanae reliquiae non tulissent, nisi eos pavido anser strepitu prodidisset? En quales templa Romana praesules habent. Ubi tunc erat Jupiter? An in ansere loquebatur?
+
+번역 주석
+1. 로마의 카피톨리움에서 거위가 울어 적의 침입을 알렸다는 이야기를 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-5
+
+§6
+그렇다고 제의들이 로마인들을 위해 싸웠다는 말을 제가 굳이 부인할 필요가 어디 있습니까? 한니발도 같은 신들을 섬겼습니다. 그러니 두 가지 가운데 마음에 드는 쪽을 고르라고 하십시오. 제의들이 로마인 편에서 이겼다면 카르타고인 편에서는 패배했습니다. 카르타고인 편에서 정복을 당한 제의라면 로마인들에게도 분명히 아무런 도움을 주지 못했습니다.
+
+Verum quid negem sacrorum ritus militasse Romanis? Sed etiam Annibal eosdem Deos colebat. Utrum volunt igitur, eligant. Si in Romanis vicerunt sacra, in Carthaginensibus ergo superata sunt: si in Carthaginensibus triumphata, nec Romanis utique profuerunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-6
+
+§7
+그러므로 로마 시민들을 내세워 반감을 불러일으키는 저 호소는 거두어 가라고 하십시오. 로마가 그런 말을 위임한 적은 없습니다. 로마는 다른 목소리로 그들에게 따집니다. “어찌하여 너희는 날마다 죄 없는 가축의 피로 헛되이 나를 물들이느냐? 승리의 기념비는 가축의 내장에 있지 않고 전사들의 힘에 있다. 내가 온 세상을 복종시킨 것은 다른 가르침들 덕분이다. 카밀루스는 군인으로서 싸워 타르페이아 바위에서 승리를 뽐내던 자들을 쓰러뜨리고 카피톨리움에서 빼앗긴 군기를 되찾아 왔다. 제의가 물리치지 못한 자들을 용기가 쓰러뜨렸다. 죽음까지 군역에 바친 아틸리우스 이야기를 어찌 다 하겠느냐? 아프리카누스는 카피톨리움의 제단들 사이가 아니라 한니발의 전열 한가운데서 개선의 영광을 얻었다. 왜 내게 옛사람들의 선례를 내놓느냐? 나는 네로 같은 자들의 예식을 싫어한다. 두 달을 다스린 황제들이나 통치의 시작과 끝이 맞붙어 있던 왕들을 두고 무슨 말을 하겠느냐? 이민족이 자기 경계를 넘어선 일이 새삼스러운 일이냐? 한 황제는 자신이 포로가 되었고 다른 황제 때에는 온 세상이 포로가 되었다. 이 비참하고 전례 없는 일로 승리를 약속한 자기네 예식이 자기들을 속였음을 드러낸 그들도 그리스도인이었느냐? 그때도 승리의 제단이 있지 않았느냐? 나는 내 잘못을 뉘우친다. 오래된 이 백발도 수치스러운 피 때문에 붉게 물들었다. 이토록 오래 산 내가 온 세상과 더불어 돌아서는 것을 나는 부끄러워하지 않는다. 어떤 나이도 제대로 배우기에 늦지 않다는 것은 틀림없는 사실이다. 스스로 잘못을 고치지 못하는 노년이나 부끄러워하라. 칭송을 받은 것은 햇수로 얻은 백발이 아니라 행실에서 드러나는 원숙함이다. 더 좋은 길로 돌아서는 것은 조금도 부끄럽지 않다. 내가 이민족과 같았던 점은 전에 하나님을 알지 못했다는 그 한 가지뿐이다. 너희 제사는 짐승의 피를 뒤집어쓰는 의식이다. 어찌하여 죽은 가축에게서 하나님의 음성을 찾느냐? 와서 땅 위에서 하늘의 군사로 섬기는 법을 배워라. 우리는 여기서 살며 저기서 군역을 치른다. 하늘의 신비는 하늘을 지으신 하나님께서 친히 내게 가르쳐 주셔야 한다. 자기 자신도 알지 못하는 사람이 가르칠 수는 없다. 하나님에 관해서 하나님보다 누구의 말을 더 믿겠느냐? 무엇을 경배하는지도 모른다고 스스로 고백하는 너희를 내가 어떻게 믿을 수 있겠느냐?”
+
+Facessat igitur invidiosa illa populi Romani querela: non hanc Roma mandavit. Aliis illa eos interpellat vocibus: Quid me casso quotidie gregis innoxii sanguine cruentatis? Non in fibris pecudum, sed in viribus bellatorum tropaea victoriae sunt. Aliis ego disciplinis orbem subegi. Militabat Camillus, qui sublata Capitolio signa, caesis Tarpeiae rupis triumphatoribus, reportavit: stravit virtus, quos religio non removit. Quid de Attilio loquar, qui militiam etiam mortis impendit? Africanus non inter Capitolii aras, sed inter Annibalis acies triumphum invenit. Quid mihi veterum exempla profertis? Odi ritus Neronum. Quid dicam bimestres imperatores, et terminos regum cum exordiis copulatos? Aut forte illud est novum, barbaros suis excessisse finibus? Numquid etiam illi christiani fuerunt, quorum miserabili novoque exemplo alter captivus imperator, sub altero captivus orbis, fefellisse quae victoriam promittebant, suas ceremonias prodiderunt? Numquid et tunc non erat ara victoriae? Poenitet lapsus: vetusta canities pudendi sanguinis traxit ruborem. Non erubesco cum toto orbe longaeva converti. Verum certe est quia nulla aetas ad perdiscendum sera est. Erubescat senectus, quae emendare se non potest. Non annorum canities est laudata, sed morum. Nullus pudor est ad meliora transire. Hoc solum habebam commune cum barbaris, quia Deum antea nesciebam. Sacrificium vestrum ritus est bestiarum cruore respergi. Quid in mortuis pecudibus quaeritis Dei voces? Venite, et discite in terris coelestem militiam: hic vivimus, et illic militamus. Coeli mysterium doceat me Deus ipse, qui condidit: non homo, qui se ipsum ignoravit. Cui magis de Deo, quam Deo credam? Quomodo possum vobis credere, qui fatemini vos ignorare quod colitis?
+
+번역 주석
+1. 암브로시우스가 로마의 입을 빌려 하는 말이다. 심마쿠스 보고서 9절과 대조할 수 있다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-7
+
+§8
+그는 “그토록 큰 신비에 오직 한 길로만 이를 수는 없습니다”라고 말합니다. 그러나 그대들이 모르는 것을 우리는 하나님의 음성으로 알았습니다. 그대들이 짐작으로 더듬어 찾는 것을 우리는 하나님의 지혜와 진리 자체에서 분명히 배웠습니다. 그러므로 그대들의 입장과 우리의 입장은 일치하지 않습니다. 그대들은 황제들에게 자기 신들을 위하여 평화를 간청하고 우리는 그리스도께 황제들 자신을 위하여 평화를 청합니다. 그대들은 자기 손으로 만든 것을 경배하고 우리는 만들어질 수 있는 것을 무엇이든 하나님으로 여기는 일을 모욕이라고 봅니다. 하나님께서는 돌덩이 속에서 경배받기를 원하지 않으십니다. 그대들의 철학자들조차 이런 일들을 비웃었습니다.
+
+Uno, inquit, itinere non potest perveniri ad tam grande secretum. Quod vos ignoratis, id nos Dei voce cognovimus. Et quod vos suspicionibus quaeritis, nos ex ipsa sapientia Dei et veritate compertum habemus. Non congruunt igitur vestra nobiscum. Vos pacem diis vestris ab imperatoribus obsecratis, nos ipsis imperatoribus a Christo pacem rogamus. Vos manuum vestrarum adoratis opera, nos injuriam ducimus omne quod fieri potest, Deum putari. Non vult se Deus in lapidibus coli. Denique etiam ipsi philosophi vestri ista riserunt.
+
+번역 주석
+1. 심마쿠스 보고서 10절에서 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-8
+
+§9
+또 그대들이 그리스도께서 죽으셨다는 것을 믿지 못하여 그분을 하나님이 아니라고 한다면 그보다 어리석은 일이 어디 있겠습니까? 그 죽음이 육신의 죽음이며 이제 믿는 이가 아무도 죽지 않도록 하신 신성의 죽음은 아니었다는 것을 그대들은 모르기 때문입니다. 그대들은 모욕하는 방식으로 경배하고 공경하는 방식으로 깎아내립니다. 나무를 자기 신이라고 생각합니다. 아, 모욕을 주는 경외심이여! 그리스도께서 죽으실 수도 있었다는 것은 믿지 않습니다. 아, 존경을 표하는 완고함이여!
+
+Quod si vos ideo Christum Deum negatis; quia illum mortuum esse non creditis (nescitis enim quod mors illa carnis fuerit, non divinitatis, quae fecit ut credentium jam nemo moriatur) quid vobis imprudentius, qui contumeliose colitis, et honorifice derogatis; vestrum enim Deum lignum putatis. O contumeliosa reverentia! Christum mori potuisse non creditis. O honorifica pervicacia!
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-9
+
+§10
+그러나 그는 우상들에게 옛 제단을, 성소들에 옛 장식을 돌려주어야 한다고 말합니다. 그런 것들은 같은 미신을 믿는 동료에게 돌려 달라고 하십시오. 그리스도인 황제는 오직 그리스도의 제단만을 공경하라고 배웠습니다. 그들은 왜 경건한 손과 신실한 입에 자기들의 불경한 자들을 섬기도록 강요합니까? 우리 황제의 목소리에는 그리스도가 울려 퍼지기를 바랍니다. 마음에 품으신 그분만을 입으로 말씀하시기를 바랍니다. 왕의 마음은 하나님의 손안에 있기 때문입니다. 이교도 황제가 그리스도를 위하여 제단을 세운 일이 있습니까? 그들은 전부터 있던 것을 돌려 달라고 하면서 자신들의 선례로 그리스도인 황제들이 자기가 따르는 신앙을 얼마나 존중해야 하는지 일러 줍니다. 이교도들은 자기들의 미신에 모든 것을 바쳤으니 말입니다.
+
+Sed vetera, inquit, reddenda sunt altaria simulacris, ornamenta delubris. Reposcantur haec a consorte superstitionis: christianus imperator aram solius Christi didicit honorare. Quid manus pias et ora fidelia ministerium suis cogunt sacrilegis exhibere? Vox imperatoris nostri Christum resultet, et illum solum, quem sentit, loquatur; quia cor regis in manu Dei. Numquid imperator gentilis aram Christo levavit? Dum ea quae fuerunt, reposcunt, exemplo suo admonent quantum christiani imperatores religioni, quam sequuntur, debeant deferre reverentiae; quando gentiles superstitionibus suis omnia detulerunt.
+
+번역 주석
+1. 잠 21:1 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-10
+
+§11
+우리는 일찌감치 시작했고 그들은 이제야 자기들이 내쫓은 이들의 뒤를 따릅니다. 우리는 피를 자랑하는데 그들은 재산의 손실로 동요합니다. 우리가 승리로 여기는 일을 그들은 부당한 피해라고 생각합니다. 그들이 그리스도인들을 매질하고 추방하고 죽이라고 명령했을 때보다 우리에게 더 많은 것을 준 적은 없습니다. 불신이 형벌이라 여긴 것을 믿음은 상으로 만들었습니다. 저 도량이 넓다는 이들을 보십시오. 우리는 모욕과 궁핍과 형벌 속에서 자랐는데 그들은 이득이 없으면 자기들의 예식이 존속할 수 없다고 믿습니다.
+
+Dudum coepimus, et jam sequuntur exclusos. Nos sanguine gloriamur, illos dispendium movet. Nos haec victoriae loco ducimus, illi injuriam putant. Numquam nobis amplius contulerunt, quam cum verberari christianos atque proscribi ac necari juberent. Praemium fecit religio, quod perfidia putabat esse supplicium. Videte magnanimos. Per injurias, per inopiam, per supplicium nos crevimus: illi ceremonias suas sine quaestu manere posse non credunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-11
+
+§11*
+그는 “베스타의 처녀들이 면제 특권을 누리게 해 주십시오”라고 합니다. 대가를 받지 않고도 동정을 지킬 수 있다는 것을 믿을 줄 모르는 이들이나 그렇게 말하라고 하십시오. 덕을 믿지 못하는 이들이나 이익을 내걸어 사람을 끌어들이라고 하십시오. 그런데 보상을 약속하여 그들이 얻은 처녀가 얼마나 됩니까? 베스타의 처녀로 뽑는 소녀는 겨우 일곱 명입니다. 보십시오. 머리에 두르는 성스러운 띠와 자줏빛 옷의 화려한 물감, 시종들이 에워싸고 따르는 가마 행렬과 더없이 큰 특권과 막대한 이익, 마침내 정절을 지켜야 할 기한까지 정해 주고서 모은 인원이 다 합쳐서 그만큼입니다.
+
+Habeant, inquit, Vestales virgines immunitatem suam. Dicant hoc, qui nesciunt credere, quod possit esse gratuita virginitas: provocent lucris, qui diffidunt virtutibus. Quantas tamen illis virgines praemia promissa fecerunt? Vix septem Vestales capiuntur puellae. En totus numerus quem infulae vittati capitis, purpuratarum vestium murices, pompa lecticae ministrorum circumfusa comitatu, privilegia maxima, lucra ingentia, praescripta denique pudicitiae tempora coegerunt.
+
+번역 주석
+1. 미뉴판 1016열은 이 대목에 11*을 붙여 앞의 11절과 구별한다. 심마쿠스 보고서 11절에 대한 대답이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-11*
+
+§12
+그들에게 마음의 눈과 몸의 눈을 들어 정숙한 이들의 무리, 온전한 이들의 백성, 동정을 지키는 이들의 회중을 보라고 하십시오. 머리띠로 머리를 꾸미지 않습니다. 쓰기에는 볼품없어도 정결에는 고귀한 베일을 씁니다. 아름다움을 돋보이게 할 치장을 애써 찾는 대신 내버립니다. 자줏빛 표지도 없고 향락의 사치도 없으며 금식이 일상입니다. 특권도 이득도 없습니다. 결국 그들이 수행하는 직무를 보면 오히려 열의가 꺾이겠다고 생각할 만한 일뿐입니다. 그런데 직무를 수행하는 동안 열성이 일어납니다. 정결은 손해를 감수할수록 더욱 풍성해집니다. 덕을 사모하여 지키지 않고 돈으로 사들이는 것을 동정이라 할 수 없습니다. 잠시 금전적 이익을 주는 조건으로 경매에 부쳐 값을 매기는 것을 온전함이라 할 수 없습니다. 정결이 거두는 첫 승리는 재물에 대한 욕심을 이기는 것입니다. 이득을 좇는 마음은 정절을 시험하기 때문입니다. 그래도 처녀들에게 후한 보조금을 주어야 한다고 합시다. 그리스도인들에게는 얼마나 많은 선물이 쏟아지겠습니까? 어느 국고가 그토록 많은 재물을 감당하겠습니까? 만일 오직 베스타의 처녀들에게만 주어야 한다고 생각한다면 이교도 황제들 아래서는 모든 것을 자기 몫이라 주장하던 이들이 그리스도인 황제들 아래서는 우리와 몫을 나누어야 한다고 생각하지도 않으니 부끄럽지 않습니까?
+
+Attollant mentis et corporis oculos, videant plebem pudoris, populum integritatis, concilium virginitatis. Non vittae capiti decus, sed ignobile velamen usui, nobile castitati: non exquisita, sed abdicata lenocinia pulchritudinis: non illa purpurarum insignia, non luxus deliciarum, sed usus jejuniorum: non privilegia, non lucra: omnia postremo talia, ut revocari a studio putes, dum exercentur officia. Sed dum exercetur officium, studium provocatur. Suis castitas cumulatur dispendiis. Non est virginitas, quae pretio emitur, non virtutis studio possidetur: non est integritas quaecumque in auctione nummario ad tempus licitatur compendio. Prima castitatis victoria est facultatum cupiditates vincere; quia lucri studium tentamentum pudoris est. Ponamus tamen subsidia largitatum conferenda virginibus. Quae christianis munera redundabunt? quod tantas opes sufficiet aerarium? Aut si arbitrantur solis Vestalibus conferendum, non pudet, ut qui totum sibi sub imperatoribus gentilibus vindicarunt, iidem sub principibus christianis non putent nobis sortem debere esse communem.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-12
+
+§13
+그들은 또 자기네 사제들과 제의 봉사자들에게 국가가 양식을 대 줄 의무가 없다고 불평합니다. 그 일로 얼마나 큰 소란을 피웠습니까? 반면 우리는 최근의 법률로 개인의 유산을 물려받을 이익마저 거절당하지만 아무도 불평하지 않습니다. 손해를 아파하지 않으니 부당한 피해라고 여기지도 않습니다. 사제가 시의회에 따르는 부담을 면제받으려고 특권을 청하면 아버지와 조상들에게 물려받은 것을 비롯하여 모든 재산의 소유권을 포기해야 합니다. 이교도들이 이런 일을 겪었다면 얼마나 심하게 불평하겠습니까? 사제는 자기 직무에 전념할 여유를 얻기 위해 물려받은 재산을 다 잃는 값을 치릅니다. 개인에게 돌아올 편익을 다 포기하여 공적으로 섬길 기회를 삽니다. 모든 이의 안녕을 위해 깨어 지키며 자기 집안이 가난해진 것을 보상으로 삼아 스스로 위안을 얻습니다. 직무를 팔지 않고 은혜를 얻었기 때문입니다.
+
+Sacerdotibus quoque suis et ministris queruntur alimenta publica non deberi. Quantus hinc verborum tumultus increpuit? At contra, nobis etiam privatae successionis emolumenta recentibus legibus denegantur, et nemo conqueritur; non enim putamus injuriam, quia dispendium non dolemus. Si privilegium quaerat sacerdos, ut onus curiale declinet, patria atque avita et omnium facultatum possessione cedendum est. Quomodo hanc gentiles, si haberent, ingravarent querelam, quod sacerdos ferias ministerii sui emat totius patrimonii sui damno, et privati universae commoditatis dispendio usum publici mercetur obsequii: praetendens communis salutis excubias, domesticae inopiae se mercede soletur; quia ministerium non vendidit, sed gratiam comparavit.
+
+번역 주석
+1. 시의회 의원이 지는 공적 의무와 사제직을 함께 논한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-13
+
+§14
+두 사정을 견주어 보십시오. 그대들은 시의회 의원에게 면제를 베풀고 싶어 합니다. 교회에는 사제를 면제해 줄 권한도 없습니다. 신전에서 봉사하는 이들에게는 유언장을 써 줄 수 있습니다. 불경한 자든 신분이 가장 낮은 자든 염치를 내버린 자든 아무도 제외되지 않습니다. 모든 이 가운데 유독 성직자에게만 보편적인 권리가 닫혀 있습니다. 홀로 모든 이의 공동 기원을 맡고 모두를 위해 공적인 직무를 수행하는 그에게 말입니다. 존경받는 과부에게서도 유증이나 증여를 받을 수 없습니다. 품행에 잘못이 발견되지 않아도 직무 때문에 벌금이 정해집니다. 그리스도인 과부가 이교 신전의 사제들에게 남긴 유증은 유효하고 하나님의 봉사자들에게 남긴 유증은 무효입니다. 제가 이 일을 적은 것은 불평하려는 뜻이 아니라 우리가 무엇을 두고도 불평하지 않는지 그들이 알게 하려는 것입니다. 저는 우리에게 은혜가 줄어드느니 차라리 돈이 줄어드는 편을 택하겠습니다.
+
+Conferet causas. Vos excusare vultis decurionem, cum Ecclesiae excusare non liceat sacerdotem. Scribuntur testamenta templorum ministris, nullus excipitur profanus, nullus ultimae conditionis, nullus prodigus verecundiae: soli ex omnibus clerico commune jus clauditur, a quo solo pro omnibus votum commune suscipitur, officium commune defertur: nulla legata vel gravium viduarum, nulla donatio. Et ubi in moribus culpa non deprehenditur; tamen officio mulcta praescribitur. Quod sacerdotibus fani legaverit christiana vidua, valet: quod ministris Dei, non valet. Quod ego non ut querar, sed ut sciant quid non querar, comprehendi; malo enim nos pecunia minores esse, quam gratia.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-14
+
+§15
+그러나 그들은 교회에 기증했거나 유산으로 남긴 재산은 아무도 건드리지 않았다고 말합니다. 그렇다면 그들도 말해 보십시오. 누가 신전에 바친 예물을 빼앗았습니까? 그런 일을 당한 쪽은 그리스도인들입니다. 만일 이교도들이 같은 일을 당했다면 그것은 새로운 가해라기보다 당한 일을 되갚은 셈일 것입니다. 이제야 정의를 내세우고 공평을 요구합니까? 그리스도인들의 재산을 모조리 약탈하고 그들이 목숨을 부지하며 숨 쉬는 것조차 시샘하던 때에, 죽은 이라면 어디서나 누구에게도 거절하지 않던 마지막 장례의 의리마저 금하던 때에 그 생각은 어디 있었습니까? 이교도들이 바다에 던진 이들을 바다가 돌려주었습니다. 이제 그들 자신도 선조들의 행위를 헐뜯고 그 업적을 단죄합니다. 이것이 믿음의 승리입니다. 그런데 대체 무슨 이치로 자기들이 행위를 단죄한 바로 그 선조들이 베푼 혜택은 요구합니까?
+
+Sed referunt, ea quae vel donata vel relicta sunt Ecclesiae, non esse temerata. Dicant et ipsi quis templis dona detraxerit quod factum est christianis. Quae si facta essent gentilibus, redderetur potius quam inferretur injuria. Nunccine demum justitia praetenditur, aequitas postulatur? Ubi tunc erat ista sententia; cum direptis christianorum omnium facultatibus, ipsos vitales anhelitus inviderent, et nullis usquam negata defunctis inhiberent supremae commercia sepulturae? Quos gentiles praecipitarunt, maria reddiderunt. Fidei ista victoria est, quod et ipsi jam facta majorum carpunt, quorum gesta condemnant. Sed quae, malum! ratio, ut eorum munera petant, quorum gesta condemnant?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-15
+
+§16
+그러나 아무도 성소에 바치는 예물이나 짐승의 내장으로 점을 치는 이들에게 남긴 유증을 금하지 않았습니다. 거두어들인 것은 토지뿐입니다. 그들이 종교의 권리를 내세워 지키려는 토지를 종교에 합당하게 쓰지 않았기 때문입니다. 우리의 사례를 내세우는 이들이 왜 우리의 섬김은 본받지 않았습니까? 교회가 자기 자신을 위하여 소유한 것은 오직 믿음뿐입니다. 교회가 내놓는 수익도 열매도 믿음입니다. 교회가 가진 재산은 궁핍한 이들의 생활비입니다. 신전들이 몸값을 치르고 풀어 준 포로가 몇 명이고 가난한 이들에게 내놓은 양식이 얼마이며 어느 유배자에게 살길을 마련해 주었는지 헤아려 보라고 하십시오. 그러므로 거두어들인 것은 토지이고 권리는 그대로입니다.
+
+Nemo tamen donaria delubris, et legata haruspicibus denegavit: sola sublata sunt praedia; quia non religiose utebantur iis, quae religionis jure defenderent. Qui nostro utuntur exemplo, cur non utebantur officio? Nihil Ecclesia sibi, nisi fidem possidet. Hos redditus praebet, hos fructus. Possessio Ecclesiae sumptus est egenorum. Numerent quos redemerint templa captivos, quae contulerint alimenta pauperibus, quibus exsulibus vivendi subsidia ministraverint. Praedia igitur intercepta, non jura sunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-16
+
+§17
+보십시오. 그들의 말로는 온 나라의 기근이 바로 이 일에 보복하여 그 끔찍한 불경의 죗값을 치르게 했다고 합니다. 사제들의 편익에 쓰이던 것이 모두를 위해 쓰이기 시작했기 때문입니다. 그들이 말하는 지원이 끊어졌기 때문에 나무들이 껍질을 벗기고 그 보잘것없는 수액이 기진한 이들의 입술을 적셨다는 것입니다. 그래서 사람들이 곡식을 카오니아의 도토리로 바꾸고 다시 짐승의 먹이와 비참한 양식으로 돌아가 참나무를 흔들어 숲에서 가련한 허기를 달랐다는 것입니다. 이교의 미신이 온 세상에서 기승을 부리던 때에는 한 번도 일어난 적이 없는, 참으로 새로운 이변이군요! 과연 전에는 언제 밭에 쭉정이 들귀리만 무성하여 욕심 많은 농부의 기대를 비웃었으며 언제 고랑에서 애써 키운 곡식이 잎만 내어 농민들의 희망을 저버렸습니까?
+
+En quod factum, quae triste piaret nefas, fames, ut aiunt, publica vindicavit; quia usui omnium proficere coepit, quod proficiebat commodis sacerdotum. Propterea ergo detractis, ut aiunt, arbusta exuta corticibus, succo miserabili deficientium ora lambebant. Propterea Chaonia frugem glande mutantes, rursus in pecudum pastus, et ad infelicis victus alimenta revocati, concussa quercu, famem in silvis miseram solabantur. Nova videlicet prodigia terrarum, quae numquam ante acciderant; cum superstitio gentilis toto orbe ferveret! Re vera quando ante vacuis avenis seges avari vota lusit agricolae, et spem rusticae plebis quaesita sulcis frugis herba destituit?
+
+번역 주석
+1. 심마쿠스 보고서 14-15절에 대한 반론이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-17
+
+§18
+또 그리스인들이 자기네 참나무에서 신탁을 얻었다는 생각은 어디서 생겼습니까? 숲에서 나는 양식으로 위기를 모면한 것을 하늘의 신이 준 선물로 여겼기 때문이 아닙니까? 그들은 그런 것들을 자기 신들의 선물로 믿습니다. 들에서 난 보잘것없는 먹이를 신성한 숲의 영예로 치켜세우며 도도나의 나무들에 절한 것이 이교도들 말고 누구였습니까? 그들의 신들이 마음이 흡족할 때 선물로 주곤 하던 것을 화가 났을 때는 벌로 내렸다는 말은 믿기 어렵습니다. 또 몇몇 사제가 양식을 받지 못했다고 마음 아파한 나머지 신들 자신이 모두에게 양식을 주지 않았다면 그게 무슨 공평입니까? 잘못보다 보복이 더 가혹하지 않습니까? 그러니 곡식이 푸르게 자라 한 해의 희망이 무르익었을 때 그 희망이 갑자기 죽어 버릴 만큼 변덕스러운 세상에 큰 재난이 닥친 까닭으로 그들이 내세운 이유는 적절하지 않습니다.
+
+Et unde Graecis oracula habita suae quercus, nisi quia remedium silvestris alimoniae coelestis religionis donum putarunt? Talia enim suorum munera credunt deorum. Quis dodonaeas arbores, nisi gentium populus adoravit; cum pabulum triste agri nemorum honore donaret? Non est verisimile quod indignantes eorum dii id pro poena intulerint, quod solebant placati conferre pro munere. Quae autem aequitas, ut paucis sacerdotibus dolentes victum negatum, ipsi omnibus denegarent; cum inclementior esset vindicta, quam culpa? Non est igitur idonea, quae tantam aegritudinem mundi fallentis causa constrinxerit; ut virentibus segetibus subito spes anni adulta moreretur.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-18
+
+§19
+더구나 여러 해 전에 이미 온 세상에서 신전들의 권리가 폐지되었습니다. 그런데 이교도들의 신들은 이제야 자기들이 당한 모욕에 보복할 생각이 들었습니까? 나일강도 자기 고장의 사제들을 위해서는 보복하지 않더니 로마 시의 사제들이 입은 손실을 갚아 주려고 여느 때처럼 불어나지 않았단 말입니까?
+
+Et certe ante plurimos annos templorum jura toto orbe sublata sunt: modone demum diis gentilium venit in mentem suas injurias ultum ire? Propterea nec assueto cursu Nilus intumuit, ut Urbicorum sacerdotum dispendia vindicaret, qui non vindicavit suorum?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-19
+
+§20
+그렇다 칩시다. 지난해에 자기 신들이 당한 모욕에 보복이 내려졌다고 생각한다면 올해에는 왜 그 모욕이 무시되었습니까? 농민들은 이제 풀뿌리를 캐 먹지도 않고 들열매로 허기를 달랠 길을 찾지도 않으며 가시덤불에서 먹을 것을 뜯지도 않습니다. 수고가 좋은 결실을 거두어 기뻐하며 자기들도 수확에 놀라고 소원대로 배불리 먹어 굶주림을 끝냈습니다. 땅이 우리에게 이자까지 붙여 소출을 돌려주었습니다.
+
+Esto tamen si superiore anno deorum suorum injurias vindicatas putant, cur praesenti anno contemptui fuere? Jam enim nec herbarum vulsis radicibus rusticana plebs pascitur, nec baccae silvestris explorat solatia; nec cibum de sentibus rapit: sed operum laeta felicium, dum messes suas et ipsa miratus, explevit voti satietate jejunium: usurarios nobis reddidit terra proventus.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-20
+
+§21
+한 해 한 해 형편이 바뀌는 데 놀라다니 사람 사는 일에 얼마나 어두운 것입니까? 더구나 지난해에도 많은 속주에 소출이 넘쳤다는 것을 우리는 압니다. 평년보다 더 넉넉했던 갈리아에 대해서야 무슨 말이 필요합니까? 판노니아 사람들은 심지도 않은 곡식을 팔았습니다. 제2 라이티아는 풍년 때문에 시샘을 사는 것이 어떤 일인지 알게 되었습니다. 흉작일 때 오히려 안전하던 그 지방이 풍작 때문에 적을 끌어들인 것입니다. 리구리아와 베네티아는 가을에 거둔 곡식으로 먹고살았습니다. 그러니 지난해도 신성 모독 때문에 말라 버린 것이 아니고 올해는 믿음의 열매로 활짝 피어났습니다. 포도원마다 열매가 넘쳐난 것까지도 부인해 보라고 하십시오. 우리는 이자를 얹어 곡식을 거두었고 한층 더 넉넉한 포도 수확의 혜택도 누립니다.
+
+Quis ergo tam novus humanis usibus vices stupeat annorum? Et tamen etiam superiore anno plerasque novimus provincias redundasse fructibus. De Galliis quid loquar solito ditioribus? Frumentum Pannoniae, quod non severant, vendiderunt: et secunda Rhetia fertilitatis suae novit invidiam; nam quae solebat tutior esse jejunio, fecunditate hostem in se excitavit: Liguriam Venetiasque autumni frumenta paverunt. Ergo nec ille sacrilegio annus exaruit, et iste fidei fructibus annus effloruit. Negent etiam quod largo fetu vineae redundaverint. Itaque et messem feneratam recepimus, et liberalioris vindemiae beneficia possidemus.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-21
+
+§22
+마지막으로 가장 큰 문제가 남았습니다. 황제 폐하들께서 당신들에게 유익을 주었다는 보호의 힘들을 다시 모셔야 하느냐는 것입니다. 그는 “그 힘들이 폐하들을 보호하게 하시고 우리가 그 힘들을 경배하게 해 주십시오”라고 합니다. 더없이 신실하신 군주들이여, 우리가 견딜 수 없는 것이 바로 이 점입니다. 그들은 폐하들의 이름으로 자기들의 신에게 기도한다고 우리 앞에서 생색을 냅니다. 폐하들께서 명령하지도 않았는데 묵인을 동의로 풀이하여 엄청난 신성 모독을 저지릅니다. 자기들의 보호자는 자기들이 두라고 하십시오. 그 힘들이 할 수만 있다면 자기 사람들을 지키라고 하십시오. 자기들을 경배하는 이들조차 도와줄 수 없다면 경배하지 않으시는 폐하들을 어떻게 지킬 수 있겠습니까?
+
+Postremus superest et maximus locus, utrum ea quae vobis profuerint, imperatores, restituere subsidia debeatis; ait enim: Vos defendant, a nobis colantur. Hoc est, fidelissimi Principes, quod ferre non possumus; quia exprobrant nobis vestro se nomine diis suis supplicare, et vobis non mandantibus, sacrilegium immane committunt, dissimulationem pro consensu interpretantes. Sibi habeant praesidia sua: suos si possunt, illa defendant. Nam si iis a quibus coluntur, auxilio esse non possunt; quomodo possunt vos defendere, a quibus non coluntur?
+
+번역 주석
+1. 심마쿠스 보고서 17절을 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-22
+
+§23
+그러나 그는 조상들의 예식을 지켜야 한다고 합니다. 모든 것이 나중에 더 좋은 쪽으로 발전했다는 사실은 어떻게 하겠습니까? 세계 자체도 처음에는 빈 공간을 떠돌던 원소들의 씨앗이 모여 갓 생겨난 둥근 덩어리로 엉겼다고 하든 아직 정리되지 않은 것들이 뒤섞여 무시무시한 어둠에 덮여 있었다고 하든 나중에 하늘과 바다와 땅이 뚜렷하게 갈라진 뒤에야 지금 우리 눈에 아름답게 보이는 갖가지 형상을 얻지 않았습니까? 땅은 습한 어둠을 벗고 처음 보는 해에 놀랐습니다. 하루도 처음부터 환하게 빛나지 않습니다. 시간이 흐르면서 빛이 더해져 반짝이고 열기가 뜨겁게 달아오릅니다.
+
+Sed majorum, inquit, servandus est ritus. Quid quod omnia postea in melius profecerunt? Mundus ipse, qui vel primum coactis elementorum per inane seminibus, tenero orbe, concreverat, vel confuso adhuc indigesti operis caligabat horrore; nonne postea distincto coeli, maris, terrarumque discrimine, rerum formas quibus speciosus videtur, accepit? Exutae humentibus tenebris novum terrae stupuere solem. Dies in exordio non refulget, sed in processu temporis incremento luminis micat, et caloris exaestuat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-23
+
+§24
+예언자들의 말씀에서 교회의 모습을 나타내는 달도 매달 새 주기를 맞아 처음 다시 떠오를 때는 어둠 속에 가려 우리 눈에 보이지 않습니다. 그러다가 두 뿔을 차츰 채우고 해 맞은편에서 둥근 모습을 완성하면서 환히 빛납니다.
+
+Luna ipsa, qua propheticis oraculis species Ecclesiae figuratur, cum primum resurgens in menstruas reparatur aetates, tenebris nobis absconditur: paulatimque cornua sua complens, vel e regione solis absolvens, clari splendore fulgoris irrutilat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-24
+
+§25
+땅도 전에는 열매를 맺도록 경작을 받을 줄 몰랐습니다. 부지런한 농부가 들판을 다스리고 볼품없는 땅에 포도원을 가꾸어 옷을 입히기 시작한 뒤에야 사람이 가꾸는 손길로 부드러워져 거칠고 길들지 않은 성질을 벗었습니다.
+
+Exerceri in fructus terrae ante nesciebant: post ubi imperare arvis sollicitus coepit agricola, et informe solum vestire vinetis, silvestres animos domesticis mollitae cultibus exuerunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-25
+
+§26
+한 해도 시작할 때는 생명을 낳는 것들의 움직임에 따라 우리에게도 그와 비슷한 빛깔을 입힙니다. 그러다가 시간이 흐르면 이내 질 꽃들을 피워 봄을 맞고 마지막에 열매를 맺어 무르익습니다.
+
+Anni ipsius aetas prima, quae nos usu parili coloravit nutu gignentium: sed in processu lapsuris floribus vernat, postremis adolescit fructibus.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-26
+
+§27
+우리도 세상에 갓 나왔을 때에는 분별이 어린아이 수준입니다. 그러다가 나이를 먹으면서 지성의 초보 단계를 벗어납니다.
+
+Nos quoque aevi rudes, sensus habemus infantiam: sed mutati in annos ingenii rudimenta deponimus.
+
+번역 주석
+1. 미뉴판 1021열에는 29라고 인쇄되어 있다. 바로 뒤에 28절과 또 하나의 29절이 이어지므로 여기서는 전사본의 27을 따랐다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-27
+
+§28
+그렇다면 그들에게 모든 것이 처음 상태에 그대로 머물렀어야 한다고 말하라고 하십시오. 어둠에 덮였던 세계가 햇빛으로 환해져서 마음에 들지 않는다고 말하라고 하십시오. 몸을 덮은 어둠보다 마음의 어둠을 몰아내는 것이, 햇살보다 믿음의 빛이 비치는 것이 얼마나 더 반갑습니까? 모든 것이 그렇듯 세계의 어린 시절도 불안정하게 지나가고 그 뒤를 오랜 믿음이 백발로 빛나는 존경스러운 노년이 이었습니다. 이 일이 못마땅하다면 수확도 뒤늦게 열매를 맺는다고 나무라라고 하십시오. 포도 수확도 한 해가 저물 무렵에야 한다고 나무라고 올리브도 가장 늦게 맺는 열매라고 나무라라고 하십시오.
+
+Dicant igitur in suis omnia manere debuisse principiis; mundum tenebris obductum, quia splendore solis illuxerit, displicere. Et quanto gratius est animi tenebras depulisse, quam corporis, fideique jubar emicuisse, quam solis? Ergo et mundi sicut omnium rerum primaeva nutarunt, ut venerabilis canae fidei sequeretur senectus. Quos hoc movet, reprehendant messem; quia sera fecunditas est: reprehendant vindemiam; quia in occasu anni est: reprehendant olivam; quia postremus est fructus.
+
+번역 주석
+1. 미뉴판 1021열의 독립된 28절이다. 전자 전사본의 27절 뒷부분에 해당한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-28
+
+§29
+그러므로 우리의 수확은 마음속 믿음이고 교회의 은혜는 공덕이라는 포도를 거두는 일입니다. 이 은혜는 세상이 시작될 때부터 성도들 안에 푸르게 자라다가 마지막 시대에 여러 민족에게 퍼졌습니다. 그리하여 그리스도의 믿음이 미숙한 마음속에 몰래 스며든 것이 아님을 모두가 알게 되었습니다. 맞서 싸울 상대 없이 승리의 관을 받는 일은 없습니다. 전에 힘을 얻었던 견해가 물러나고 참된 것이 마땅히 앞자리를 차지하게 된 것입니다.
+
+Ergo et messis nostra fides animorum est; Ecclesiae gratia meritorum vindemia est, quae ab ortu mundi virebat in sanctis, sed postrema aetate se diffudit in populos, ut adverterent omnes non rudibus animis irrepsisse fidem Christi (nulla enim sine adversario corona victoriae) sed explosa opinione, quae ante convaluit, quod erat verum, fit jure praelatum.
+
+번역 주석
+1. 미뉴판 1021열의 두 번째 29절이다. 전자 전사본의 28절과 같은 문단이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-29
+
+§30
+옛 예식들이 그토록 좋았다면 왜 바로 그 로마가 남의 예식을 받아들였습니까? 값비싼 장식 아래 땅이 가려지고 목자들의 오두막이 격에 어울리지 않는 금빛으로 번쩍이게 된 일은 접어 둡시다. 그들이 불평하는 바로 그 문제에 답하자면 왜 남의 미신을 경쟁하듯 본받아 정복한 도시들의 우상들과 패배한 신들과 낯선 나라의 제의들을 받아들였습니까? 키벨레가 알모강에서 의식으로 자기 수레를 씻는 일은 어디서 본받았습니까? 프리기아의 예언자들은 어디서 왔으며 줄곧 로마인들이 싫어하던 적대국 카르타고의 신들은 어디서 왔습니까? 아프리카인들이 카일레스티스, 페르시아인들이 미트라, 많은 이들이 베누스라는 이름으로 섬기는 대상은 이름이 다를 뿐 신적 권능이 다양한 것은 아닙니다. 그들은 이런 식으로 승리도 여신이라고 믿었습니다. 승리란 분명히 선물이지 권력자가 아닙니다. 승리는 주어지는 것이지 지배하는 것이 아닙니다. 군단이 누리는 혜택이지 종교 의식이 휘두르는 권능이 아닙니다. 수많은 병사가 자기들의 것이라고 주장하고 전투 결과에 따라 주어지는 것이 그토록 위대한 여신이란 말입니까?
+
+Si ritus veteres delectabant, cur in alienos ritus eadem Roma successit? Omitto absconditam pretio humum, et pastorales casas auro degeneri renitentes. Quid, ut de ipso respondeam quod queruntur, captarum simulacra urbium, victosque deos, et peregrinos ritus sacrorum alienae superstitionis aemuli receperunt? Unde igitur exemplum, quod currus suos simulato Almonis in flumine lavat Cybele? Unde Phrygii vates, et semper invisa Romanis non aequae Carthaginis numina? Quam Coelestem Afri, Mithram Persae, plerique Venerem colunt, pro diversitate nominis, non pro numinis varietate. Sic deam esse et victoriam crediderunt, quae utique munus est, non potestas: donatur, non dominatur, legionum gratia, non religionum potentia. Magna igitur dea, quam militum multitudo sibi vindicat, vel praeliorum donat eventus?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-30
+
+§31
+그들은 그 여신의 제단을 로마 시의 원로원 의사당에, 곧 그리스도인들이 더 많이 모이는 곳에 세워 달라고 합니다. 신전마다 제단이 있고 승리의 신전에도 제단이 있습니다. 그들은 수가 많은 것을 좋아하여 어디서나 자기네 제사를 성대히 지냅니다. 그런데도 유독 그 제단 하나에서 제사할 권리를 고집하는 것이 믿음을 모욕하는 일이 아니고 무엇입니까? 이교도가 제사를 지내고 그리스도인은 그 자리에 참석해야 하는 일을 견뎌야 합니까? 그의 말은 이런 셈입니다. “그들이 원하지 않더라도 들이마시게 하라. 눈으로는 연기를, 귀로는 합주 소리를, 목구멍으로는 재를, 코로는 유향 냄새를 들이마시게 하라. 우리 화덕에서 날려 오른 불티가 얼굴을 돌리는 이들의 낯에까지 흩뿌려지게 하라.” 목욕탕과 주랑과 광장마다 우상이 들어찬 것으로도 그에게는 부족합니까? 모두가 모이는 그 회의에서조차 모두에게 동등한 조건이 허락되지 않겠습니까? 원로원에서 경건한 이들은 신을 불러 증언해 달라는 소리와 맹세하는 말들에 얽매이게 될 것입니다. 거부하면 자기가 거짓을 말했음을 드러내는 듯 보이고 동의하면 신성 모독을 인정하는 듯 보일 것입니다.
+
+Hujus aram strui in urbis Romae curia petunt, hoc est, quo plures conveniunt christiani. Omnibus in templis arae, ara etiam in templo victoriarum. Quoniam numero delectantur, sacrificia sua ubique concelebrant. Quid est nisi insultare fidei, unius arae sacrificium vindicare? Ferendumne istud, ut gentilis sacrificet, et christianus intersit? Hauriant, inquit, hauriant vel inviti fumum oculis, symphoniam auribus, cinerem faucibus, thus naribus, et aversantium licet ora excitata focis nostris favilla respergat. Non illi satis sunt lavacra, non porticus, non plateae occupatae simulacris? Etiamne in communi illo concilio non erit communis conditio? Obstringetur pia senatus portio obtestantium vocibus, adjurantium sacramentis. Si refutet, videbitur mendacium prodere: si acquiescat, sacrilegium confiteri.
+
+번역 주석
+1. 원로원 의사당에서 제사에 참여하는 문제를 다룬다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-31
+
+§32
+그는 “우리가 어디에서 폐하들의 법과 말씀을 두고 맹세하겠습니까?”라고 묻습니다. 그러면 법에 담긴 폐하들의 뜻이 이교도들의 예식에 표를 모아 주고 믿음을 옭아매는 것입니까? 이제 현장에 있는 이들뿐 아니라 그 자리에 없는 이들의 믿음까지도 공격을 받습니다. 더구나 황제 폐하들, 폐하들의 믿음도 공격을 받습니다. 명령을 내리시면 바로 폐하들께서 강요하시는 것이기 때문입니다. 존귀한 기억을 남기신 콘스탄티우스께서는 아직 거룩한 성사에 입문하지도 않으신 때에 그 제단을 보는 것만으로도 자신이 더럽혀진다고 여기셨습니다. 그분은 제단을 치우라고 명하셨지 다시 놓으라고 명하지는 않으셨습니다. 철거에는 실제로 그렇게 하셨다는 권위가 있지만 복구에는 그분이 명하셨다는 권위가 없습니다.
+
+Ubi, inquit, in leges vestras et verba jurabimus? Ergo mens vestra, quae legibus tenetur inclusa, ceremoniis gentium suffragium colligit, fidem stringit? Jam non solum praesentium, sed absentium etiam, et quod est amplius, imperatores, fides vestra pulsatur; vos enim cogitis, si jubetis. Constantius augustae memoriae nondum sacris initiatus mysteriis, contaminari se putavit, si aram illam videret. Jussit auferri, non jussit reponi. Illud auctoritatem facti habet, hoc praecepti non habet.
+
+번역 주석
+1. 심마쿠스 보고서 6절에 답한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-32
+
+§33
+아무도 자기가 그곳에 없다는 사실로 스스로를 안심시키지 마십시오. 사람들의 눈앞에 자기를 드러내는 이보다 사람들의 마음속으로 들어가는 이가 더 가까이 있습니다. 정신으로 연결되는 일이 몸으로 결합하는 일보다 더 크기 때문입니다. 원로원은 회의를 소집하는 수장으로 폐하들을 모시고 폐하들을 위해 모입니다. 자기 양심을 폐하들께 바치지 이교도들의 신들에게 바치지 않습니다. 자기 자녀들보다 폐하들을 앞세우지만 자기 믿음보다 앞세우지는 않습니다. 제국을 지키는 믿음이 안전하게 보전될 때 이것이야말로 바라 마땅한 사랑이며 제국을 통치하는 것보다 큰 사랑입니다.
+
+Nemo sibi de absentia blandiatur. Praesentior est, qui se animis inserit, quam qui oculis protestatur. Plus enim est mente connecti, quam corpore copulari. Vos senatus cogendi concilii praesules habet, vobis coit: vobis conscientiam suam, non diis gentium praestat: vos liberis suis, non tamen fidei suae praefert. Haec est charitas expetenda, haec est charitas major imperio, si fides tuta sit, quae servat imperium.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-33
+
+§34
+그러나 그토록 믿음이 깊던 군주가 그렇게 버림받았다는 사실에 마음이 흔들리는 이가 있을지도 모릅니다. 마치 공덕의 대가를 지금 눈앞에 있다가 사라질 것들로 매길 수 있기라도 한 듯이 말입니다. 지혜로운 이라면 누구나 인간 세상의 일들이 일정한 궤도를 돌고 돈다는 것을 압니다. 언제나 같은 결과가 나오지 않고 처지가 달라지고 운수가 바뀌기 때문입니다.
+
+Sed fortasse aliquem moveat ita fidelissimum principem destitutum: proinde quasi meritorum pretium caducis aestimetur praesentium. Quis enim sapiens non in orbe quodam atque circuitu locata humanarum rerum novit negotia; quia non eosdem semper successus habent: sed variant status, et mutant vices?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-34
+
+§35
+로마의 신전들이 그나이우스 폼페이우스보다 더 복된 누구를 세상에 내보냈습니까? 그러나 그는 세 차례 개선하여 온 세상을 에워싸고도 전투에서 밀려나 전쟁을 피해 달아나고 자기 지배권이 미치던 영토 밖으로 쫓겨나 카노푸스의 한 환관의 손에 죽었습니다.
+
+Quem beatiorem Cneio Pompeio Romana templa miserunt? At is cum tribus triumphis terrarum cinxisset orbem, pulsus acie, bello profugus, et sui terminis exsul imperii, Canopei manu spadonis occubuit.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-35
+
+§36
+온 동방의 땅이 페르시아의 키루스보다 더 고귀한 누구를 왕으로 내놓았습니까? 그 역시 자기를 대적한 더없이 강대한 군주들을 이기고도 그들의 목숨을 살려 주었으나 한 여인이 이끄는 군대에 패하여 목숨을 잃었습니다. 패배한 자들에게 자기와 같은 자리에 앉는 영예까지 주었던 왕입니다. 그런데 여인의 명령으로 그의 머리가 잘려 피가 가득한 가죽 부대에 들어갔고 실컷 마시라는 조롱까지 받았습니다. 이처럼 이 삶을 달리는 동안에는 같은 일에 같은 대가가 돌아오지 않고 전혀 다른 대가가 돌아옵니다!
+
+Quem nobiliorem Cyro Persarum totius Orientis terrae regem dederunt? Is quoque cum principes potentissimos adversantes vicisset, victos reservasset, muliebribus armis fusus interiit. Et ille rex qui superatos etiam consessus honore donaverat, exsecto capite et intra utrem plenum cruoris, satiari jussus, incluso, femineis imperiis ludibrio fuit. Adeo in istius vitae curriculo non paria paribus, sed longe diversa referuntur!
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-36
+
+§37
+또 카르타고의 장군 하밀카르보다 더 제사에 열중한 이를 어디서 찾을 수 있습니까? 그는 전투가 계속되는 내내 서로 싸우는 두 전열 사이에서 제사를 지냈습니다. 그러다가 자기편이 패했다는 것을 알자 자기가 피운 불길 속에 몸을 던졌습니다. 자신에게 아무런 도움도 주지 못한 줄 알게 된 그 불을 자기 몸으로라도 끄려 한 것입니다.
+
+Quem etiam magis sacrificiis deditum, quam Carthaginensium ducem Hamilcarem reperimus? Qui cum toto praelii tempore inter acies positus dimicantes, sacrificium faceret; ubi partem suorum victam esse cognovit, in ipsos quos adolebat, se praecipitavit ignes: ut eos vel corpore suo restingueret, quos sibi nihil profuisse cognoverat.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-37
+
+§38
+율리아누스에 관해서야 무슨 말을 하겠습니까? 그는 내장으로 점치는 이들의 대답을 경솔하게 믿고 자기가 돌아올 수단을 스스로 없애 버렸습니다. 그러므로 똑같이 재난을 겪었다고 해서 똑같은 잘못이 있는 것은 아닙니다. 우리의 약속은 아무도 속인 일이 없기 때문입니다.
+
+Nam de Juliano quid loquar? qui cum responsis haruspicum male credulus esset, ademit sibi subsidia revertendi. Ergo in communi casu non est communis offensa; neminem etenim promissa nostra luserunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-38
+
+§39
+저는 시비를 걸어온 이들에게 마치 시비를 받지 않은 듯이 대답했습니다. 그들의 미신을 낱낱이 밝히기보다 보고서의 주장을 반박하는 데 마음을 쏟았기 때문입니다. 그러나 황제 폐하, 그들 자신의 보고서를 읽고 한층 더 신중해지시기를 바랍니다. 장관은 선대 군주들을 열거하며 앞선 이들은 조상들의 예식을 받들었고 뒤이은 이들도 그것을 없애지 않았다고 썼습니다. 또 “옛 군주들의 신앙을 본으로 삼을 수 없다면 가까운 선대 군주들이 묵인한 일을 본으로 삼으십시오”라고 덧붙였습니다. 이로써 폐하께서 믿음에 따라 이교 의식의 선례를 따르지 않아야 하며 형제간의 도리에 따라 형님의 결정을 어기지 않아야 한다는 것을 그가 분명히 가르쳐 준 셈입니다. 그들은 자기들에게 유리하다는 이유 하나로 그리스도인이면서도 이교도들의 칙령을 폐지하지 않은 군주들의 묵인을 칭송했습니다. 그렇다면 폐하께서는 형제간의 사랑을 얼마나 더 존중하셔야 하겠습니까? 혹시 어떤 일이 마음에 들지 않으시더라도 형님의 결정을 훼손하지 않으려고 그대로 두셔야 할 텐데 이제는 폐하의 믿음에도 형제의 의리에도 맞는다고 판단하시는 일을 지키셔야 하지 않겠습니까?
+
+Respondi lacessentibus tamquam non lacessitus; refellendae etenim Relationis, non exponendae superstitionis mihi studium fuit. Te tamen, imperator, ipsa eorum relatio faciat cautiorem. Nam cum de superioribus principibus texuisset, quia prior eorum numerus ceremonias patrum coluit, recentior non removit; addidisset etiam: si exemplum religio veterum non facit, faciat dissimulatio proximorum; evidenter docuit quid et fidei tuae debeas, ut gentilitii ritus non sequaris exemplum: et pietati, ut fratris statuta non violes. Si enim pro suis dumtaxat partibus eorum dissimulationem principum praedicarunt, qui cum essent christiani, decreta tamen gentilium minime removerunt: quanto magis amori debes deferre fraterno, ut qui dissimulare deberes, etiamsi quid forsitan non probares, ne fraternis derogares statutis, et nunc teneas quod et fidei tuae, et germanitatis necessitudini judicas convenire.
+
+번역 주석
+1. 심마쿠스 보고서 3절을 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.56/ambrose-letter-18/index.html#p-39
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 18. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1013-1024. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167410.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
