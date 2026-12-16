@@ -8,12 +8,14 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.62/ambrose-letter-40/passages.json",
-    "releases/alpha-0.62/ambrose-letter-41/passages.json"
+    "releases/alpha-0.63/ambrose-letter-42/passages.json",
+    "releases/alpha-0.63/ambrose-letter-43/passages.json",
+    "releases/alpha-0.63/siricius-milan-letter/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.62/ambrose-letter-40/passages.jsonl",
-    "releases/alpha-0.62/ambrose-letter-41/passages.jsonl"
+    "releases/alpha-0.63/ambrose-letter-42/passages.jsonl",
+    "releases/alpha-0.63/ambrose-letter-43/passages.jsonl",
+    "releases/alpha-0.63/siricius-milan-letter/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -1061,6 +1063,12 @@
     "releases/alpha-0.62/ambrose-letter-40/passages.jsonl",
     "releases/alpha-0.62/ambrose-letter-41/passages.json",
     "releases/alpha-0.62/ambrose-letter-41/passages.jsonl",
+    "releases/alpha-0.63/ambrose-letter-42/passages.json",
+    "releases/alpha-0.63/ambrose-letter-42/passages.jsonl",
+    "releases/alpha-0.63/ambrose-letter-43/passages.json",
+    "releases/alpha-0.63/ambrose-letter-43/passages.jsonl",
+    "releases/alpha-0.63/siricius-milan-letter/passages.json",
+    "releases/alpha-0.63/siricius-milan-letter/passages.jsonl",
     "releases/alpha-0.7/clement-1-corinthians/passages.json",
     "releases/alpha-0.7/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.7/didache/passages.jsonl",
@@ -6333,6 +6341,36 @@
       "sha256": "c1a9847ee0d4160a5ca8594c174b78ae7759baadba4b277d461f32929566f2d4",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/releases/alpha-0.62/ambrose-letter-41/passages.jsonl"
     },
+    "releases/alpha-0.63/ambrose-letter-42/passages.json": {
+      "git_blob": "83264ecef2dfd721f7e705cc4690ce2609b6023a",
+      "sha256": "31b97cd80edba5caeb3772134696664f3359b9e9b9ee46706ec493e92d6f43c3",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/ambrose-letter-42/passages.json"
+    },
+    "releases/alpha-0.63/ambrose-letter-42/passages.jsonl": {
+      "git_blob": "a449e1a11f232bead4c707045486433d04ecf473",
+      "sha256": "4a772f46e179811641ad566210ccf26227b546175a2a4ed25feea009e97e5bc3",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/ambrose-letter-42/passages.jsonl"
+    },
+    "releases/alpha-0.63/ambrose-letter-43/passages.json": {
+      "git_blob": "ee11dd25c3ba1c485f53926a493c379cff72fd3b",
+      "sha256": "31adf76e3d3ca255eb695951d943638a18a2d07b4c95dc757f84d2c5db4fa5b6",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/ambrose-letter-43/passages.json"
+    },
+    "releases/alpha-0.63/ambrose-letter-43/passages.jsonl": {
+      "git_blob": "fbca91ec8059ee544f4c6363e1ea940f34d7e911",
+      "sha256": "8727cf6e97384046f1b0559d5d93d6c0117210e490b85ce8d8d7a6cedb9aa436",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/ambrose-letter-43/passages.jsonl"
+    },
+    "releases/alpha-0.63/siricius-milan-letter/passages.json": {
+      "git_blob": "76c8f1d3020030b13484223dad72c693bccf111b",
+      "sha256": "d6ca3050c3a944d5982be3704a8306b6a32fdfec8387c865b23efc5062d3bcb1",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/siricius-milan-letter/passages.json"
+    },
+    "releases/alpha-0.63/siricius-milan-letter/passages.jsonl": {
+      "git_blob": "3a3cfe553f5efc57bd3e63c18c8685a5f19dc711",
+      "sha256": "2646ec4844d385e078e83ce1a4a70be2cb54677c0652f38c60916615d9586df9",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/releases/alpha-0.63/siricius-milan-letter/passages.jsonl"
+    },
     "releases/alpha-0.7/clement-1-corinthians/passages.json": {
       "git_blob": "e53dc68fbdf7b1d723c462a8ea9c3294b9b3d6f2",
       "sha256": "1e7e91d142a7506be3edac511bdfb8e09e8f3c0f0114bb29244ee528704e4367",
@@ -6565,7 +6603,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.62",
+  "latest_release": "alpha-0.63",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/7d6bd25be13735f713fd860f4fd60c7acf4b2444/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/069d52d71d158e94d00686ea84f3799b487ff31a/"
 }
