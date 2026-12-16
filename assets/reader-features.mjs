@@ -1,7 +1,7 @@
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
 import {rememberRecent} from './reading-progress.mjs?v=4de45bea83f7';
-import {passageMetadata,sourceDetails} from './archive-tools.mjs?v=1319ca0c89ff';
-import {workInformationURL} from './work-information.mjs?v=0d70dd0c34ae';
+import {passageMetadata,sourceDetails} from './archive-tools.mjs?v=b82cef5f17fe';
+import {workInformationURL} from './work-information.mjs?v=a7439c5dbe6f';
 
 export function installReaderFeatures() {
   if(!/^\/works\/[a-z0-9-]+\/(?:(?:index|book-\d+)\.html)?$/.test(location.pathname))return;

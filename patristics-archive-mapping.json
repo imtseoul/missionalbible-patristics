@@ -8,10 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.49/ambrose-de-officiis-1/passages.json"
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.49/ambrose-de-officiis-1/passages.jsonl"
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -955,6 +955,8 @@
     "releases/alpha-0.5/ignatius-smyrnaeans/passages.jsonl",
     "releases/alpha-0.5/ignatius-trallians/passages.jsonl",
     "releases/alpha-0.5/polycarp-philippians/passages.jsonl",
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.json",
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.jsonl",
     "releases/alpha-0.6/clement-1-corinthians/passages.json",
     "releases/alpha-0.6/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.6/didache/passages.jsonl",
@@ -5719,6 +5721,16 @@
       "sha256": "b39e886a963d0d3d318f7598cb484a1781193ba7e7e0853a491932aa71b7b8ab",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/releases/alpha-0.5/polycarp-philippians/passages.jsonl"
     },
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.json": {
+      "git_blob": "0e07e766a5c1e16578e48340c7658128f7914849",
+      "sha256": "127b5cf630862a31eacff831c57a23b69940ded040fda8b6019b857d8da23c52",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/40ba48173b5a70e135ea1a77f851fd0eb3ed36e4/releases/alpha-0.50/ambrose-de-officiis-2/passages.json"
+    },
+    "releases/alpha-0.50/ambrose-de-officiis-2/passages.jsonl": {
+      "git_blob": "829bd61ef0de3f5bc5b8a75362535f0e49ff4ae1",
+      "sha256": "2e78fdec0dc584093638a8e493b1c54670c18b2333c037d47e8902d67b37d1b9",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/40ba48173b5a70e135ea1a77f851fd0eb3ed36e4/releases/alpha-0.50/ambrose-de-officiis-2/passages.jsonl"
+    },
     "releases/alpha-0.6/clement-1-corinthians/passages.json": {
       "git_blob": "11472795686c4ff1ae89e40e4d78ad0513c3e0be",
       "sha256": "ad922a33b0cc855efaf72fb3c62de809b0f3b934db77ed33ce270867f38756bd",
@@ -6011,7 +6023,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.49",
+  "latest_release": "alpha-0.50",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/083dd038f5b40de21a3a1813930be22d045b882f/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/40ba48173b5a70e135ea1a77f851fd0eb3ed36e4/"
 }
