@@ -101,7 +101,7 @@ export function workReference(works,query,selected='',numbering='edition') {
   const whole=identity(input);
   if(works.some(w=>named(w,whole,[...titles(w),w.title.replace(/\((\d+)년\)$/,'$1')])))return null;
   const candidates=works.filter(w=>!selected||w.id===selected);
-  const suffix=/^(?:§\s*)?\d+(?:\s*(?:[.:]|권|장|절)\s*\d+)*\s*(?:권|장|절)?(?:\s*서두)?$/;
+  const suffix=/^(?:§\s*)?\d+(?:\s*(?:[.:]|권|장|절)\s*\d+)*(?:\*\s*절?|\s*절\*|\s*(?:권|장|절)?(?:\s*서두)?)$/;
   // Try the longest registered title first. Never split a multi-digit number.
   for(const {index} of [...input.matchAll(/§|(?<![\d§])\d+/g)].reverse()) {
     const tail=input.slice(index);
@@ -122,6 +122,8 @@ export function workReference(works,query,selected='',numbering='edition') {
     if(!matches.length)continue;
     const ids=matches.map(w=>w.id);
     if(parts.some(n=>n<1)||parts.length>3)return {invalid:true,scheme,works:ids,parts};
+    // PL 16 prints a separate 101* after 101 in De officiis III.17.
+    if(tail.includes('*'))parts[parts.length-1]+='*';
     const hasAlternative=matches.some(work=>work.has_conventional);
     return {works:ids,parts,preface:tail.includes('서두'),scheme:hasAlternative?scheme:'edition'};
   }
@@ -142,7 +144,8 @@ export function referenceMatches(row,query) {
   if(query.invalid)return [];
   if(query.scheme==='edition') {
     if(query.preface)return row.location.startsWith(query.parts[0]+'.praef')||row.id==='athanasius-incarnation:10.0'&&query.parts[0]===10?[{label:row.label}]:[];
-    return query.parts.every((number,index)=>row.numbers[index]===number)?[{label:row.label}]:[];
+    const parts=row.location?.endsWith('*')?row.location.split('.').map(n=>n.endsWith('*')?n:Number(n)):row.numbers;
+    return query.parts.every((number,index)=>parts[index]===number)?[{label:row.label}]:[];
   }
   return (row.conventional||[]).filter(ref=>{
     if(ref.scheme==='ANF_chapter_order')return !query.preface&&query.parts.length===1&&Number(ref.chapter)===query.parts[0];

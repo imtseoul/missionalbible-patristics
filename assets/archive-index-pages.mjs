@@ -1,4 +1,4 @@
-import {matchesIndex,correctionRecords,correctionState,correctionURL,correctionPage} from './archive-index-core.mjs?v=c7da54b46e62';
+import {matchesIndex,correctionRecords,correctionState,correctionURL,correctionPage} from './archive-index-core.mjs?v=2ffa367fda5f';
 import {unpackBytes,dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 
 function installIndexFilter(page) {
@@ -22,7 +22,7 @@ function installCorrections(page) {
   let state=correctionState(location.href),indexLoading=null,request=0;
   const workLoading=new Map();
   const fill=()=>{query.value=state.query;work.value=state.work;if(!work.value)state.work='';};fill();
-  const indexData=()=>indexLoading||(indexLoading=import('./archive-correction-index.mjs?v=cc7795284beb').then(module=>module.default).catch(error=>{indexLoading=null;throw error;}));
+  const indexData=()=>indexLoading||(indexLoading=import('./archive-correction-index.mjs?v=bcfa7803fc92').then(module=>module.default).catch(error=>{indexLoading=null;throw error;}));
   const records=async(wid,index)=>{
     if(!workLoading.has(wid))workLoading.set(wid,(async()=>{
       const file=index.files[wid];if(!file)throw new Error('교정 자료의 문헌 정보를 확인해 주세요.');

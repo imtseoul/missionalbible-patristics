@@ -1,11 +1,11 @@
 import {markedText} from './text-matches.mjs?v=149147752b85';
 import {installPhraseHover} from './phrase-hover.mjs?v=4f4926fe87ad';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-import {passageTools} from './archive-tools.mjs?v=b82cef5f17fe';
+import {passageTools} from './archive-tools.mjs?v=fe241dd58150';
 import {preserveGuide,installGuideContext,guideReadingControls} from './reading-guides.mjs?v=3195acedeec2';
 import {installTopicComparison,comparisonPair} from './topic-comparison.mjs?v=eb4889bb8be8';
 import {parseScriptureQuery,topicScriptureMatches,scriptureReferenceLabel,scriptureReferenceSummary} from './scripture-search.mjs?v=d3a6eee04e2e';
-import {searchURL} from './archive-search-core.mjs?v=dc79bd103d00';
+import {searchURL} from './archive-search-core.mjs?v=d5cad39709a0';
 
 export function topicBrowseURL(base, state) {
   const url = new URL('topics.html', new URL('/', base));
