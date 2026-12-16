@@ -1,0 +1,157 @@
+서신 81번 · 성직자들에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.70
+수록 범위: 미뉴판 81번, CSEL 정규 서신 17번. 1-14절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html
+원자료 SHA-256: d087575d9b647c3656bb3b364443b7d51b94e4f659a97c565827b19a183e2ba9
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 성직자들에게. 가벼운 일로 마음이 상했을 때 애쓴 만큼 바라는 일이 이루어지지 않으면 맡은 일을 그만두고 싶은 생각이 사람의 마음에 곧잘 스며듭니다. 다른 일에 종사하는 사람들에게는 용인할 수 있는 일이지만 하나님을 섬기는 일에 전념하는 이들에게 이런 일이 생기면 참으로 가슴 아픕니다.
+
+AMBROSIUS clericis. Plerumque humanis obrepit mentibus, ut aliqua levi praestricti offensione, si non illis cedant pro studio voluntaria, officio desistant: quod in alio genere hominum tolerabile, in iis vero qui rei divinae intendunt, plenum doloris.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-1
+
+§2
+원수는 성직을 맡은 몇몇 사람을 다른 수로 넘어뜨리지 못하면 그들이 마음에 상처를 입은 틈을 타서 이런 생각을 심어 주려고 합니다. “내가 성직에 남아 모욕을 당하고 고생을 견뎌서 무엇을 얻겠는가? 내 밭에서 나는 것으로도 먹고살 수 있지 않은가? 밭이 없더라도 다른 방법으로 생활비를 벌 수 있지 않은가?” 이런 생각이 들면 품행이 좋은 이들마저 직무에서 물러납니다. 마치 성직자가 자기 생활비만 마련하면 되고 죽은 뒤 자신을 도우실 하나님을 의지할 길은 미리 마련할 필요가 없다는 듯이 말입니다. 여기서 그 숱한 원수의 계략에 맞서 싸워 무사했다면 죽은 뒤에는 풍요를 누릴 것입니다.
+
+Sunt enim aliqui in clericorum munere, quibus inimicus obrepere studet, si alias eos non potuerit circumvenire, ut laesis hujusmodi inserat cogitationes. Quid mihi prodest in clero manere, subire injurias, labores perpeti, quasi non possit ager meus me pascere, aut si ager desit, quasi aliter exercere sumptum non queam? Itaque hujusmodi cogitationibus etiam boni mores ab officio retrahuntur: quasi vero hoc solum sit in clerico, ut sumptum expediat suum, et non ut divinum sibi post mortem potius subsidium locet; quamquam ille post mortem abundet, qui tutus hic potuerit decernere adversum tot inimicorum insidias.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-2
+
+§3
+그래서 전도서가 말합니다. “둘이 하나보다 낫다. 그들이 수고하여 좋은 보상을 받기 때문이다. 하나가 넘어지면 다른 하나가 동료를 일으켜 준다.” 그리스도와 그분의 보호를 받는 사람이 있는 곳만큼 둘이 하나보다 더 나은 곳이 어디 있습니까? 주 예수와 동행하는 사람이 넘어지면 예수께서 그를 일으켜 주십니다.
+
+Unde Ecclesiastes ait: Optimi duo super unum, quibus est merces bona in labore ipsorum; quoniam si ceciderit, unus erigit socium suum. Ubi sunt duo optimi super unum, nisi ubi Christus est, et is quem Christus tuetur? Quia si ceciderit, qui cum Domino est Jesu, erigit eum Jesus.
+
+번역 주석
+1. 전 4:9-10 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-3
+
+§4
+그런데 왜 “그들이 수고하여”라고 했습니까? 그리스도께서도 수고하십니까? “내가 부르짖느라 지쳤다”라고 말씀하신 분이니 물론 수고하십니다. 우리 안에서 수고하십니다. 실제로 그분은 지쳐서 우물가에 앉아 계셨습니다. 그분이 어떻게 수고하시는지 사도가 그보다 작은 자기 예를 들어 가르쳐 주었습니다. “누가 약해지는데 내가 약해지지 않겠습니까?” 주님 자신도 친히 가르치셨습니다. “내가 앓고 있을 때 너희는 찾아오지 않았고 헐벗었을 때 입혀 주지 않았다.” 그분은 쓰러져 있는 나를 일으키시려고 수고하십니다.
+
+Sed qua ratione dixit: In labore ipsorum? Ergo et Christus laborat? Utique laborat, qui ait: Laboravi clamans. Laborat, sed in nobis: denique ad puteum fatigatus sedebat. Sed quomodo laboret, docuit nos Apostolus minore exemplo, dicens: Quis infirmatur, et ego non infirmor? Docuit et ipse Dominus sua voce: Aeger eram, et non visitastis me: nudus eram, et non operuistis me. Laborat, ut me jacentem erigat.
+
+번역 주석
+1. 시 69:3 및 요 4:6, 고후 11:29, 마 25:43 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-4
+
+§5
+그래서 엘리사에게서 주님의 예표가 미리 나타났습니다. 엘리사는 죽은 아이를 일으키려고 그 위에 몸을 던졌습니다. 이는 그리스도께서 우리를 위해 부활하시려고 우리와 함께 죽으셨음을 상징합니다. 그리스도께서는 우리를 일으키시려고 우리의 연약함에 이르기까지 몸을 던지셨습니다. 몸을 던지셨으나 쓰러지지 않으시고 짝을 일으키셨습니다. 그분 자신이 우리를 당신의 짝으로 삼으셨습니다. “그분은 짝들보다 더 많이 의의 기름으로 부음을 받으셨다”라고 기록된 대로입니다.
+
+Unde et in Elisaeo figura Domini praecessit, qui projecit se, ut mortuum erigeret: in quo symbolum est, quod nobis Christus commortuus sit, ut nobis resurgeret. Projecit itaque se usque ad nostram Christus fragilitatem, ut nos erigeret. Projecit se, non cecidit, sed erexit consortem. Ipse enim consortes nos sibi fecit, ut scriptum est, quia unctus est oleo justitiae prae consortibus suis.
+
+번역 주석
+1. 왕하 4:34 및 시 45:7 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-5
+
+§6
+그러니 전도서가 “넘어지면 자기 동료를 일으킨다”라고 얼마나 잘 말했습니까! 그 자신이 다른 이의 손에 일어났다고 하지 않습니다. 그리스도께서는 다른 이의 도움과 힘으로 일어나신 것이 아니라 스스로 일어나셨습니다. 실제로 “이 성전을 허물어라. 내가 사흘 안에 다시 일으키겠다”라고 하셨습니다. 자기 몸이라는 성전을 두고 하신 말씀입니다. 넘어지신 적이 없으니 다른 이가 일으켜 드릴 이유도 없었습니다. 둘째 사람이 일으켜 주는 쪽은 넘어진 사람이고 넘어지면 일어나는 데 도움이 필요합니다. 이어지는 성경 말씀도 이를 가르칩니다. “홀로 있다가 넘어져도 일으켜 줄 다른 사람이 없다면 그에게 화가 있다! 또 둘이 같이 자면 따뜻하다.” 우리는 그리스도와 함께 죽었기에 그분과 함께 삽니다. 그리스도께서는 우리를 따뜻하게 하시려고 우리와 함께 죽으셨습니다. 그분은 “내가 세상에 불을 던지러 왔다”라고 하셨습니다.
+
+Unde pulchre ait Ecclesiastes: Quoniam qui ceciderit, erigit socium suum, non ipse erigitur; Christus enim non alterius auxilio, atque ope erectus est, sed ipse se resuscitavit. Denique solvite, inquit, hoc templum, et in triduo illud resuscitabo. Hoc autem dixit de templo corporis sui. Nec immerito erectus non est ab alio, qui non cecidit; nam et ille qui a secundo erigitur, cecidit: et qui cecidit, indiget auxilio, ut erigatur. Quod et subjecta docent, dicente Scriptura: Vae illi uni, cum ceciderit, et non est secundus qui eum erigat! quia et si dormierint duo, est calor illis. Commortui enim sumus Christo, et ideo convivimus. Christus nobis commortuus est, ut nos calefaceret, qui ait: Ignem veni mittere in terram.
+
+번역 주석
+1. 전 4:10-11 및 요 2:19-21, 롬 6:8, 눅 12:49 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-6
+
+§7
+나는 죽어 있었습니다. 그러나 세례를 받을 때 그리스도와 함께 죽었기에 그리스도께 생명의 빛을 받았습니다. 그리스도 안에서 죽으면 그리스도께서 몸을 덥혀 주시고 생명과 부활의 온기를 받습니다. 아이의 몸이 차가웠으나 엘리사가 자기 숨결로 몸을 덥혀 생명의 온기를 주었습니다. 엘리사는 그 아이 곁에 누워 잠들었습니다. 상징적으로 아이와 함께 묻힌 셈인 그가 쉬며 내는 온기로 아이를 깨우려는 것이었습니다. 그러므로 그리스도 안에서 죽지 않으면 차갑습니다. 타오르는 불이 가까이 오지 않으면 따뜻해질 수 없습니다. 그리스도를 모시지 않으면 다른 이를 위해 뜨거워질 수도 없습니다.
+
+Mortuus eram, sed quia in baptismate commortuus Christo sum, accepi lumen vitae a Christo. Et qui in Christo moritur, per Christum calefactus vitae et resurrectionis vaporem accipit. Frigidus erat puer, calefecit eum Elisaeus spiritu suo, dedit ei vitae calorem. Condormivit ei, ut eum calor quietis ejus, qui in symbolo consepultus ei fuerat, excitaret. Frigidus itaque est, qui non moritur in Christo: calefieri non potest, cui ignis ardens non appropinquat: incalescere non potest alteri, qui secum non habet Christum.
+
+번역 주석
+1. 왕하 4:34 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-7
+
+§8
+둘이 하나보다 낫다는 말이 수효를 두고 한 말이 아니라 신비를 가리킨다는 것을 알려 주려고 곧이어 신비로운 말씀을 덧붙였습니다. “세 겹으로 꼰 줄은 끊어지지 않는다.” 셋이면서 여러 부분을 조합해 만든 것이 아니면 해체되지 않습니다. 삼위일체의 본성은 합성된 것이 아니므로 해체될 수 없습니다. 하나님은 그 존재 전체가 하나이며 단일하시고 합성된 분이 아니기 때문입니다. 그분은 있는 그대로 영속하시며 예속되지 않으십니다.
+
+Et ut cognoscas secundum mysterium dictum, non secundum numerum; quia optimi duo quam unus, subjecit mysticum: Et spartum triplex; non corrumpetur. Tria enim, quae non sunt composita, non corrumpuntur: Trinitas itaque incompositae naturae corrumpi non potest; quia Deus unum et simplex, et incompositum est, quidquid est: quod autem est, permanet, non subjicitur.
+
+번역 주석
+1. 전 4:12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-8
+
+§9
+그러니 다른 한 분께 붙어서 그분의 목걸이에 목을 넣고 어깨를 들이밀어 그분을 짊어지며 사슬에 매이는 것을 싫어하지 않는 것이 좋습니다. 결박된 이들의 집에서 나와 왕이 될 이, 늙고 어리석은 왕보다 나은 소년이 있기 때문입니다. 그래서 그분을 따르는 이들은 사슬에 매여 있습니다. 바울도 예수 그리스도께 매인 사람입니다.
+
+Bonum est itaque adhaerere alteri, et inserere collum in torques ejus, et subjicere humerum, et portare illum, nec taediare ad vincula; quia de domo alligatorum exivit, qui regnet, puer ille qui super regem seniorem et stultum est. Ideoque qui eum sequuntur, alligati vinculis sunt. Denique Paulus vinctus Jesu Christi.
+
+번역 주석
+1. 전 4:13-14 및 엡 3:1 참조. 미뉴판 1330열의 9절과 10절은 한 문단이다. 절 구분은 팔러판 17번 126쪽을 따른다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-9
+
+§10
+그래서 예수께서도 포로들을 사로잡아 이끌고 가셨습니다. 마귀가 사람들을 붙잡아 둔 데서 풀어 주는 것만으로는 충분하지 않다고 여기셨습니다. 그들이 풀려나 떠돌다가 다시 마귀의 습격을 받을 수 있기 때문입니다. 그리스도 아래 살며 지혜의 차꼬에 발을 넣고 그분의 포로가 되어 원수에게서 자유로워지는 것을 온전한 해방으로 여기셨습니다.
+
+Unde et ipse Jesus captivam duxit captivitatem. Non satis visum est ei solvere captivitatem, quam diabolus imposuerat; ne iterum liberos vagantesque invaderet: sed perfecta absolutio aestimata est sub Christo degere, et injicere pedes in compedes sapientiae, ipsius captivum esse, ut sis liber ab adversario.
+
+번역 주석
+1. 엡 4:8 참조. 팔러판 17번 10절은 여기서 시작한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-10
+
+§11
+그분을 소년이라 부르는 것이 옳습니다. 우리를 위하여 한 아이가 태어났기 때문입니다. 참으로 더없이 좋은 아이입니다. 아버지 하나님께서 그에게 “네가 내 아이라 불리는 것은 큰일이다”라고 하셨습니다. 지혜롭기도 합니다. 복음이 가르치듯이 나이와 지혜가 자랐기 때문입니다. 가난하다는 말도 들어맞습니다. 부유하셨으나 당신의 가난으로 우리를 부유하게 하시려고 가난해지셨습니다. 그러므로 당신의 나라에서 가난한 이를 업신여기지 않으시고 그의 말을 들어주시며 온갖 곤경과 괴로움에서 건져 주십니다.
+
+Recte puer, quoniam puer natus est nobis; et vere optimus puer, cui dictum est a Patre Deo: Magnum tibi est vocari puerum meum. Sapiens quoque, ut Evangelium docet; quia proficiebat aetate et sapientia. Convenienter etiam pauper: quia cum dives esset, pauper factus est; ut nos sua inopia ditaret. Et ideo non fastidit in regno suo pauperem, sed exaudit eum, et liberat ex omnibus angustiis et molestiis.
+
+번역 주석
+1. 사 9:6 및 사 49:6, 눅 2:52, 고후 8:9 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-11
+
+§12
+그러니 그분 아래에서 살아 저 늙고 어리석은 왕이 우리에게 아무 권세도 행사하지 못하게 합시다. 그 왕은 자기 뜻을 마음대로 펼칠 수 있는 주인처럼 군림하고 싶어 주 예수의 사슬에 매이기를 마다했습니다. 그러다가 죄 속에서 늙어 어리석고 추한 모습으로 전락했습니다. 하늘의 것들을 버리고 땅의 것들에 마음을 쏟으며 영원한 것들을 뒤로하고 덧없이 부서지는 것들을 택하는 일보다 더 어리석은 일이 무엇이겠습니까?
+
+Sub hoc ergo vivamus, ut rex ille senior et stultus, nullam habeat potestatem supra nos. Qui dum vult regnare quasi voluntatis suae dominus, nec sub vinculis esse Domini Jesu, inveteratus in peccatis, stultitiae incidit deformitatem. Quid enim stultius quam, relictis coelestibus, ad terrena intendisse, et posthabitis perpetuis, elegisse ea quae caduca sunt et fragilia?
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-12
+
+§13
+그러므로 아무도 “우리에게는 야곱 안에 몫이 없고 이스라엘 안에 유산도 없다”라고 말하지 마십시오. 아무도 “나는 성직자의 무리에 들지 않는다”라고 말하지 마십시오. “레위에게 그의 몫을 주어라”라고 기록되어 있습니다. 다윗도 두 몫 사이에서 쉬는 이는 영적인 날개를 펴고 높은 곳으로 날아오른다고 말합니다. 그대의 하나님을 두고 “내게는 짐이다”라고 하지 말고 그대의 자리를 두고 “내게 쓸모없다”라고도 하지 마십시오. “네 자리를 떠나지 마라”라고 기록되어 있습니다. 원수는 그 자리를 빼앗고 그대를 끌어내려 합니다. 그대의 희망을 시기하고 그대가 받은 직무를 시기하기 때문입니다.
+
+Nemo ergo dicat: Non est nobis portio in Jacob, neque haereditas in Israel. Nemo dicat: Non sum in clero; quia scriptum est: Date Levi cleros ejus. Et iterum David ait: Quia is qui inter cleros duos medius requiescit, ipse ad superna alis evolat spiritalibus. Non dicas de Deo tuo: Gravis mihi est; nec de loco tuo: Inutilis est mihi; quia scriptum est: Locum tuum noli relinquere. Vult enim auferre eum adversarius, vult te abducere; quia invidet spei tuae, invidet muneri.
+
+번역 주석
+1. 왕상 12:16 및 신 33:8, 시 68:13, 전 10:4 참조. 라틴어 clerus는 제비로 정한 몫과 성직자 무리를 모두 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-13
+
+§14
+그러나 그대는 누구든지 주님의 성직자 무리에 들어 있으면 그분의 몫이요 그분의 소유입니다. 주님의 소유에서 벗어나지 마십시오. 그리하여 주님께 “당신께서 제 콩팥을 소유하시고 어머니의 태에서부터 저를 받아 주셨습니다”라고 아뢰십시오. 그러면 그분도 그대를 착한 종으로 여기셔서 “이리 와서 식탁에 앉아라”라고 말씀하실 것입니다. 아들들이여, 평안하십시오. 주님을 섬기십시오. 주님은 선하십니다.
+
+Sed tu quicumque in clero es Domini, portio ejus et possessio, noli recedere de Domini possessione, ut dicas Domino: Possedisti renes meos: suscepisti me ex utero matris meae; et ille tibi quasi bono servo dicat: Transi, recumbe. Valete, filii, et servite Domino; quia bonus Dominus.
+
+번역 주석
+1. 시 139:13 및 눅 17:7 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-81/index.html#p-14
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 81. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1328-1331. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
