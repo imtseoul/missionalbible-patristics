@@ -1,0 +1,50 @@
+그라티아누스가 암브로시우스에게 보낸 편지
+그라티아누스 황제
+
+자료 판본: alpha-0.52
+수록 범위: 미뉴판에 번호 없이 실린 수신 문서. 1-3절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.52/gratian-ambrose-letter/index.html
+원자료 SHA-256: 55c299e367b2de108d5ecde17a759093ced783a49461da6a5a9e34b630793864
+
+형식: 한국어
+
+§1
+황제 그라티아누스가 전능하신 하나님을 경건하게 섬기는 사제 암브로시우스께. 떨어져 있을 때도 그대를 기억하고 마음으로는 곁에 있으니 이제 몸으로도 그대와 같이 있기를 간절히 바랍니다. 그러므로 하나님을 경건하게 섬기는 사제여, 어서 내게 와서 참되게 믿는 이가 알아야 할 가르침을 들려주십시오. 논쟁을 즐기거나 마음보다 말로 하나님을 품고 싶어서가 아닙니다. 활짝 열린 내 가슴에 하나님의 신성에 관한 계시가 더 깊이 자리 잡기를 바라기 때문입니다.
+
+번역 주석
+1. 미뉴판은 이 편지를 암브로시우스의 1번 서신 앞에 둔다. 발신자는 그라티아누스 황제다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/gratian-ambrose-letter/index.html#p-1
+
+§2
+내가 부인하지 않고 나의 하나님이시요 주님이시라고 고백하는 바로 그분이 나를 가르치실 것입니다. 나는 내 안에서 보는 피조물의 속성을 그분께 돌리지 않습니다. 내가 그리스도께 아무것도 보탤 수 없음을 고백합니다. 그래도 아들을 찬양하여 아버지께도 좋은 평을 얻고 싶습니다. 하나님께서 질투하실까 봐 두려워하지는 않겠습니다. 내가 말로 신성을 더 크게 만들 만큼 대단한 찬양자라고 생각하지도 않겠습니다. 약하고 허약한 나는 내 힘이 닿는 만큼 찬양합니다. 신성 자체의 크기만큼 찬양하지는 못합니다.
+
+번역 주석
+1. 암브로시우스는 답신 4-6절에서 이 고백을 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/gratian-ambrose-letter/index.html#p-2
+
+§3
+전에 주셨던 바로 그 논고를 내게 주시되 거기에 성령에 관하여 신앙에 충실한 논의를 더해 주시기 바랍니다. 성경과 논증으로 성령께서 하나님이심을 입증해 주십시오. 아버지시여, 우리가 경배하는 영원하신 하나님 예수 그리스도를 섬기는 분이여, 하나님께서 그대를 오래도록 지켜 주시기를 빕니다.
+
+번역 주석
+1. 여기서 아버지는 수신자인 암브로시우스를 부르는 말이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/gratian-ambrose-letter/index.html#p-3
+
+출처·이용 조건
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Gratianus Augustus, Gratiani ad Ambrosium epistula. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 913-914. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=256375.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.

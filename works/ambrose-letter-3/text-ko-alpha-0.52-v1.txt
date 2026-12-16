@@ -1,0 +1,47 @@
+서신 3번 · 펠릭스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.52
+수록 범위: 미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html
+원자료 SHA-256: 8a60f2061aa6e8709d8f1d035cbade9ca3cc6b6e23cb5381e183fb87ffbd4795
+
+형식: 한국어
+
+§1
+암브로시우스가 펠릭스에게. 그대가 내게 송로버섯을 보냈는데 참으로 놀랄 만큼 커서 그 크기에 눈이 휘둥그레졌습니다. 흔히 하는 말로 품에 감추어 두고 싶지는 않아서 다른 이들에게도 보여 주는 편을 택했습니다. 그래서 일부는 벗들에게 보내고 일부는 내 몫으로 남겨 두었습니다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-1
+
+§2
+반가운 선물이었습니다. 그래도 그대를 사랑하는 우리를 이토록 오래 찾아오지 않았으니 내게 마땅히 할 말이 있는데 이 선물로 그 불평까지 누를 수는 없습니다. 앞으로는 더 큰 아픔의 혹을 만나는 일이 없도록 조심하십시오. 이 말에는 서로 다른 뜻이 있습니다. 선물로 받으면 반갑지만 몸이나 마음에 생기면 괴롭습니다. 그대가 곁에 없다고 내가 서운해하지 않도록 그대 자신을 좀 설득해 보십시오. 내가 이처럼 속이 상한 것은 그대가 그립기 때문입니다. 할 수 있거든 내가 그대를 덜 좋아하게 만들어 보십시오.
+
+번역 주석
+1. 라틴어 투베라(tubera)는 송로버섯과 몸에 생긴 혹을 모두 뜻한다. 여기서는 마음에 맺힌 서운함까지 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-2
+
+§3
+사실을 밝혔고 내 주장이 옳다는 것도 입증했습니다. 이제 보통 병사와는 격이 다른, 던지는 끈까지 달린 저 판결을 힘껏 내던질 차례입니다. 틀림없이 겁이 났겠지요. 하지만 내가 얼마나 화가 났는지 보십시오. 농담이 즐거울 지경입니다. 그래도 다음에는 변명하지 마십시오. 그대의 이 변명이 내게는 수입이 되기는 합니다. 그러나 그대가 찾아오지 않은 것을 선물로 벌충해야 한다고 생각하거나 선물로 나를 매수해야 한다고 생각한다면 그대 자신을 너무 나쁘게 보는 것이며 나를 대하는 평가도 그보다 나을 것이 없습니다. 평안하십시오. 그대를 사랑하는 우리를 사랑해 주십시오.
+
+번역 주석
+1. 암브로시우스는 판결을 던진다는 표현에 군대의 비유를 겹쳐 농담한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-3
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 3. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 926. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

@@ -1,0 +1,96 @@
+서신 4번 · 펠릭스에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.52
+수록 범위: 미뉴판 4번, CSEL 정규 서신 5번. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html
+원자료 SHA-256: b5771dd150af66e826e8a9fce5a2e0b6f7dfedf84791fd763e99b0d3f9a47523
+
+형식: 한국어·원어 병기
+
+§1
+암브로시우스가 펠릭스에게 문안합니다. 몸이 그리 좋지 않았는데 나와 한마음인 그대가 가슴에서 우러나와 쓴 말을 읽고 나니 그대의 말에서 박하 향을 맡으며 기운을 되찾은 듯 몸이 나아지는 데 적지 않은 힘을 얻었습니다. 게다가 우리 둘에게 뜻깊은 날, 그대가 대사제직의 키를 잡은 날이 다가온다고 알려 주었지요. 바로 조금 전에도 우리 형제 바시아누스와 그날 이야기를 나누었습니다. 그가 사도들의 이름으로 세운 바실리카의 봉헌식 이야기를 꺼내면서 자연스럽게 그 말이 나왔습니다. 그는 거룩하신 그대가 꼭 와 주기를 간절히 바란다고 했습니다.
+
+AMBROSIUS FELICI salutem. Etsi habitu corporis minus valebam, tamen ubi sermonem unanimi mihi pectoris tui legi, non mediocrem sumpsi ad convalescendum gratiam, quasi quodam tui alloquii puleio refotus; simul quia celebrem utrique nostrum annuntiasti diem adfore, quo suscepisti gubernacula summi sacerdotii, de quo ante momentum cum fratre nostro Bassiano loquebar. Ortus enim sermo de basilicae, quam condidit Apostolorum nomine, dedicatione, dedit huic sermoni viam; siquidem significabat quod sedulo tuae quaereret sanctitatis praesentiam.
+
+번역 주석
+1. 여기서 대사제직은 감독의 직무다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-1
+
+§2
+그래서 나는 이야기를 나누다가 그대의 기념일이 십일월 초하루라고 말했습니다. 내 기억이 틀리지 않는다면 그날이 벌써 다가와 내일 기념하게 되니 그 뒤에는 그대도 핑계를 대지 않을 것이라고 했습니다. 나는 그대를 대신해 약속했습니다. 그대도 나를 대신해서 그럴 수 있으니까요. 그 형제에게는 약속해 주고 나를 위해서는 그대가 약속을 지키리라 다짐을 받아 둔 셈입니다. 그대가 와야 하니 틀림없이 오리라고 나는 미리 믿습니다. 그러므로 그대를 붙드는 것은 내 약속보다도 해야 할 일은 하겠다고 마음먹은 그대 자신의 방침입니다. 내가 그 형제에게 장담한 것은 약속을 함부로 해서가 아니라 그대를 잘 알기 때문이라는 것을 그대도 알겠지요. 그러니 오십시오. 그대는 오지 않았다고, 나는 너무 쉽게 약속했다고 사제 두 사람의 잘못을 한꺼번에 드러내지 않도록 말입니다.
+
+Tum ego nostris fabulis intexui diem natalis tui, qui foret in exordio ipso kalendarum Novembrium: eumque, si non fallerer, appropinquasse, et crastina celebrandum die; unde posthac non excusaturum. Promisi ergo de te, quoniam et tibi id de me licet: promisi illi, exegi mihi; praesumptum enim habeo quod affuturus sis, quia debes adesse. Non ergo te magis meum promissum tenebit, quam tuum institutum, qui id in animum indueris, ut quod oportet facias. Advertis itaque quia non tam promissi audax, quam tui conscius fratri spopondi. Veni igitur, ne duos sacerdotes redarguas: te, qui non adfueris; et me, qui tam facile promiserim.
+
+번역 주석
+1. 기념일은 감독으로 서품받은 날이다. 암브로시우스는 6절에서 자신이 펠릭스에게 안수한 일을 언급한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-2
+
+§3
+그대의 기념일을 맞아 우리는 기도로 그대를 배웅하겠습니다. 그대도 기도할 때 우리를 잊지 마십시오. 우리의 영이 그대와 동행할 것입니다. 그대도 지성소라고 불리는 둘째 장막에 들어갈 때 우리가 늘 하듯 우리도 같이 데리고 들어가 주십시오. 영으로 저 금향로에 향을 피울 때 우리를 빠뜨리지 마십시오. 그 향로가 바로 둘째 장막 안에 있습니다. 거기서 지혜로 가득한 그대의 기도가 향처럼 하늘을 향해 올라갑니다.
+
+Natalem autem tuum prosequemur nostris orationibus, et tu nostri in tuis votis non obliviscaris. Te noster spiritus comitabitur: tu quoque cum ingredieris secundum tabernaculum, quod dicitur sancta sanctorum: facito nostro more, ut nos quoque tecum inducas. Cum spiritu adoles aureum illud thymiamaterium, nos ne intermiseris; ipsum est enim quod in secundo tabernaculo est, de quo plena sapientiae oratio tua sicut incensum dirigitur ad coelestia.
+
+번역 주석
+1. 히 9:3-5와 시 141:2 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-3
+
+§4
+그곳에는 사면을 금으로 입힌 언약궤가 있습니다. 곧 그리스도의 가르침이며 하나님의 지혜가 주는 가르침입니다. 거기에는 만나를 담은 금항아리가 있습니다. 영의 양식을 담는 그릇이요 하나님을 아는 지식을 간직하는 창고입니다. 거기에는 사제직의 은총을 나타내는 아론의 지팡이가 있습니다. 전에 말라 버렸으나 그리스도 안에서 다시 꽃이 피었습니다. 거기에는 언약의 돌판 위에 그룹들이 있습니다. 곧 거룩한 성경을 읽어 깨닫는 지식입니다. 거기에는 속죄소가 있고 그 위 높은 곳에 말씀이신 하나님, 보이지 않는 하나님의 형상이 계십니다. 그분께서 그대에게 말씀하십니다. “속죄소 위 두 그룹 사이에서 내가 너와 말하겠다.” 그분은 우리가 당신의 말씀을 알아듣도록 우리와 말씀을 나누십니다. 혹은 그분이 말씀하시는 것이 세상일이 아니라 지성으로 깨닫는 것이기 때문입니다. “내가 입을 열어 비유로 말하겠다”라고 하신 대로입니다. 그리스도께서 계신 곳에는 모든 것이 있습니다. 거기에 그분의 가르침이 있고 죄의 용서가 있고 은혜가 있고 죽은 이들과 산 이들의 구분이 있습니다.
+
+Ibi arca Testamenti undique auro tecta, id est, doctrina Christi, doctrina sapientiae Dei. Ibi dolium aureum habens manna; receptaculum scilicet spiritalis alimoniae, et divinae promptuarium cognitionis. Ibi virga Aaron insigne sacerdotalis gratiae. Aruerat ante, sed in Christo refloruit. Ibi Cherubim super tabulas Testamenti, lectionis cognitio sacrae. Ibi propitiatorium, supra quod in excelsis Deus Verbum est, imago invisibilis Dei, quod tibi dicit: Loquar tecum desuper propitiatorium de medio duorum Cherubim; sic enim loquitur nobiscum, ut nos ejus sermonem intelligamus: vel quia non mundana, sed intelligibilia loquitur, sicut ait: Aperiam in parabolis os meum. Ubi enim Christus, ibi omnia, ibi doctrina ejus, ibi peccatorum remissio, ibi gratia, ibi separatio mortuorum ac viventium.
+
+번역 주석
+1. 출 25:22, 골 1:15와 시 78:2 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-4
+
+§5
+아론은 한 번 그들 사이에 서서 죽은 이들의 시신에서 산 이들의 무리에게로 죽음이 건너가지 못하도록 몸을 내밀어 막았습니다. 반면 그리스도께서는 우리 눈에 보이지 않으셔도 말씀으로서 언제나 우리 한 사람 한 사람 안에 서 계십니다. 우리 안에서 이성을 따르는 덕과, 죽음에 이르게 하는 정념과 역병처럼 번지는 생각의 시체를 갈라놓으십니다. 그분은 죽음의 독침을 무디게 하고 죽음이 삼키려고 벌린 입을 막으며 살아 있는 이들에게 영원한 은총을 주고 죽은 이들에게 부활을 베풀려고 이 세상에 오신 분으로서 서 계십니다.
+
+Et Aaron quidem semel stetit in medio eorum, objiciens se, ne mors transiret ad viventium agmina a funeribus mortuorum. Hic autem quasi Verbum semper stat in singulis, quem nos non videmus, intra nos separans rationabiles virtutes a cadaveribus passionum lethalium, et pestilentium cogitationum. Hic stat, quasi qui in hunc mundum venerit, ut aculeum mortis hebetaret, devoratorium ejus obstrueret, viventibus aeternitatem gratiae daret, defunctis resurrectionem concederet.
+
+번역 주석
+1. 민 16:47-48, 히 2:14-15 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-5
+
+§6
+그대는 이분을 위해 선한 싸움을 싸우고 이분이 맡기신 것을 지키며 이분의 돈을 이자가 나도록 빌려줍니다. “네가 여러 민족에게 꾸어 줄 것이다”라고 기록된 대로입니다. 영적인 은혜를 빌려주는 것은 좋은 일입니다. 주님께서 돌아오시면 이자와 함께 돌려 달라고 하실 것입니다. 그대가 잘 관리한 것을 보시면 적게 맡겼던 대신 더 많이 주실 것입니다. 그대에 대한 내 판단이 옳았음이 입증되니 내게도 더없이 달콤한 열매가 될 것입니다. 내가 그대에게 손을 얹고 주 예수의 이름으로 축복하여 베푼 그 서품은 비난을 받지 않을 것입니다. 그러니 선한 일을 하십시오. 그날에 그대가 상을 받고 내가 그대 안에서, 그대가 내 안에서 안식을 누리도록 말입니다.
+
+Huic tu militas bonam militiam, hujus depositum custodis, hujus pecuniam feneras, secundum quod scriptum est: Fenerabis gentibus. Bonum fenus spiritalis gratiae, quod veniens Dominus cum usuris exiget; et cum te bene dispensasse invenerit, dabit tibi plura pro paucioribus: eritque mihi fructus dulcissimus, quod meum in te judicium comprobabitur. Ordinatio non reprehendetur, quam accepisti per impositionem manuum mearum, et benedictionem in nomine Domini Jesu. Fac ergo bonum opus, ut in illo die mercedem invenias, et ego in te, et tu in me requiescamus.
+
+번역 주석
+1. 딤전 1:18, 신 15:6, 딤후 1:6과 마 25:14-30 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-6
+
+§7
+그리스도의 추수할 것은 많은데 일꾼은 적습니다. 도울 이들을 찾기가 어렵습니다. 하지만 이것은 오래된 일입니다. 주님께서는 당신의 추수 밭에 일꾼들을 보내실 능력이 있습니다. 코모의 그 의회 안에서도 벌써 많은 이들이 그대의 지도로 믿기 시작했고 그대의 가르침을 받아 하나님의 말씀을 받아들였습니다. 믿는 이들을 주신 분께서 돕는 이들도 주실 것입니다. 그러면 그대도 우리를 뒤늦게 찾아왔다고 변명할 필요가 없어지고 나도 그대를 더 자주 만나는 기쁨을 다시 누리게 될 것입니다. 평안하십시오. 지금처럼 우리를 사랑해 주십시오.
+
+Multa messis Christi, sed pauci operarii; et difficile reperiuntur, qui adjuvent. Verum hoc vetus: sed potens est Dominus, qui mittat operarios in messem suam. Certe in illo ordine Comensium jam plerique coeperunt credere magisterio tuo, et doctrina tua verbum Dei receperunt: sed qui dedit credentes, et adjutores dabit; quo et tibi excusandi auferatur necessitas, quod serius nos inviseris: et mihi crebrior tuae praesentiae refundatur gratia. Vale, et nos dilige, ut facis.
+
+번역 주석
+1. 마 9:37-38 참조. 코모는 이탈리아 북부의 도시다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-4/index.html#p-7
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 4. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 927-929. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

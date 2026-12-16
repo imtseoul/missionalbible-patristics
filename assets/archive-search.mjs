@@ -1,12 +1,12 @@
-import {createArchiveSearchClient} from './archive-search-client.mjs?v=dfe63eeeba17';
+import {createArchiveSearchClient} from './archive-search-client.mjs?v=a2d25875ae00';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-export {archiveResults} from './archive-search-engine.mjs?v=2562b391b851';
-import index from './archive-search-index.mjs?v=0f57b1117f49';
+export {archiveResults} from './archive-search-engine.mjs?v=3e81e9e92329';
+import index from './archive-search-index.mjs?v=419e6ef9e2b4';
 import {dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 import {markedText,matchExcerpts} from './text-matches.mjs?v=149147752b85';
 import {parseScriptureQuery,scriptureReferenceLabel} from './scripture-search.mjs?v=d3a6eee04e2e';
-import {workInformationURL} from './work-information.mjs?v=b63e99cb50e3';
-import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=d5cad39709a0';
+import {workInformationURL} from './work-information.mjs?v=f78ef463850d';
+import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=5cc1aa91b781';
 import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=79c2d5ea9c34';
 
 const works=new Map(index.works.map(work=>[work.id,work]));

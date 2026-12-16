@@ -86,7 +86,8 @@ export function resultCSV(found,state,base) {
   return [fields,...rows].map(row=>row.map(cell).join(',')).join('\n')+'\n';
 }
 
-const identity=text=>foldSearch(text).replace(/[\s.]/g,'');
+// An abbreviation can lose its period, but PL 3.1 must never become PL 31.
+const identity=text=>foldSearch(text).replace(/\s/g,'').replace(/(?<!\d)\.|\.(?!\d)/g,'');
 export function workReference(works,query,selected='',numbering='edition') {
   const folded=foldSearch(query);
   const scheme=folded.includes('harvey')?'edition':/통상|\banf\b/.test(folded)?'conventional':numbering;

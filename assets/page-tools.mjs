@@ -1,5 +1,5 @@
 // Current reading and discovery pages share one unobtrusive return-to-top button.
-import knownWorks from './reader-metadata-index.mjs?v=1b120deba039';
+import knownWorks from './reader-metadata-index.mjs?v=5790a8beda7c';
 const archivedWork=location.pathname.match(/^\/releases\/[a-z0-9.-]+\/([a-z0-9-]+)\/(?:index|book-\d+)\.html$/)?.[1];
 if(archivedWork&&Object.hasOwn(knownWorks,archivedWork)&&!document.querySelector('.edition-history-link')) {
   const link=document.createElement('a');link.className='edition-history-link';link.href='/works/'+archivedWork+'/information.html#history';link.textContent='이 문헌의 판본·교정 이력';

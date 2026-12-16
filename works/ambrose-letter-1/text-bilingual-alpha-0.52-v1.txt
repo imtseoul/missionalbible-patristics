@@ -1,0 +1,117 @@
+서신 1번 · 그라티아누스 황제에게 보낸 편지
+밀라노의 암브로시우스
+
+자료 판본: alpha-0.52
+수록 범위: 미뉴판 1번, CSEL 별집 12번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html
+원자료 SHA-256: a926e24f4c52fe920a139dabd114492b8518a54dc00822069fce7100eae1ce7b
+
+형식: 한국어·원어 병기
+
+§1
+감독 암브로시우스가 복되신 그라티아누스 황제 폐하, 더없이 신실한 그리스도인이신 군주께 올립니다. 군주들 가운데 가장 신실한 그리스도인이신 폐하, 제게 정성이 모자랐던 것은 아닙니다. 이보다 더 진실하고 더 영예롭게 폐하를 부를 말이 제게는 없습니다. 다시 말씀드리지만 제게 정성이 모자라서가 아니라 송구스러운 마음이 앞서서 자비로우신 폐하를 마중하러 나가지 못했습니다. 돌아오시는 폐하를 발걸음으로 맞이하지는 못했어도 마음으로 맞이했고 기도로 맞이했습니다. 기도에야말로 사제의 더 큰 직무가 있습니다. 제가 맞이했다고 했습니까? 온 마음으로 폐하를 따르고 생각과 정신으로 폐하 곁에 머물렀으니 제가 언제 폐하 곁을 떠났겠습니까? 마음으로 곁에 있는 것이야말로 더 큰 일입니다. 저는 폐하께서 날마다 지나시는 길을 따라가며 밤낮으로 온 신경을 쏟아 마음으로 폐하의 진영에 머물고 기도로 보초를 섰습니다. 공로는 보잘것없어도 마음만은 부지런했습니다.
+
+Beatissimo augusto GRATIANO, et christianissimo principi AMBROSIUS episcopus. Non mihi affectus defuit, christianissime principum; nihil enim habeo, quod hoc verius et gloriosius dicam: non, inquam, mihi affectus defuit, sed affectum verecundia retardavit, quominus clementiae tuae occurrerem. Revertenti tamen si non occurri vestigio, occurri animo, occurri voto, in quo majora sunt officia sacerdotis. Occurri, dico? Quando enim abfui, quem toto sequebar affectu, cui sensu ac mentibus inhaerebam? Et certe major animorum praesentia est. Tuum quotidianum iter legebam, nocte ac die in tuis castris cura et sensu locatus, orationum excubiis praetendebam: et si invalidus merito, sed affectu sedulus.
+
+번역 주석
+1. 이 편지는 미뉴판 1번이며 CSEL 정규 서신 1번과 구별한다. CSEL에서는 정규 서간 밖에 모은 별집의 12번이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-1
+
+§2
+이처럼 폐하의 안녕을 위하여 기도드리는 것이 실은 저희 자신을 위하는 일이었습니다. 여기에는 아첨이 조금도 없습니다. 폐하께서는 아첨을 바라지 않으시고 저도 아첨은 우리 직무에 맞지 않는다고 생각합니다. 다만 폐하께서 베푸신 은혜에 깊이 감사할 따름입니다. 폐하께서 고백하시고 경건하게 믿으시는 분, 우리를 심판하실 그분께서 친히 아십니다. 폐하의 믿음과 안녕과 영광으로 제 가슴이 새 힘을 얻는다는 것도, 제가 공적인 직무에 따라 마땅히 드릴 기도를 개인적인 사랑으로도 드린다는 것도 아십니다. 폐하께서는 제게 교회의 평안을 되돌려 주셨습니다. 믿음을 저버린 자들의 입을 막아 주셨으니 그들의 마음까지도 막아 주셨기를 바랍니다. 폐하께서는 이 일을 권력의 권위 못지않게 믿음의 권위로 이루셨습니다.
+
+Et haec quidem cum pro tua salute deferebamus, pro nobis faciebamus. Nihil hic adulationis est, quam tu non requiris, ego alienam nostro duco officio: sed plurimum gratiae, quam dedisti. Scit ipse nostri arbiter, quem fateris, et in quem pie credis, refici viscera mea tua fide, tua salute, tua gloria: meque non solum officio publico debitas pendere preces, sed etiam amore privato. Reddidisti enim mihi quietem Ecclesiae, perfidorum ora, atque utinam et corda, clausisti: et hoc non minore fidei, quam potestatis auctoritate fecisti.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-2
+
+§3
+최근에 보내신 편지에 관해서는 또 무슨 말씀을 드리겠습니까? 폐하께서 편지 전체를 손수 쓰셨기에 글자 하나하나가 폐하의 믿음과 경건을 말합니다. 옛날 아브라함도 이렇게 손수 송아지를 잡아 손님들의 식사 시중을 들었고 그 경건한 섬김에 다른 이의 도움을 구하지 않았습니다. 그러나 아브라함은 일개 개인으로서 주님과 천사들을 섬겼거나 천사들 가운데 계시는 주님을 섬겼습니다. 폐하께서는 황제의 존귀한 신분으로 더없이 미천한 사제를 높여 주십니다. 보잘것없는 종이 존중을 받으면 그 영예는 주님께 돌아갑니다. 그분께서 친히 “너희가 이 지극히 작은 이들 가운데 하나에게 한 일을 내게 한 것이다”라고 말씀하셨기 때문입니다.
+
+Nam quid de litteris recentibus loquar? Scripsisti tua totam epistolam manu; ut ipsi apices fidem tuam pietatemque loquerentur. Sic Abraham sua manu quondam vitulum occidit, ut hospitibus epulantibus ministraret: nec in ministerio religioso aliorum adjumenta quaesivit. Sed ille privatus aut Domino et angelis, aut Domino in angelis deferebat: tu, Imperator, dignatione regali honoras infimum sacerdotem. Sed Domino defertur, cum servulus honoratur; ipse enim dixit: Quod uni horum minimorum fecistis, mihi fecistis.
+
+번역 주석
+1. 창 18:7과 마 25:40 참조. 암브로시우스는 아브라함이 손수 손님을 섬긴 일과 황제가 친필로 편지를 쓴 일을 견준다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-3
+
+§4
+그런데 저는 황제에게서 그토록 드높이 빛나는 겸손만 칭송하고 믿음은 더욱 칭송하지 않아도 되겠습니까? 폐하께서 자신의 몫을 참으로 잘 아는 마음으로 고백하신 그 믿음은 폐하께서 부인하지 않으시는 바로 그분께서 가르쳐 주십니다. 자신 안에서 보는 피조물의 속성을 그분께 돌리지 말라고 달리 누가 폐하께 가르칠 수 있었겠습니까? 이보다 더 절도 있고 더 분명하게 표현할 수는 없었을 것입니다. 그리스도를 피조물이라고 하는 것은 그분께 모욕을 던지는 말이지 경외심을 고백하는 말이 아니기 때문입니다. 더구나 그분을 우리와 같은 존재로 여기는 것만큼 오만한 일이 어디 있겠습니까? 그러므로 폐하께서는 제게서 배우고 싶다고 하시면서 도리어 저를 가르치셨습니다. 저는 아직 이런 말을 읽은 적도 들은 적도 없습니다.
+
+At ego humilitatem tantummodo praedico in imperatore sublimem, ac non amplius fidem quam vere conscia meriti tui mente dixisti, quam docet te ille, quem non negas? Quis enim alius docere te potuit, ut ei non objicias, quam in te vides, creaturam? Nihil moralius, nihil expressius dici potuit; creaturam enim Christum dicere, pro objectu contumeliae est, non pro confessione reverentiae. Deinde quid tam insolens, quam id eum existimare, quod nos sumus? Docuisti igitur me, a quo te discere velle profiteris: nihil tale adhuc legi, nihil tale audivi.
+
+번역 주석
+1. 그라티아누스가 보낸 편지 2절의 표현을 인용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-4
+
+§5
+또 하나님께서 질투하실까 두려워하지 않으신다는 말씀은 얼마나 경건하고 놀라운지요! 폐하께서는 아들을 사랑하기 때문에 아버지께서 보답해 주시리라 확신하십니다. 그리고 아들을 찬양한다고 그분께 무엇을 보탤 수는 없지만 아들을 찬양하여 아버지께도 좋은 평을 얻고 싶다고 고백하십니다. 이것을 폐하께 가르쳐 주신 분은 오직 “나를 사랑하는 이는 내 아버지께 사랑을 받을 것이다”라고 말씀하신 그분뿐입니다.
+
+Quam pium autem illud, quam admirabile, quod in Deo non vereris invidiam! De Patre remunerationem pro Filii amore praesumis, et laudando Filium, non ei te posse aliquid addere profiteris: sed velle ut etiam Patri te Filii praedicatione commendes. Quod utique solus te docuit ille, qui dixit: Qui me diligit, diligetur a Patre meo.
+
+번역 주석
+1. 요 14:21 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-5
+
+§6
+폐하께서는 또 스스로 약하고 허약하여 말로 신성을 더 크게 만들 만큼 대단한 찬양자라고 생각하지 않으시며 신성 자체의 크기만큼이 아니라 자신의 힘이 닿는 만큼 찬양하신다고 덧붙이셨습니다. 이 약함이 그리스도 안에서는 더 강합니다. 사도가 “내가 약할 그때에 내가 강합니다”라고 말한 대로입니다. 이 겸손이 허약함을 몰아냅니다.
+
+Addidisti ad haec, quia tu infirmus et fragilis non te talem laudatorem putabas, ut divinitatem verbis augeas: sed quantum possis praedices, non quantum est ipsa divinitas. Haec infirmitas in Christo fortior est, sicut et Apostolus dixit: Cum infirmor, tunc potens sum. Haec humilitas excludit fragilitatem.
+
+번역 주석
+1. 고후 12:10 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-6
+
+§7
+분명히 가겠습니다. 명하신 대로 서둘러 가겠습니다. 이 말씀들이 폐하의 입에서 나올 때 곁에서 직접 듣고 직접 읽고 싶습니다. 작은 책 두 권은 보내 드렸습니다. 자비로우신 폐하께서 이미 좋게 보아 주셨으니 이제는 이 책들이 어떤 평가를 받을지 두려워하지 않겠습니다. 다만 성령에 관하여 글 쓰는 일은 당분간 말미를 주시기 바랍니다. 제 글을 어떤 분이 판단하실지 알게 되었기 때문입니다.
+
+Veniam plane, et festinabo, ut jubes; ut haec praesens audiam, ut haec praesens legam, cum ex tuo ore procedunt. Misi autem duos libellos, quorum jam, quia tuae clementiae sunt probati, periculum non verebor: de Spiritu vero interim veniam scriptioni peto; quoniam quem judicem mei sim sermonis habiturus, agnovi.
+
+번역 주석
+1. 두 권은 신앙을 다룬 저술의 첫 두 권이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-7
+
+§8
+그러나 그동안에도 폐하께서 하나님의 아들에 관하여 밝히신 판단과 믿음, 곧 주님이시며 구원자이신 분에 대한 고백만으로도 성령의 신성 역시 영원하다고 믿을 근거가 차고 넘칩니다. 폐하께서 자신 안에서 보는 피조물의 속성을 성령께 돌리지 않으시고 우리 주 예수 그리스도의 아버지 하나님께서 당신의 영을 질투하신다고 생각하지도 않으신다면 말입니다. 피조물과 본성을 나누지 않는 것은 신적인 것이기 때문입니다.
+
+Interim tamen sententia et fides tua de Domino et Salvatore deprompta de Dei Filio, redundat ad assertionem uberrimam, per quam sancti quoque Spiritus divinitas sempiterna credatur; ut non ei objicias, quam in te vides creaturam, nec Deum Patrem Domini nostri Jesu Christi Spiritui suo existimes invidere. Quod enim creaturae caret communione, divinum est.
+
+번역 주석
+1. 그리스도께 피조물의 속성을 돌리지 않겠다는 황제의 고백을 성령께도 적용한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-8
+
+§9
+주님께서 도우시면 자비로우신 폐하의 이 뜻도 받들겠습니다. 그리하여 폐하께 은혜를 베푸신 그분을 하나님의 영광 가운데 뛰어나신 분으로 분명히 알고 그분 고유의 이름으로 공경해야 한다고 여기시도록 하겠습니다.
+
+Si Dominus faverit, huic etiam clementiae tuae satisfaciam voluntati; ut cujus accepisti gratiam, eum plane in Dei gloria praeeminentem suo nomine aestimes honorandum.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-9
+
+§10
+존귀하신 황제 폐하, 하나님의 판단으로 선택받으신 분, 군주들 가운데 가장 영광스러운 분이여, 우리 주 예수 그리스도의 아버지이신 전능하신 하나님께서 더없이 복되고 번성하시는 폐하를 오랜 세월 지켜 주시고 폐하의 통치를 지극한 영광과 영원한 평화 가운데 굳건히 세워 주시기를 빕니다.
+
+Beatissimum te et florentissimum Deus omnipotens Pater Domini nostri Jesu Christi tueri aetate prolixa, et regnum tuum in summa gloria, et pace perpetua confirmare dignetur, domine Imperator auguste, divino electe judicio, principum gloriosissime.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-1/index.html#p-10
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius Mediolanensis, Epistula 1. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 914-917. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
