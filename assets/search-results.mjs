@@ -1,5 +1,5 @@
 // Pure helpers for the search screen: work shortcuts, related topics, facets and condition labels.
-import {catalogueMatch,normalizedCatalogueText} from './catalogue-search.mjs?v=65d06535ee27';
+import {catalogueMatch,normalizedCatalogueText} from './catalogue-search.mjs?v=268dd335e39a';
 import {scriptureReferenceLabel} from './scripture-search.mjs?v=d3a6eee04e2e';
 
 export const modeLabels={ko:'한국어 본문',grc:'그리스어 원문',lat:'라틴어 원문',notes:'번역 주석',scripture:'성경 구절'};

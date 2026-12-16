@@ -1,0 +1,84 @@
+서신 14번 · 테오도시우스 황제에게 보낸 공동 서신
+암브로시우스와 이탈리아의 감독들
+
+자료 판본: alpha-0.54
+수록 범위: 미뉴판 14번, CSEL 별집 8번. 1-7절 전문. 암브로시우스와 이탈리아의 감독들 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html
+원자료 SHA-256: bdea5d63b62a94025fd585f311b740555c5c4a1c923515a4396f995ea4472fa8
+
+형식: 한국어·원어 병기
+
+§1
+지극히 복되신 황제요 더없이 자비로우신 군주 테오도시우스 폐하께 암브로시우스와 이탈리아의 다른 감독들이 올립니다. 더없이 평화롭고 신실하신 황제 폐하, 폐하의 믿음이 온 세상에 알려져 우리 마음 깊은 곳에 기쁨을 주었습니다. 그래서 폐하께서 서방과 동방의 교회들에 일치를 되찾아 주셨다는 영예까지 폐하의 치세에 더해지기를 바라며 자비로우신 폐하께 간청하고 교회의 사정을 편지로 알려 드려야겠다고 생각했습니다. 동방과 서방 사이에 거룩한 친교의 유대가 끊겨 마음이 아팠기 때문입니다.
+
+Beatissimo imperatori, et clementissimo principi THEODOSIO, AMBROSIUS et caeteri episcopi Italiae. Fidei tuae diffusa toto orbe cognitio intimum nostrae mentis demulsit affectum; eoque, ut haec quoque gloria tuo imperio crearetur, quod unitatem reddidisse Occidentalium juxta atque Orientalium Ecclesiis videreris, clementiam tuam obsecrandam pariter, ac super Ecclesiasticis negotiis instruendam nostris litteris aestimavimus, Imperator tranquillissime ac fidelissime. Dolori enim erat inter Orientales atque Occidentales interrupta sacrae communionis esse consortia.
+
+번역 주석
+1. 미뉴판 14번은 CSEL 별집 8번이다. 발신자는 암브로시우스와 이탈리아의 다른 감독들이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-1
+
+§2
+누구의 잘못이나 누구의 죄로 그리되었는지는 이제 입을 다물겠습니다. 소문을 퍼뜨리고 헛된 말을 늘어놓는 것처럼 보이고 싶지 않습니다. 시도조차 하지 않았다면 잘못이 되었을 일을 우리가 시도한 것을 후회하지도 않습니다. 바로 이 문제로 우리가 동방의 형제들과 사귀는 일을 뒷전으로 미루고 그들의 호의를 거절하는 듯하다는 비난을 자주 받았습니다.
+
+Silemus jam quorum errore, quorumve delicto, ne serere fabulas et alloquia cassa videamur. Nec nos tentasse poenitet, quod intentatum caderet in culpam. Isto enim saepe arguebamur, quod posthabere Orientalium societatem, et refutare gratiam videremur.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-2
+
+§3
+그래서 우리는 수고를 자청해야겠다고까지 생각했습니다. 오래전부터 아리우스파의 위협에서 벗어나 평온하고 안전하며 이단자들의 소동으로 전혀 시달리지 않는 이탈리아를 위해서가 아닙니다. 우리 자신을 위해서가 아니라는 말입니다. 우리는 우리 것보다 모든 이의 것을 구하기 때문입니다. 모든 사제가 화목한 사귐을 누리는 갈리아와 아프리카를 위해서도 아닙니다. 동방 쪽에서 일어나 우리의 친교를 어지럽힌 일들을 공의회에서 조사하여 모든 의혹을 없애려는 것입니다.
+
+Laborem quin etiam nobis indicendum putavimus, non pro Italia, quae jamdudum ab Arianis quieta atque secura est, nec ulla haereticorum perturbatione vexatur: non, inquam, pro nobis; quia non quaerimus quae nostra sunt, sed quae sunt omnium: non pro Gallia atque Africa, quae omnium sacerdotum concordi societate potiuntur; sed ut ea quae communionem nostram de Orientis parte turbaverunt, cognoscerentur in synodo, et omnis e medio scrupulus tolleretur.
+
+번역 주석
+1. 빌 2:21과 고전 10:33 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-3
+
+§4
+자비로우신 폐하께서 몸소 써 보내신 일들 말고도 우리 마음에 걸리는 일이 많았습니다. 정체가 모호한 어떤 교설, 아폴리나리스의 것이라고 하는 그 교설을 교회 안에 끌어들이려는 이들의 일입니다. 양쪽이 다 참석한 자리에서 그런 문제를 뿌리 뽑아야 했습니다. 새로운 교설을 따른 사실이 입증되고 오류가 밝혀진 이가 두루 쓰이는 믿음이라는 이름 아래 몸을 숨기지 못하게 해야 했습니다. 그가 가르치는 내용으로는 이미 지키지 못한 사제의 직무와 이름을 당장 내려놓게 하여 앞으로 남을 속이려는 자들에게 구실 한 가닥이나 눈속임할 술책도 남겨 두지 말아야 했습니다. 자비로우신 폐하께서 참으로 황제요 군주다우신 답변으로 분명히 밝히셨듯이 양쪽 당사자가 참석한 자리에서 잘못이 입증되지 않으면 그는 언제나 그 문제를 다시 꺼낼 빌미를 잡을 것이기 때문입니다.
+
+Non solum enim de his de quibus clementia tua dignata est scribere, sed etiam de illis, qui dogma nescio quod, Apollinaris asseritur, in Ecclesiam conantur inducere, nos pleraque moverunt, quae partibus fuerant resecanda praesentibus; ut convictus in dogmate novo, et redargutus in errore, nequaquam sub generali fidei lateret nomine: sed illico, quod doctrinae magisterio non teneret, et officium deponeret, et vocabulum sacerdotis; nec fibrae aliquae posthac fallere cupientibus, et praestigiarum commenta remanerent. Nam qui convictus non fuerit praesentibus partibus, quod vere augusto principalique responso tua clementia definivit, referendam semper ansulam quaestionis arripiet.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-4
+
+§5
+그래서 우리는 사제들의 공의회를 열어 달라고 간청했습니다. 아무도 자리에 없는 이를 두고 거짓말을 지어낼 수 없게 하고 공의회에서 진실이 무엇인지 가리기 위해서였습니다. 그러므로 당사자들이 참석한 자리에서 모든 절차를 지킨 이들에게 편파적인 의도나 경솔함이 있었다고 의심할 수는 없습니다.
+
+Eo igitur obsecravimus sacerdotale concilium, ut nemini liceret mendacium in absentem componere, et in concilio discuteretur quid esset in vero. Itaque non cadit in eos intentionis vel facilitatis ulla suspicio, qui omnia praesentibus partibus observarunt.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-5
+
+§6
+물론 우리는 결정을 내리기 위해서가 아니라 사정을 알려 드리려고 당사자들의 주장을 적었습니다. 판결을 요청한 우리가 예단부터 내놓지는 않습니다. 사제들에게 공의회에 오라고 청한 것이 누구에게도 모욕으로 여겨져서는 안 되었습니다. 그들은 자리에 없으면서도 공동의 이익을 돌봄으로써 오히려 누구보다 가까이 있던 때가 많았습니다. 콘스탄티노폴리스 교회의 바울이라는 장로 한 사람이 아가야에서 동방과 서방이 같이 공의회를 열자고 청했을 때 우리도 그것을 모욕으로 여기지 않았습니다.
+
+Sane allegata texuimus, non definiendi, sed instruendi gratia: et qui judicium petivimus, non deferimus praejudicium. Neque ullum eorum aestimandum convicium fuit, cum rogarentur ad concilium sacerdotes, quorum frequenter praesentior absentia fuit, quando in commune consuluit. Neque enim vel nos aestimavimus esse convicium, cum unus Constantinopolitanae Ecclesiae presbyter, Paulus nomine, intra Achaiam synodum Orientalium juxta atque Occidentalium postulaverit.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-6
+
+§7
+자비로우신 폐하께서도 동방 사람들까지 요청한 이 일이 불합리한 청이 아니었다는 것을 아실 것입니다. 다만 일리리쿰의 상황이 불안하다는 우려가 제기되어 더 안전한 해안 지대를 물색했습니다. 우리가 새로운 절차를 만들어 낸 것도 아닙니다. 믿음의 기둥이었던 거룩한 기억의 아타나시우스와 예로부터 거룩한 삶을 살았던 우리 선조들이 공의회에서 결정한 일들을 지키기에 우리는 조상들이 세운 경계표를 뽑지 않습니다. 물려받은 친교의 권리를 침해하지도 않습니다. 폐하의 통치에 마땅한 경의를 지키며 우리가 평화와 안정을 간절히 바라고 있음을 드러냅니다.
+
+Advertit clementia tua non fuisse irrationabile postulatum, quod etiam ab orientalibus est petitum. Sed quia Illyrici suspecta movetur, ideo maritima ac tutiora quaesita sunt. Neque plane nos tamquam ex forma aliquid innovavimus: sed sanctae memoriae Athanasii, qui quasi columen fidei fuit, et veteris sanctitatis patrum nostrorum in conciliis definita servantes, non evellimus terminos, quos posuerunt patres nostri; nec haereditariae communionis jura violamus: sed debitam vestro imperio honorificentiam reservantes, studiosos nos pacis et quietis ostendimus.
+
+번역 주석
+1. 잠 22:28의 경계표를 조상들에게서 물려받은 교회의 법도에 빗댄다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-14/index.html#p-7
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Ambrosius et ceteri episcopi Italiae, Epistula Ambrosii et ceterorum episcoporum Italiae (Maur. 14). J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 993-995. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167410.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

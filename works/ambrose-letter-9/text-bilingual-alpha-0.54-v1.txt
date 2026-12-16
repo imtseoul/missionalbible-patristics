@@ -1,0 +1,46 @@
+서신 9번 · 갈리아의 감독들에게 보낸 공동 서신
+아퀼레이아 공의회
+
+자료 판본: alpha-0.54
+수록 범위: 미뉴판 9번, CSEL 아퀼레이아 문서 1번. 1-2절 전문. 아퀼레이아 공의회 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html
+원자료 SHA-256: da7f192840800454561ccc56226afdaedfda21e61cc540249bd63c10098af911
+
+형식: 한국어·원어 병기
+
+§1
+아퀼레이아에 모인 공의회가 갈리아의 비엔넨시스와 제1·제2 나르보넨시스 속주에 있는 지극히 사랑하는 형제 감독들에게. 여러분께서 거룩하게 한마음을 이루어 우리 주님들이요 형제들인 콘스탄티우스와 프로쿨루스를 통해 여러분 모두가 우리 곁에 있는 것과 같은 기쁨을 주신 데 감사드립니다. 지극히 사랑하는 주님들이요 형제들이여, 여러분은 조상들의 규정을 따르면서 우리의 판결에도 적잖은 무게를 더해 주셨습니다. 거룩하신 여러분이 고백하는 바와 우리의 판결이 일치하기 때문입니다. 그래서 우리는 여러분과 우리의 사귐에 속한 저 거룩한 분들을 기쁘게 맞았던 것처럼 이제도 마음 깊이 감사드리며 떠나보냅니다.
+
+Concilium quod convenit Aquileiae, dilectissimis fratribus episcopis Galliarum provinciae Viennensis et Narbonensis primae et secundae. Agimus gratias sanctae unanimitati vestrae, quod in dominis et fratribus nostris Constantio et Proculo omnium vestri praesentiam nobis contulistis: simulque praescripta majorum sequentes, non mediocre addidistis pondus sententiis nostris, cum quibus etiam vestrae sanctitatis convenit professio, domini fratres dilectissimi. Itaque ut libenter suscepimus memoratos de vestro nostroque consortio sanctos viros, ita etiam uberi gratiarum actione dimittimus.
+
+번역 주석
+1. 381년 아퀼레이아 공의회가 갈리아의 세 속주 감독들에게 보낸 공동 서신이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-1
+
+§2
+이 모임이 얼마나 필요했는지는 일어난 일 자체로 분명해질 것입니다. 하나님을 대적하는 원수들이요 아리우스 분파와 그 이단을 옹호하는 자들 가운데 감히 공의회에 온 것은 팔라디우스와 세쿤디아누스 두 사람뿐이었습니다. 그들은 불경하다는 사실이 입증되어 그 자리에서 마땅한 판결을 받았습니다. 평안하십시오. 지극히 사랑하는 주님들이요 형제들이여, 전능하신 우리 하나님께서 여러분을 건강하고 더욱 번성하게 지켜 주시기를 빕니다. 아멘.
+
+Quam necessarius autem conventus hic fuerit, rebus ipsis patescet, quando adversarii et inimici Dei, Arianae sectae ac haeresis defensores, Palladius ac Secundianus, duo tantum, qui ausi sunt ad Concilium convenire, debitam praesentes excepere sententiam, super impietate convicti. Valete. Incolumes vos et florentissimos Deus noster tueatur omnipotens domini, fratres dilectissimi. Amen.
+
+번역 주석
+1. 두 감독에 대한 판결은 미뉴판 10번 8절에도 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-2
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Concilium Aquileiense, Epistula concilii Aquileiensis (Maur. 9). J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 979-980. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음
