@@ -1,0 +1,678 @@
+아퀼레이아 공의회 회의록
+아퀼레이아 공의회
+
+자료 판본: alpha-0.71
+수록 범위: 미뉴판 서간집 부속 회의록, CSEL 82/3 아퀼레이아 회의록. 1-76절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.
+고정판: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html
+원자료 SHA-256: 0b92ff0218e81f0b85ed0136e95bbed668be0e2f3de4b59986334e9d86acd804
+
+형식: 한국어·원어 병기
+
+§1
+명망 높은 시아그리우스와 에우케리우스가 집정관이던 해 9월 3일에 아퀼레이아의 교회에 감독들이 모여 앉았다. 아퀼레이아시의 발레리아누스, 암브로시우스, 에우세비우스, 리메니우스, 아네미우스, 사비누스, 아분단티우스, 아르테미우스, 콘스탄티우스, 유스투스, 필라스테르, 콘스탄티우스, 테오도루스, 알마키우스, 돔니누스, 아만티우스, 막시무스, 펠릭스, 바시아누스, 누미디우스, 야누아리우스, 프로쿨루스, 헬리오도루스, 요비누스, 펠릭스, 엑수페란티우스, 디오게네스, 막시무스, 마케도니우스, 카시아누스, 마르켈루스, 에우스타티우스 감독이 참석한 가운데 암브로시우스 감독이 말했다.
+
+Syagrio et Eucherio viris clarissimis coss. III non. Sept. Aquileiae in Ecclesia considentibus, cum episcopis, Aquileiensium civitatis Valeriano, Ambrosio, Eusebio, Limenio, Anemio, Sabino, Abundantio, Artemio, Constantio, Justo, Philastro, Constantio, Theodoro, Almachio, Domnino, Amantio, Maximo, Felice, Bassiano, Numidio, Januario, Proculo, Heliodoro, Jovino, Felice, Exuperantio, Diogene, Maximo, Macedonio, Cassiano, Marcello et Eustathio episcopis; Ambrosius episcopus dixit:
+
+번역 주석
+1. 시아그리우스와 에우케리우스의 집정관 재임 연도는 381년이다. 마지막 76절에도 참석자 명단이 있다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-1
+
+§2
+“우리는 오랫동안 기록을 남기지 않고 논의했습니다. 그런데 팔라디우스와 세쿤디아누스 쪽에서 우리 귀에 쏟아 놓는 불경한 말이 어찌나 심한지 그들이 이토록 공공연히 하나님을 모독할 수 있었다고 하면 누구도 선뜻 믿지 못할 것입니다. 또 그들이 나중에 무슨 꾀를 써서 자기 말을 부인하려 들 수도 있습니다. 이 많은 사제의 증언을 의심할 수는 없겠지만 모든 감독이 동의하니 각자 자기가 고백한 바를 부인할 수 없도록 회의록을 작성합시다. 그러니 거룩한 여러분의 뜻을 밝혀 주십시오.” 모든 감독이 말했다. “동의합니다.” 암브로시우스 감독이 말했다. “우리가 벌이는 논의를 정식으로 기록할 수 있도록 이 일에 관한 황제의 문서로 근거를 확정해야 합니다.”
+
+« Diu citra acta tractavimus: et quoniam tanta sacrilegia a parte Palladii et Secundiani nostris auribus ingeruntur, ut difficile quisque credat tam aperte eos blasphemare potuisse; vel ne qua ipsi calliditate dicta sua postea negare conentur, licet de tantorum sacerdotum testificatione dubitari non queat: tamen quoniam omnibus episcopis placet, fiant acta; ut unusquisque professionem suam negare non possit. Quid ergo vobis, sancti viri, placeat declarandum est. » Omnes episcopi dixerunt: « Placet. » Ambrosius episcopus dixit: « Disceptationes nostrae ex re firmandae sunt scripto imperiali, ut allegentur. »
+
+번역 주석
+1. 이 대목에서 회의록을 작성하기로 결정한다. 3-4절에는 사비니아누스가 낭독한 황제의 문서가 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-2
+
+§3
+사비니아누스 집사가 낭독했다. “우리는 사제들이 교리를 어떻게 받들어야 할지 몰라 분열하는 일이 없도록 속히 진상을 알아보고자 그대의 공적을 인정하여 그대에게 맡긴 관구의 감독들에게 아퀼레이아시로 모이라고 명한 바 있소. 견해가 엇갈리는 논쟁을 푸는 데에는 논란이 일어난 사안을 감독들 자신이 해석하도록 맡기는 것보다 나은 방법이 없었소. 교리의 가르침이 바로 그들에게서 나오니 서로 어긋나는 가르침의 모순도 그들이 풀도록 한 것이오.”
+
+Sabinianus diaconus recitavit: « Ambigua dogmatum reverentia ne dissideant sacerdotes quamprimum experiri cupientes, convenire in Aquileiensium civitatem ex dioecesi meritis excellentiae tuae creditam, episcopos jusseramus. Neque enim controversiae dubiae sententiae rectius poterant expediri, quam si obortae altercationis interpretes ipsos constituissemus antistites; ut videlicet a quibus proficiscuntur instituta doctrinae, ab eisdem discordis eruditionis repugnantia solveretur. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-3
+
+§4
+“우리의 지금 명령도 앞서 내린 명령과 다르지 않소. 명령의 취지를 바꾸려는 것이 아니라 필요 이상으로 많은 사람이 모이는 일을 재고하려는 것이오. 훌륭한 삶과 하나님의 은총으로 빛나는 밀라노시의 감독 암브로시우스가 이렇게 건의했소. 소수의 사람 안에 진리가 자리 잡았다면 많은 사람 앞에서도 진리가 곤란에 빠질 일은 없으니 많은 이가 모일 필요가 없다는 것이오. 또 자기와 이탈리아 인근 도시의 사제들만으로도 반대편 사람들의 주장에 넉넉히 대응할 수 있다고 하였소. 그래서 우리는 존경하는 이들을 수고롭게 하지 않는 편이 좋다고 판단했소. 연로하여 거동이 무겁거나 몸이 약해 기력이 다했거나 칭찬할 만한 가난을 지키느라 살림이 넉넉하지 못한 이들이 낯선 땅까지 찾아가는 일이 없도록 하려는 것이오.” 이하 생략.
+
+« Neque sane nunc aliter jubemus ac jussimus, non invertentes praecepti tenorem, sed superfluam convenarum copiam recolentes. Nam quod Ambrosius et vitae merito, et Dei dignatione conspicuus episcopus Mediolanensium civitatis ibi multitudinem non opus esse suggerit, ubi veritas non laboraret in pluribus, si locata esset in paucis: seque eorum qui contra astarent assertionibus, et sacerdotes vicinarum ex Italia civitatum satis abundeque sufficere posse suggerit; abstinendum venerabilium virorum fatigatione censuimus, ne quis vel maturo aevo gravis, vel corporali debilitate confectus, vel laudabili paupertate mediocris, insuetas repetat terras. Et reliqua. »
+
+번역 주석
+1. 이하 생략은 저본의 Et reliqua에 해당한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-4
+
+§5
+암브로시우스 감독이 말했다. “보십시오. 그리스도인인 황제께서 이렇게 결정하셨습니다. 사제들을 모욕하고 싶지 않으셔서 감독들 자신을 해석자로 세우셨습니다. 그러니 우리가 사제들의 공의회에 모여 앉은 지금 그대에게 제시하는 물음에 답하십시오. 아리우스의 편지를 읽었습니다. 그대가 원하면 지금 다시 읽겠습니다. 이 편지는 시작부터 하나님을 모독합니다. 아버지만 영원하시다고 했습니다. 하나님의 아들은 영원하지 않다고 생각한다면 그대가 원하는 대로 그 주장을 입증하십시오. 단죄해야 한다고 생각하면 단죄하십시오. 여기 복음서와 사도의 글이 있고 모든 성경이 준비되어 있습니다. 하나님의 아들이 영원하지 않다고 생각한다면 어느 대목이든 원하는 곳에서 근거를 대십시오.”
+
+Ambrosius episcopus dixit: « Ecce quod Christianus constituit imperator. Noluit injuriam facere sacerdotibus; ipsos interpretes constituit episcopos. Ac per hoc, quoniam in sacerdotali Concilio considemus, responde ad ea quae tibi proponuntur. Arii epistola lecta est: etiam nunc recitabitur, si tibi videtur. A principio habet blasphemias, solum Patrem aeternum dixit. Si tibi videtur quod Dei Filius sempiternus non sit, hoc ipsum quemadmodum vis, astrue: si damnandum putas, damna. Evangelium praesens est, et Apostolus, omnes Scripturae praesto sunt. Unde vis astrue, si putas non esse Dei Filium sempiternum. »
+
+번역 주석
+1. 아리우스의 편지에서 인용한 구절과 회의 참석자들의 발언이 번갈아 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-5
+
+§6
+팔라디우스가 말했다. “여러분이 내놓고 읽은 황제의 문서에서 드러나듯이 여러분이 애쓴 탓에 보편적인 전체 공의회가 열리지 않았습니다. 우리 동료들이 없는 자리에서 우리는 대답할 수 없습니다.” 암브로시우스 감독이 물었다. “여러분의 동료들이 누구입니까?” 팔라디우스가 답했다. “동방의 감독들입니다.”
+
+Palladius dixit: « Vestro studio factum est, sicut dictat lectio sacra a vobis prolata, ut non esset generale et plenum concilium: absentibus consortibus nostris, nos respondere non possumus. » Ambrosius episcopus dixit: « Qui sunt consortes vestri? » Palladius dixit: « Orientales episcopi. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-6
+
+§7
+암브로시우스 감독이 말했다. “이전에도 동방에 있는 이들은 동방에서, 서방에 있는 이들은 서방에서 공의회를 여는 방식으로 모였습니다. 그래서 서방에 있는 우리는 황제의 명령에 따라 아퀼레이아시에 모였습니다. 이탈리아 장관도 동방 사람들이 참석하고 싶으면 자유롭게 올 수 있도록 서한을 보냈습니다. 그러나 그들은 동방 사람들의 공의회는 동방에서, 서방 사람들의 공의회는 서방에서 연다는 관례를 알고 있기에 오지 않아도 된다고 생각했습니다.”
+
+Ambrosius episcopus dixit: « Interim quia superioribus temporibus concilium sic factum est, ut Orientales in Orientis partibus constituti haberent concilium, Occidentales in Occidente; nos in Occidentis partibus constituti convenimus ad Aquileiensium civitatem, juxta imperatoris praeceptum. Denique etiam praefectus Italiae litteras dedit, ut si vellent orientales convenire, in potestate haberent: sed quia scierunt consuetudinem hujusmodi, ut in oriente orientalium esset concilium, intra Occidentem Occidentalium; ideo putaverunt non esse veniendum. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-7
+
+§8
+팔라디우스가 말했다. “우리 황제 그라티아누스께서 동방 사람들에게 오라고 명하셨습니다. 그분이 명하셨다는 사실을 부인하십니까? 황제께서 친히 우리에게 동방 사람들에게 오라고 명하셨다고 말씀하셨습니다.” 암브로시우스 감독이 말했다. “물론 오라고 명하셨습니다. 이곳에 오는 것을 금하지 않으셨으니까요.” 팔라디우스가 말했다. “그러나 그대가 청했기 때문에 그들이 오지 않았습니다. 그대는 진심인 양 거짓으로 꾸며 허락을 받아 내고 공의회를 미루었습니다.”
+
+Palladius dixit: « Imperator noster Gratianus jussit Orientales venire: negas tu jussisse eum? Ipse imperator nobis dixit se Orientales jussisse venire. » Ambrosius episcopus dixit: « Utique jussit, qui non prohibuit huc venire. » Palladius dixit: « Sed ne venirent tua petitio fecit: sub specie falsae voluntatis hoc impetrasti, et distulisti concilium. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-8
+
+§9
+암브로시우스 감독이 말했다. “더는 말을 돌릴 필요가 없습니다. 지금 대답하십시오. 아리우스가 아버지만 영원하시다고 한 말이 옳습니까? 그가 성경에 따라 그렇게 말했습니까, 아닙니까?” 팔라디우스가 말했다. “그대에게는 대답하지 않겠습니다.” 콘스탄티우스 감독이 말했다. “그토록 오래 하나님을 모독하고도 대답하지 않겠다는 말입니까?” 에우세비우스 감독이 말했다. “그대는 자유롭게 믿는 바를 솔직하게 밝혀야 합니다. 이교도가 그대에게 그리스도를 어떻게 믿느냐고 묻더라도 고백하는 일을 부끄러워해서는 안 됩니다.”
+
+Ambrosius episcopus dixit: « Non opus est diutius evagari, responde nunc. Bene dixit Arius solum aeternum Patrem? Et secundum Scripturas hoc dixit, an non? » Palladius dixit: « Non tibi respondeo. » Constantius episcopus dixit: « Non respondes, qui tamdiu blasphemasti? » Eusebius episcopus dixit: « Sed debebis simpliciter fidei tuae prodere libertatem. Si a te gentilis exigeret quemadmodum in Christum crederes, confiteri erubescere non deberes. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-9
+
+§10
+사비누스 감독이 말했다. “우리에게 대답을 요구한 사람은 그대입니다. 그대가 원하고 또 재촉했기에 우리가 오늘 모였고 올 수 있었던 다른 형제들을 기다리지 않았습니다. 그러니 그대 마음대로 말을 돌릴 수는 없습니다. 그리스도가 창조되었다고 합니까? 아니면 하나님의 아들이 영원하시다고 합니까?” 팔라디우스가 말했다. “내가 그대에게 말했듯이 우리가 여러분에게 그렇게 말한 것은 여기 와서 여러분이 황제를 속여 부당한 일을 저질렀음을 입증하기 위해서였습니다.” 암브로시우스 감독이 말했다. “팔라디우스가 우리에게 그런 통지를 했는지 그의 편지를 읽어 봅시다. 그가 지금도 속이고 있다는 것이 드러날 것입니다.” 팔라디우스가 말했다. “좋습니다. 읽으십시오.” 감독들이 물었다. “황제께서 시르미움에 계실 때 그대가 먼저 그분께 청했습니까, 아니면 그분이 그대를 강제하셨습니까?” 이어서 물었다. “이에 대해 뭐라고 답하겠습니까?” 팔라디우스가 답했다. “황제께서 나에게 ‘가라’라고 하셨습니다. 우리가 ‘동방 사람들에게도 소집을 통보하셨습니까?’라고 여쭈니 ‘통보했다’라고 하셨습니다. 동방 사람들을 소집하지 않았더라면 우리가 모였겠습니까?”
+
+Sabinus episcopus dixit: « Tu petisti ut responderemus: hodie ex voluntate tua, et te urgente, convenimus, et non exspectavimus reliquos fratres, qui poterant venire. Proinde non tibi liberum est evagari. Christum dicis esse creatum? aut sempiternum dicis esse Filium Dei? » Palladius dixit: « Dixi tibi, nos ideo diximus vobis ut veniremus, et convinceremus quod non recte fecistis subrepere imperatori. » Ambrosius episcopus dixit: « Legatur epistola Palladii, utrum nobis hoc mandaverit, et docebitur quod etiam nunc fallit. » Palladius dixit: « Legatur plane. » Episcopi dixerunt: « Imperator cum esset praesens Syrmio, tu illum interpellasti, an ipse te compulit? Et addiderunt: Quid ad ista respondes? » Palladius respondit: « Dixit mihi: Vade. Diximus: Orientales, conventi sunt? Ait: Conventi sunt. Numquid si Orientales non fuissent conventi, numquid nos convenissemus? »
+
+번역 주석
+1. 미뉴판 958열의 숫자 789는 이전 판본의 쪽수다. 사비누스의 발언부터 팔라디우스의 답변까지가 한 절이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-10
+
+§11
+암브로시우스 감독이 말했다. “동방 사람들 문제는 제쳐 둡시다. 나는 오늘 그대의 의견을 묻습니다. 그대 앞에서 아리우스의 편지를 읽었습니다. 그대는 늘 자신이 아리우스파가 아니라고 합니다. 오늘 아리우스를 단죄하든지 변호하든지 하십시오.” 팔라디우스가 말했다. “그대에게는 내게 그것을 물을 권한이 없습니다.” 에우세비우스 감독이 말했다. “경건한 황제께서 문서에 쓰신 것과 달리 말씀하셨다고 우리는 믿지 않습니다. 황제께서는 감독들에게 모이라고 명하셨습니다. 당신의 칙답을 거슬러 동방 사람들이 없으면 결코 사건을 다루지 말라고 그대에게만 말씀하셨을 리가 없습니다.” 팔라디우스가 물었다. “이탈리아 사람들에게만 모이라고 명하셨다면요?” 장로이며 대표인 에바그리우스가 말했다. “나흘 전에도 이틀 전에도 자기가 참석하겠다고 답해 놓고 말입니다. 그대는 무엇을 기다렸습니까? 그대 말대로라면 동료인 동방 사람들의 의견을 기다려야 했습니까? 그랬다면 그렇게 통지했어야지 논쟁하겠다고 약속하지 말았어야 합니다.” 팔라디우스가 말했다. “나는 전체 공의회에 온 줄 알았습니다. 그런데 와 보니 동료들이 모이지 않았습니다. 그래서 내가 여기에 참석하여 여러분이 명령에 따라 처리한다면서 앞으로 열릴 공의회의 판단을 미리 결정하고 있다고 말하려 했습니다.”
+
+Ambrosius episcopus dixit: « Sequestrata sit causa Orientalium, sententiam tuam hodie quaero. Arii tibi epistola lecta est: soles te Arianum negare. Aut damna hodie Arium, aut defende. » Palladius dixit: « Non est auctoritatis tuae, ut hoc a me quaeras. » Eusebius episcopus dixit: « Non credimus religiosum imperatorem aliud dixisse, quam scripsit. Episcopos jussit convenire: non potuit tibi soli contra rescriptum suum dicere, ut sine orientalibus causa minime diceretur. » Palladius dixit: « Si Itali soli jussi sunt convenire? » Evagrius presbyter et legatus dixit: « Ut ante quatuor dies, et ante biduum responderet se affuturum. Quid ergo exspectabas? Orientalium, ut dicis, consortium tuorum sententiam exspectandam? Sic debuisti mandare, non promittere conflictum. » Palladius dixit: « Quia quasi ad concilium plenum veneram, vidi non convenisse consortes meos, ut convenirem, et dicerem secundum jussionem ageretis in praejudicium futuri Concilii. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-11
+
+§12
+암브로시우스 감독이 말했다. “오늘 회의를 열라고 요구한 것은 그대 자신입니다. 바로 오늘도 그대는 ‘우리는 그리스도인으로서 그리스도인들을 찾아왔다’라고 했습니다. 그렇다면 우리가 그리스도인임을 인정한 것입니다. 그대는 논쟁하겠다고 약속했고 근거를 제시하거나 받아들이겠다고 약속했습니다. 그래서 우리는 그대의 서두를 기꺼이 받아들였습니다. 그대가 그리스도인으로 오기를 바랐습니다. 나는 아리우스의 편지를 그대에게 내놓았습니다. 그 이름 때문에 여러분이 자주 모욕을 겪는다고 하는 바로 그 아리우스가 쓴 편지입니다. 여러분은 아리우스를 따르지 않는다고 합니다. 오늘은 의견을 분명히 밝혀야 합니다. 그를 단죄하든지 어떤 본문을 읽든 근거를 들어 그를 옹호하십시오.” 이어서 물었다. “그렇다면 아리우스의 편지대로 하나님의 아들 그리스도는 영원하지 않습니까?” 팔라디우스가 말했다. “우리는 우리가 그리스도인임을 입증하겠다고 했습니다. 그러나 전체 공의회에서 그렇게 하겠다는 말입니다. 앞으로 열릴 공의회의 판단을 앞질러 여러분에게 답하는 일은 결코 없을 것입니다.” 에우세비우스 감독이 말했다. “잔꾀를 부리지 말고 그대의 신앙 고백을 밝혀야 합니다.” 팔라디우스가 말했다. “그러면 공의회에는 어떤 문제를 남겨 둡니까?”
+
+Ambrosius episcopus dixit: « Ut hodie resideremus, ipse exegisti. Denique etiam hodie tu ipse dixisti quia christiani ad christianos venimus. Christianos igitur nos probasti. Promisisti te conflictaturum, promisisti te allaturum aut acceptaturum esse rationem. Libenter itaque accepimus praefationem tuam. Optavimus ut quasi christianus venires. Obtuli tibi epistolam Arii, quam scripsit Arius, de cujus nomine dicitis vos injuriam frequenter sustinere. Dicitis quod Arium non sequamini. Hodie aperta debet esse sententia: aut condemna illum, aut astrue quibusvis lectionibus. » Et addidit: « Ergo juxta epistolam Arii Christus Dei Filius non est sempiternus? » Palladius dixit: « Nos diximus probaturos nos christianos, sed in concilio pleno. Non vobis respondemus omnino in praejudicium concilii futuri. » Eusebius episcopus dixit: « Sine calliditate, fidei tuae professionem debes exponere. » Palladius dixit: « Et quid concilio reservamus? »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-12
+
+§13
+암브로시우스 감독이 말했다. “하나님의 아들이 영원하심을 부인한 자를 모두 한목소리로 단죄했습니다. 아리우스가 부인했고 팔라디우스는 아리우스를 단죄하려 하지 않으니 그를 따르는 것입니다. 이 사람의 의견을 받아들여야 할지 살펴보십시오. 그가 성경에 따라 말하는지 성경을 거슬러 말하는지도 알 수 있습니다. 우리는 ‘하나님의 영원한 능력과 신성’이라는 구절을 읽었습니다. 그리스도께서 하나님의 능력이십니까? 하나님의 능력이 영원하다면 그리스도께서도 분명 영원하십니다. 그리스도께서 하나님의 능력이시기 때문입니다.” 에우세비우스 감독이 말했다. “이것이 우리의 믿음이며 보편 교회의 이해입니다. 이렇게 말하지 않는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Omni ore condemnatio facta est in eum, qui negaret Dei Filium sempiternum. Negavit Arius; hunc sequitur Palladius, qui non vult condemnare Arium. Itaque utrum hujus probanda sententia sit, considerate: et utrum secundum Scripturas dicat, aut contra Scripturas, intelligere licet. Lectum est enim: Sempiterna virtus Dei atque divinitas. Dei virtus Christus est? Si igitur sempiterna Dei virtus est, sempiternus utique Christus est; quia Christus est Dei virtus ». Eusebius episcopus dixit: « Haec fides nostra est, haec intelligentia catholica. Qui haec non dixerit, anathema. » Omnes episcopi dixerunt: « Anathema. »
+
+번역 주석
+1. 롬 1:20 및 고전 1:24 참조. 회의의 단죄 선언인 anathema를 파문으로 옮겼다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-13
+
+§14
+에우세비우스 감독이 말했다. “그는 아버지만 영원하시고 아들에게는 어느 때인가 시작이 있었다고 명시합니다.” 팔라디우스가 말했다. “나는 아리우스를 본 적도 없고 그가 누구인지도 모릅니다.” 에우세비우스 감독이 말했다. “아리우스가 하나님을 모독한 말이 제시되었습니다. 거기서 그는 하나님의 아들이 영원하심을 부인합니다. 그대는 이 불신앙을 그 말을 한 사람과 더불어 단죄합니까, 아니면 옹호합니까?” 팔라디우스가 말했다. “전체 공의회의 권위가 없는 곳에서는 말하지 않겠습니다.”
+
+Eusebius episcopus dixit: « Specialiter dicit solum Patrem sempiternum, et Filium aliquando coepisse. » Palladius dixit: « Arium nec vidi, nec scio qui sit. » Eusebius episcopus dixit: « Arii blasphemia prolata est, in qua negat Dei Filium sempiternum. Hanc perfidiam damnas cum auctore, aut asseris? » Palladius dixit: « Ubi auctoritas pleni concilii non est, non dico. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-14
+
+§15
+암브로시우스 감독이 말했다. “아리우스의 배가 터져 하나님의 심판이 내린 뒤에도 그를 단죄하기를 망설입니까?” 이어서 말했다. “갈리아를 대표하는 거룩한 분들도 말씀하십시오.” 감독이며 갈리아 대표인 콘스탄티우스가 말했다. “우리는 언제나 그 사람의 이런 불경을 단죄했습니다. 지금도 아리우스는 물론 하나님의 아들이 영원하시다고 말하지 않는 자는 누구든지 단죄합니다.” 암브로시우스 감독이 물었다. “나의 주님 유스투스께서는 또 뭐라고 하시겠습니까?” 감독이며 갈리아 대표인 유스투스가 말했다. “하나님의 아들이 아버지와 함께 영원하시다고 고백하지 않는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Dubitas post divina judicia damnare Arium, cum crepuerit medius? » Et addidit: « Dicant etiam sancti viri legati Gallorum. » Constantius episcopus et legatus Gallorum dixit: « Hanc impietatem ejus hominis et semper damnavimus, et nunc damnamus non solum Arium; sed et quicumque Filium Dei non dixerit sempiternum. » Ambrosius episcopus dixit: « Quid etiam dicit dominus meus Justus? » Justus episcopus et legatus Gallorum dixit: « Qui Filium Dei coaeternum cum Patre non confitetur, anathema habeatur. » Omnes episcopi dixerunt: « Anathema. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-15
+
+§16
+암브로시우스 감독이 말했다. “모든 시민의 의견을 이곳에 가져오신 아프리카 대표들도 말씀하십시오.” 감독이며 대표인 펠릭스가 말했다. “누가 하나님의 아들이 영원하시다는 것과 아버지와 함께 영원하시다는 것을 부인한다면 아프리카 속주 전체의 대표인 나만 그를 단죄하는 것이 아닙니다. 나를 이 지극히 거룩한 모임에 보낸 사제단 전체도 이미 그를 단죄했습니다.” 아네미우스 감독이 말했다. “일리리쿰의 중심지는 바로 시르미움시이며 내가 그 도시의 감독입니다. 하나님의 아들이 영원하시며 아버지와 함께 영원하시다, 곧 영원무궁하시다고 고백하지 않는 자에게 나는 파문을 선언합니다. 이와 같이 고백하지 않는 다른 이들에게도 파문을 선언합니다.”
+
+Ambrosius episcopus dixit: « Dicant etiam Afrorum legati, qui omnium civium huc attulere sententias. » Felix episcopus et legatus dixit: « Si quis Filium Dei negaverit sempiternum, et coaeternum negaverit, non solus ego legatus totius Africanae provinciae damno: sed et cunctus chorus sacerdotalis, qui ad hunc coetum sanctissimum me misit, etiam ipse ante damnavit. » Anemius episcopus dixit: « Caput Illyrici non nisi civitas est Sirmiensis: ego igitur episcopus illius civitatis sum. Eum qui non confitetur Filium Dei aeternum, et coaeternum Patri, quod est sempiternum, anathema dico: sed etiam iis qui idem non confitentur. »
+
+번역 주석
+1. 시르미움의 감독 아네미우스가 자신의 관할 지역을 밝힌다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-16
+
+§17
+암브로시우스 감독이 말했다. “다음 대목을 들으십시오.” 다음과 같이 낭독했다. “홀로 영원하시고 홀로 시작이 없으시며 홀로 참되시고 홀로 불멸을 지니신 분.” 암브로시우스 감독이 말했다. “아들이 참 하나님이심을 부인하는 그를 이 대목에서도 단죄하십시오. 그분 자신이 진리이신데 어떻게 참 하나님이 아니겠습니까?” 이어서 물었다. “이에 대해 뭐라고 하겠습니까?” 팔라디우스가 말했다. “누가 그분을 참아들이라고 하지 않습니까?” 암브로시우스 감독이 말했다. “아리우스가 부인했습니다.” 팔라디우스가 말했다. “사도가 그리스도를 만물 위에 계신 하나님이라고 하는데 누가 하나님의 참아들을 부인할 수 있습니까?”
+
+Ambrosius episcopus dixit: « Audite sequentia. » Et recitatum est: « Solum aeternum, solum sine initio, solum verum, solum immortalitatem habentem. » Ambrosius episcopus dixit: « Et in hoc damna eum, qui negat Filium Deum verum. Cum enim ipse sit veritas, quemadmodum non est Deus verus? » Et addidit: « Quid ad hoc? » Palladius dixit: « Filium verum quis non dicit? » Ambrosius episcopus dixit: « Arius negavit. » Palladius dixit: « Cum Apostolus dicat Christum super omnia Deum, potest aliquis negare verum Filium Dei? »
+
+번역 주석
+1. 딤전 6:16 및 롬 9:5 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-17
+
+§18
+암브로시우스 감독이 말했다. “우리가 얼마나 솔직하게 진리를 묻는지 알도록 내가 그대가 말한 대로 말해 보겠습니다. 내 생각에 그 말은 절반밖에 채우지 못합니다. 그렇게 말하면 그분이 참 하나님이심을 부인하는 것처럼 보입니다. 하나님의 아들이 참 하나님이시라고 꾸밈없이 고백한다면 내가 제시하는 순서대로 그 말을 확언하십시오.” 팔라디우스가 말했다. “나는 성경에 따라 그대에게 말합니다. 나는 하나님의 참아들을 주님이라고 합니다.” 암브로시우스 감독이 물었다. “하나님의 아들을 참된 주님이라고 합니까?” 팔라디우스가 말했다. “참아들이라고 하는데 무엇이 더 필요합니까?” 암브로시우스 감독이 말했다. “나는 참아들이라고만 말하라는 것이 아닙니다. 하나님의 아들을 참된 주님이라고 말하라는 것입니다.”
+
+Ambrosius episcopus dixit: « Ut scias quam simpliciter veritas a nobis requiratur, ecce dico ego, ut dicis: sed semiplenum habeo. Cum enim ita dicis, videris negare Deum verum: si autem simpliciter confiteris: verum Deum Filium Dei, eo ordine astrue, quo ipse propono. » Palladius dixit: « Ego secundum Scripturas tibi loquor, verum Filium Dei Dominum dico. » Ambrosius episcopus dixit: « Verum Dominum dicis Filium Dei? » Palladius dixit: « Cum verum Filium dicam, quid amplius? » Ambrosius episcopus dixit: « Non quaero tantummodo, ut verum Filium dicas, sed ut verum Dominum Dei Filium dicas. »
+
+번역 주석
+1. 참아들이라는 고백과 참된 주님이라는 고백의 차이를 묻는다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-18
+
+§19
+에우세비우스 감독이 물었다. “모든 사람의 믿음과 보편 교회의 고백대로 그리스도는 참 하나님이십니까?” 팔라디우스가 말했다. “하나님의 참아들이십니다.” 에우세비우스 감독이 말했다. “우리도 양자로 받아들여져 아들들입니다. 그분은 하나님께서 낳으신 데서 오는 고유한 본성으로 아들이십니다.” 이어서 물었다. “그렇다면 하나님의 참아들이 태어나심과 고유한 본성에 따라 참된 주님이시라고 고백합니까?” 팔라디우스가 말했다. “나는 하나님의 참아들이요 외아들이시라고 말합니다.” 에우세비우스 감독이 말했다. “그렇다면 그리스도를 참 하나님이라고 하면 성경에 어긋난다고 생각합니까?”
+
+Eusebius episcopus dixit: « Christus Deus verus est, secundum omnium fidem, et catholicam professionem? » Palladius dixit: « Verus Dei Filius est. » Eusebius episcopus dixit: « Nam et nos per adoptionem filii sumus, ille secundum proprietatem generationis divinae ». Et addidit: « Confiteris ergo verum Filium Dei Dominum verum esse secundum nativitatem et proprietatem? » Palladius dixit: « Verum Dei Filium unigenitum dico. » Eusebius episcopus dixit: « Hoc ergo putas contra Scripturas, si Christus Deus verus esse dicatur? »
+
+번역 주석
+1. 갈 4:5-7 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-19
+
+§20
+팔라디우스가 잠자코 있자 암브로시우스 감독이 말했다. “하나님의 참아들이라고만 하고 참된 주님이라고 말하려 하지 않으면 부인하는 것으로 보입니다. 팔라디우스가 정녕 고백한다면 이 순서대로 고백하고 하나님의 아들을 참된 주님이라고 하는지 밝히도록 하십시오.” 팔라디우스가 말했다. “아들께서 ‘유일하게 참되신 주님이신 당신과 당신께서 보내신 예수 그리스도를 그들이 알게 하려는 것입니다’라고 말씀하셨을 때 애정에서 그렇게 말씀하신 것입니까, 아니면 사실 그대로 말씀하신 것입니까?” 암브로시우스 감독이 말했다. “요한은 자기 편지에서 ‘이분이 참 하나님이십니다’라고 했습니다. 이것을 부인해 보십시오.” 팔라디우스가 말했다. “내가 그대에게 참아들이라고 할 때 참된 신성도 고백하는 것입니다.” 암브로시우스 감독이 말했다. “여기에도 속임수가 있습니다. 여러분이 하나이며 참된 신성이라고 말할 때는 대개 아버지의 신성만 참되고 하나라고 하며 아들의 신성까지 그렇게 말하지 않기 때문입니다. 그러니 분명히 말하고 싶다면, 그대가 내게 성경을 근거로 대라고 하니 복음서 저자 요한이 한 말을 해 보십시오. ‘이분이 참 하나님이십니다.’ 아니면 그런 말이 기록되어 있음을 부인하십시오.” 팔라디우스가 말했다. “아들 외에 달리 태어난 이는 없습니다.”
+
+Cumque Palladius reticeret, Ambrosius episcopus dixit: « Solum verum Filium Dei qui dicit, et non vult dicere dominum verum, videtur negare. Hoc igitur ordine confiteatur, si tamen confitetur, Palladius; et dicat utrum verum Dominum Dei Filium dicat. » Palladius dixit: « Cum dicat Filius: Ut cognoscant te solum verum Dominum, et quem misisti Jesum Christum; affectu, an in veritate? » Ambrosius episcopus dixit: « Joannes dixit in epistola sua: Hic est verus Deus. Nega hoc. » Palladius dixit: « Cum dicam tibi verum Filium, profiteor veram etiam divinitatem. » Ambrosius episcopus dixit: « Et in hoc est fraus; sic enim soletis dicere unam et veram divinitatem, ut Patris tantummodo, non etiam Filii veram et unam divinitatem dicatis. Ergo si aperte vis dicere, quia ad Scripturas me provocas, dic quod dixit evangelista Joannes: Hic est verus Deus: aut nega dictum. » Palladius dixit: « Absque Filio alius genitus non est. »
+
+번역 주석
+1. 요 17:3 및 요일 5:20 참조. 회의록에 인용된 요한복음의 라틴어 표현은 참된 주님이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-20
+
+§21
+에우세비우스 감독이 물었다. “모두의 믿음과 보편 교회의 고백대로 그리스도는 참 하나님이십니까? 아니면 그대의 견해로는 참 하나님이 아니십니까?” 팔라디우스가 말했다. “우리 하나님의 능력이십니다.” 암브로시우스 감독이 말했다. “그대는 떳떳하게 고백하지 못합니다. 그러므로 하나님의 아들을 참된 주님으로 고백하지 않는 자는 파문받을지어다.” 모든 감독이 말했다. “하나님의 아들 그리스도를 참된 주님이라고 하지 않는 자는 파문받을지어다.”
+
+Eusebius episcopus dixit: « Christus verus Deus secundum omnium fidem et catholicam professionem, an in sententia tua Deus verus non est? » Palladius dixit: « Virtus Dei nostri est. » Ambrosius episcopus dixit: « Non habes libertatem profitendi; ac per hoc anathema ei, qui non confitetur verum Dominum Filium Dei. » Omnes episcopi dixerunt: « Anathema habeatur, qui Christum Filium Dei Dominum verum non dixerit. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-21
+
+§22
+다시 다음 대목을 덧붙였다. “홀로 참되시고 홀로 불멸을 지니신 분.” 암브로시우스 감독이 물었다. “하나님의 아들은 신성에 따라 불멸을 지니고 계십니까, 그렇지 않습니까?” 팔라디우스가 말했다. “사도의 말을 인정합니까, 인정하지 않습니까? ‘왕들의 왕, 홀로 불멸을 지니신 분.’” 암브로시우스 감독이 물었다. “하나님의 아들 그리스도에 관해서는 뭐라고 합니까?” 팔라디우스가 물었다. “그리스도는 신성을 가리키는 이름입니까, 인성을 가리키는 이름입니까?”
+
+Iterum addidit: « Solum verum, solum immortalitatem habentem. » Ambrosius episcopus dixit: « Filius Dei habet immortalitatem, aut non habet secundum divinitatem? » Palladius dixit: « Apostolum admittis, an non? Rex regum, qui solus habet immortalitatem. » Ambrosius episcopus dixit: « De Christo Filio Dei quid dicis? » Palladius dixit: « Christus nomen divinum est, an humanum? »
+
+번역 주석
+1. 딤전 6:15-16 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-22
+
+§23
+에우세비우스 감독이 말했다. “육신을 취하신 신비에 따라 그리스도라 불리지만 같은 분이 하나님이시며 사람이십니다.” 팔라디우스가 말했다. “그리스도는 육신의 이름입니다. 그리스도는 사람의 이름입니다. 이제 여러분이 내게 대답하십시오.” 에우세비우스 감독이 말했다. “왜 쓸데없는 일에 시간을 끕니까? 아버지만 불멸을 지니셨다는 아리우스의 불경한 말을 읽자 그대는 그 불경에 동조하는 증언을 사도에게서 끌어왔습니다. ‘홀로 불멸을 지니시고 가까이 갈 수 없는 빛 가운데 거하시는 분.’ 그러나 뜻을 헤아려 보면 사도는 하나님이라는 이름으로 신성 전체의 존엄을 표현했습니다. 하나님이라는 이름은 아버지와 아들을 가리키기 때문입니다.” 팔라디우스가 말했다. “나도 여러분에게 물었는데 여러분은 대답하려 하지 않았습니다.”
+
+Eusebius episcopus dixit: « Secundum carnis quidem sacramentum Christus dicitur, sed idem Deus et homo est. » Palladius dixit: « Christus nomen carnis est: Christus nomen humanum est; et respondete vos mihi. » Eusebius episcopus dixit: « Quid superfluis immoraris? Cum legeretur impietas Arii, qui hoc dicit de Patre, quia solus habet immortalitatem, attulisti testimonium ad consensum impietatis Arii, ex Apostolo dicens: Qui solus habet immortalitatem, et lucem inaccessibilem habitat. Sed si intelligis, totius naturae dignitatem, in Dei nomine expressit: Siquidem in Dei nomine Pater et Filius designantur. » Palladius dixit: « Et ego vos, quod interrogavi, respondere noluistis. »
+
+번역 주석
+1. 딤전 6:16 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-23
+
+§24
+암브로시우스 감독이 말했다. “나는 그대의 견해를 분명히 묻습니다. 하나님의 아들은 하나님에게서 나신 분으로서 불멸을 지니셨습니까, 그렇지 않습니까?” 팔라디우스가 말했다. “하나님에게서 나셨기에 썩지 않으시며 육신을 통해 죽으셨습니다.” 암브로시우스 감독이 말했다. “죽은 것은 신성이 아니라 육신입니다.” 팔라디우스가 말했다. “여러분이 먼저 내게 답하십시오.” 암브로시우스 감독이 말했다. “하나님의 아들은 신성에 따라 불멸을 지니셨습니까, 그렇지 않습니까? 그대는 이미 아리우스의 고백에 따라 자신의 속임수와 술책을 드러내지 않았습니까?” 이어서 물었다. “하나님의 아들이 불멸을 지니셨다는 것을 부인하는 자를 여러분은 어떻게 생각하십니까?” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Aperte de te sententiam quaero: Filius Dei habet immortalitatem secundum generationem divinam, an non habet? » Palladius dixit: « Secundum generationem divinam incorruptibilis, et per carnem mortuus est. » Ambrosius episcopus dixit: « Non divinitas mortua est, sed caro mortua est. » Palladius dixit: « Ante vos mihi respondete. » Ambrosius episcopus dixit: « Filius Dei secundum divinitatem habet immortalitatem, an non habet? Sed et jam fraudes et insidias tuas non secundum Arii professionem prodidisti? » Et addidit: « Qui Filium Dei negat habere immortalitatem, quid vobis videtur? » Omnes episcopi dixerunt: « Anathema habeatur. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-24
+
+§25
+팔라디우스가 말했다. “하나님에게서 나신 분은 죽지 않으십니다.” 암브로시우스 감독이 말했다. “이 역시 하나님의 아들에 관해 아무것도 명확히 밝히지 않으려는 교묘한 말입니다. 나는 이렇게 말합니다. 하나님의 아들은 신성에 따라 불멸을 지니고 계십니다. 그렇지 않다면 그분의 불멸을 부인하십시오.” 팔라디우스가 물었다. “그리스도께서는 죽으셨습니까, 죽지 않으셨습니까?” 암브로시우스 감독이 말했다. “육신으로 죽으셨습니다. 우리의 영혼도 죽지 않습니다. ‘몸은 죽여도 영혼은 죽이지 못하는 자들을 두려워하지 마라’라고 기록되어 있습니다. 우리의 영혼도 죽을 수 없는데 그리스도께서 신성으로 죽으셨다고 생각합니까?” 팔라디우스가 물었다. “그대는 왜 죽음이라는 말을 꺼립니까?” 암브로시우스 감독이 말했다. “나는 전혀 꺼리지 않습니다. 그분이 나와 같은 육신으로 죽으셨다고 고백합니다. 그분을 통해 내가 죽음의 사슬에서 풀려났기 때문입니다.” 팔라디우스가 말했다. “영이 떠날 때 죽음이 일어납니다. 하나님의 아들 그리스도는 육신을 취하시고 육신을 통해 죽으셨습니다.” 암브로시우스 감독이 말했다. “그리스도께서 고난을 겪으셨다고 기록되어 있습니다. 그러므로 육신으로 고난을 겪으셨고 신성에 따라 불멸을 지니십니다. 이것을 부인하는 자는 마귀입니다.” 팔라디우스가 말했다. “나는 아리우스를 모릅니다.”
+
+Palladius dixit: « Satus divinus immortalis est. » Ambrosius episcopus dixit: « Astute et hoc, ut de Dei Filio nihil exprimas evidenter, et ego dico: Immortalitatem habet Dei Filius secundum divinitatem, aut nega quia non habet immortalitatem. » Palladius dixit: « Christus mortuus est, an non? » Ambrosius episcopus dixit: « Secundum carnem: anima nostra non moritur; scriptum est enim: Nolite timere eos qui occidunt corpus, animam autem non possunt occidere. Cum igitur anima nostra mori non possit, putas quod Christus secundum divinitatem mortuus sit? » Palladius dixit: « Mortis appellationem quare tu horres? » Ambrosius episcopus dixit: « Immo non horreo, confiteor secundum carnem meam; est enim per quem a mortis vinculis sum revinctus. » Palladius dixit: « Mortem separatio facit spiritus; nam Christus Filius Dei carnem suscepit, et per carnem mortuus est. » Ambrosius episcopus dixit: « Scriptum est Christum passum. Secundum carnem igitur passus est, secundum divinitatem habet immortalitatem. Hoc qui negat, diabolus est. » Palladius dixit: « Ego Arium non novi. »
+
+번역 주석
+1. 마 10:28 참조. 미뉴판 각주 51은 revinctus를 속박에서 풀려난 뜻으로 풀이한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-25
+
+§26
+암브로시우스 감독이 말했다. “하나님의 아들도 신성에 따라 불멸을 지니셨으니 아리우스가 틀린 말을 한 것입니다.” 이어서 물었다. “그렇다면 그가 옳게 말했습니까, 그릇되게 말했습니까?” 팔라디우스가 말했다. “나는 동의하지 않습니다.” 암브로시우스 감독이 말했다. “누구에게 동의하지 않습니까? 믿는 바를 거리낌 없이 밝히지 않는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.” 팔라디우스가 말했다. “원하는 대로 말씀하십시오. 그분의 신성은 죽지 않습니다.” 암브로시우스 감독이 물었다. “누구의 신성입니까? 아버지의 신성입니까? 아들의 신성도 그렇습니까?” 이어서 말했다. “아리우스는 불경한 말을 잔뜩 늘어놓았습니다. 이제 다른 대목으로 넘어갑시다.”
+
+Ambrosius episcopus dixit: « Ergo male dixit Arius, cum etiam Filius Dei habeat immortalitatem secundum divinitatem. » Et addidit: « Bene dixit ergo, an male? » Palladius dixit: « Non consentio. » Ambrosius episcopus dixit: « Cui non consentis? Anathema illi, qui non explicat fidei libertatem. » Omnes episcopi dixerunt: « Anathema. » Palladius dixit: « Dicite quod vultis, ejus est divinitas immortalis. » Ambrosius episcopus dixit: « Cujus, Patris, an et Filii? » Et addidit: « Multas impietates congessit Arius. Sed ad alia transeamus. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-26
+
+§27
+다음 대목을 낭독했다. “홀로 지혜로우신 분.” 팔라디우스가 말했다. “아버지는 스스로 지혜로우십니다. 그러나 아들은 지혜롭지 않습니다.” 암브로시우스 감독이 말했다. “아들 자신이 지혜이신데도 아들이 지혜롭지 않단 말입니까? 우리도 아들이 아버지에게서 나셨다고 말합니다.” 에우세비우스 감독이 말했다. “그가 방금 하나님의 아들이 지혜로우심을 부인한 것만큼 불경하고 모독적인 말이 어디 있습니까?” 팔라디우스가 말했다. “그분은 지혜라고 불리십니다. 누가 지혜를 부인할 수 있습니까?” 암브로시우스 감독이 물었다. “그분이 지혜로우십니까, 아닙니까?” 팔라디우스가 말했다. “지혜이십니다.” 암브로시우스 감독이 말했다. “지혜이시니 지혜로우시군요.” 팔라디우스가 말했다. “우리는 성경에 따라 여러분에게 답합니다.” 암브로시우스 감독이 말했다. “내가 보기에 팔라디우스는 하나님의 아들이 지혜로우시다는 것까지 부인하려 했습니다.” 에우세비우스 감독이 말했다. “하나님의 아들이 지혜로우심을 부인하는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Et recitatum est: « Solum sapientem. » Palladius dixit: « Pater a se sapit: Filius autem sapiens non est. » Ambrosius episcopus dixit: « Ergo Filius non est sapiens, cum ipse sit sapientia? Nam et nos dicimus, quia ex Patre natus est Filius. » Eusebius episcopus dixit: « Est aliquid tam impium, tam profanum, quam quod dixit sapientem Filium Dei negare? » Palladius dixit: « Sapientia dicitur, quis potest sapientiam denegare? » Ambrosius episcopus dixit: « Sapiens est, an non? » Palladius dixit: « Sapientia est. » Ambrosius episcopus dixit: « Sapiens ergo, cum sit sapientia. » Palladius dixit: « Secundum Scripturas vobis respondemus. » Ambrosius episcopus dixit: « Etiam sapientem, quantum video, Filium Dei Palladius negare conatus est. » Eusebius episcopus dixit: « Qui negat Filium Dei sapientem, anathema sit. » Omnes episcopi dixerunt, « Anathema. »
+
+번역 주석
+1. 고전 1:24 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-27
+
+§28
+에우세비우스 감독이 말했다. “세쿤디아누스도 이 물음에 답하십시오.” 세쿤디아누스가 잠자코 있자 암브로시우스 감독이 말했다. “침묵하는 사람은 판단을 유보해 두려는 것입니다.” 이어서 물었다. “아리우스가 아버지만 선하시다고 했을 때 아들을 고백했습니까, 부인했습니까?” 팔라디우스가 말했다. “우리가 ‘나는 선한 목자다’라는 말씀을 읽는데도 부인하겠습니까? 누가 하나님의 아들이 선하시다고 하지 않겠습니까?” 암브로시우스 감독이 물었다. “그러면 그리스도는 선하십니까?” 팔라디우스가 말했다. “선하십니다.” 암브로시우스 감독이 말했다. “하나님의 아들도 모든 이에게 하나님이시니 아리우스가 아버지만을 두고 그렇게 말한 것은 잘못입니다.” 팔라디우스가 말했다. “그리스도가 선하시다고 말하지 않는 쪽이 잘못 말하는 것입니다.”
+
+Eusebius episcopus dixit: « Etiam Secundianus ad hoc respondeat. » Cumque Secundianus reticeret, Ambrosius episcopus dixit: « Qui tacet, integrum vult habere judicium. » Et addidit: « Solum Patrem bonum cum dicit, Filium confessus est, an negavit? » Palladius dixit: « Legimus: Ego sum pastor bonus; et nos negamus? Quis non dicat bonum Dei Filium? » Ambrosius episcopus dixit: « Ergo bonus est Christus? » Palladius dixit: « Bonus. » Ambrosius episcopus dixit: « Male ergo Arius de solo Patre dixit, cum etiam Filius Dei Deus omnibus sit. » Palladius dixit: « Qui bonum non dicit Christum, male dicit. »
+
+번역 주석
+1. 요 10:11 참조. 미뉴판 각주 53에는 모든 이에게 선하시다는 이문도 실려 있다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-28
+
+§29
+에우세비우스 감독이 말했다. “그리스도가 선하시다고 고백합니까? 나도 선합니다. 내게도 ‘잘하였다, 선한 종아’라고 하셨고 ‘선한 사람은 자기 곳간에서 선한 것을 꺼낸다’라고 하셨습니다.” 팔라디우스가 말했다. “이미 말했습니다. 전체 공의회가 열리기까지 여러분에게 대답하지 않겠습니다.” 암브로시우스 감독이 말했다. “유다인들도 그분을 선하다고 했는데 아리우스는 하나님의 아들이 선하시다는 것을 부인합니다.” 팔라디우스가 말했다. “누가 그것을 부인할 수 있습니까?” 에우세비우스 감독이 말했다. “그러면 하나님의 아들은 선한 하나님이시군요.” 팔라디우스가 말했다. “선한 아버지가 선한 아들을 낳으셨습니다.”
+
+Eusebius episcopus dixit: « Christum bonum confiteris? Nam et ego bonus sum. Mihi dixit: Euge, serve bone, et: Homo bonus profert de thesauro suo bona ». Palladius dixit: « Jam dixi, vobis non respondeo usque ad plenum concilium. » Ambrosius episcopus dixit: « Judaei dicebant quia bonus est: et Arius negat quia Filius Dei bonus est. » Palladius dixit: « Quis potest hoc negare? » Eusebius episcopus dixit: « Bonus est ergo Deus Filius Dei. » Palladius dixit: « Bonus Pater bonum Filium genuit. »
+
+번역 주석
+1. 마 25:21 및 눅 6:45, 요 7:12 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-29
+
+§30
+암브로시우스 감독이 말했다. “우리도 그분이 선하게 낳으셨지만 신성을 따라 낳지는 않으셨습니다. 그대는 하나님의 아들을 선한 하나님이라고 합니까?” 팔라디우스가 말했다. “하나님의 아들은 선하십니다.” 암브로시우스 감독이 말했다. “보십시오. 그대는 그리스도를 선하시다고, 선한 아들이시라고 하면서도 정작 그대에게 묻고 있는 선한 하나님이시라는 말은 하지 않습니다.” 이어서 말했다. “하나님의 아들을 선한 하나님이라고 고백하지 않는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Et nos bonos genuit; sed non secundum divinitatem. Deum bonum Dei Filium dicis. » Palladius dixit: « Filius Dei bonus est. » Ambrosius episcopus dixit: « Vides ergo quia Christum bonum, bonum filium, non bonum Deum dicis; quod a te quaeritur. » Et addidit: « Qui bonum Filium Dei Deum non confitetur, anathema. » Omnes episcopi dixerunt: « Anathema. »
+
+번역 주석
+1. 창 1:31 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-30
+
+§31
+다시 낭독했다. “홀로 능력 있으신 분.” 암브로시우스 감독이 물었다. “하나님의 아들은 능력이 있으십니까, 없으십니까?” 팔라디우스가 말했다. “만물을 지으신 분에게 능력이 없겠습니까? 만물을 지으신 분의 능력이 모자라겠습니까?” 암브로시우스 감독이 말했다. “그렇다면 아리우스가 잘못 말했습니다.” 이어서 물었다. “이 점에서라도 아리우스를 단죄합니까?” 팔라디우스가 말했다. “그가 누구인지 내가 어떻게 압니까? 내 생각은 내가 그대에게 답합니다.” 암브로시우스 감독이 물었다. “주 하나님의 아들은 능력 있는 하나님이십니까?” 팔라디우스가 말했다. “능력이 있으십니다.” 암브로시우스 감독이 물었다. “선한 하나님이십니까?” 팔라디우스가 말했다. “하나님의 외아들은 능력이 있으시다고 이미 말했습니다.” 암브로시우스 감독이 말했다. “능력 있는 주님이라고 말입니다.” 팔라디우스가 말했다. “능력 있는 하나님의 아들이라고 했습니다.”
+
+Item recitavit: « Solum potentem. » Ambrosius episcopus dixit: « Potens est Filius Dei, an non? » Palladius dixit: « Qui omnia fecit, non est potens? Qui omnia fecit, minus potest? » Ambrosius episcopus dixit: « Ergo Arius male dixit. » Et addidit: « Vel in hoc damnas Arium? » Palladius dixit: « Unde scio qui sit? Ego pro me respondeo tibi. » Ambrosius episcopus dixit: « Filius Domini Dei Deus potens est? » Palladius dixit: « Potens. » Ambrosius episcopus dixit: « Deus bonus est? » Palladius dixit: « Jam dixi Filium Dei unigenitum esse potentem. » Ambrosius episcopus dixit: « Dominum potentem. » Palladius dixit: « Filium Dei potentem. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-31
+
+§32
+암브로시우스 감독이 말했다. “사람도 능력이 있습니다. ‘불의에 능한 자여, 어찌하여 악을 자랑하느냐?’라고 기록되어 있고 다른 곳에는 ‘내가 약할 그때에 나는 강합니다’라고 했습니다. 나는 그대에게 하나님의 아들 그리스도가 능력 있는 주님이심을 고백하라고 요구합니다. 부인한다면 근거를 대십시오. 나는 아버지와 아들의 능력이 하나라고 말하기에 아버지께서 능력이 있으시듯 하나님의 아들도 능력이 있으시다고 말합니다. 그런데도 하나님의 아들이 능력 있는 주님이시라고 고백하기를 망설입니까?” 팔라디우스가 말했다. “이미 말했듯이 논의에 따라 우리가 할 수 있는 만큼 여러분에게 답합니다. 여러분만 재판관이 되려 하면서 소송 당사자도 되려 합니다. 지금은 여러분에게 답하지 않겠습니다. 보편적인 전체 공의회에서 답하겠습니다.” 암브로시우스 감독이 말했다. “그리스도가 능력 있는 주님이심을 부인하는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Potentes et homines sunt; scriptum est enim: Quid gloriaris in malitia, qui potens es in iniquitate? Et alibi: Cum infirmor, tunc potens sum. Illud a te requiro, ut confitearis Dominum potentem esse Christum Dei Filium: aut si negas, astrue. Nam qui unam potentiam dico Patris et Filii, sic Filium Dei dico potentem sicut et Patrem. Dubitas ergo confiteri Dominum potentem esse Dei Filium? » Palladius dixit: « Jam dixi, secundum disputationem, prout possumus, respondemus vobis; vos enim soli vultis esse judices: vos litigatores esse vultis. Non vobis respondemus nunc, sed in concilio generali et pleno respondebimus vobis. » Ambrosius episcopus dixit: « Anathema illi, qui negat Dominum potentem Christum. » Omnes episcopi dixerunt: « Anathema. »
+
+번역 주석
+1. 시 52:1 및 고후 12:10 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-32
+
+§33
+다시 낭독했다. “홀로 능력 있으신 분, 만민의 심판자.” 팔라디우스가 말했다. “하나님의 아들이 만민의 심판자라고 합니다. 주시는 분이 계시고 받으시는 분이 계십니다.” 암브로시우스 감독이 말했다. “은혜로 주셨습니까, 본성으로 주셨습니까? 사람에게도 재판권은 주어집니다.” 팔라디우스가 물었다. “그대는 아버지가 더 크시다고 합니까, 아닙니까?” 암브로시우스 감독이 말했다. “뒤에 대답하겠습니다.” 팔라디우스가 말했다. “그대가 내게 대답하지 않으면 나도 그대에게 대답하지 않겠습니다.” 에우세비우스 감독이 말했다. “아리우스의 불경한 주장들을 차례로 단죄하기 전에는 질문할 기회를 주지 않겠습니다.” 팔라디우스가 말했다. “그대에게 답하지 않겠습니다.” 암브로시우스 감독이 물었다. “낭독한 대로 하나님의 아들이 심판자이십니까, 아니십니까?” 팔라디우스가 말했다. “그대가 내게 답하지 않으면 나는 그대를 불경한 자로 여겨 대답하지 않겠습니다.”
+
+Item recitatum est: « Solum potentem, omnium judicem. » Palladius dixit: « Omnium judicem Filium Dei. Est qui dat, est qui accipit. » Ambrosius episcopus dixit: « Per gratiam dedit, an per naturam? Et hominibus datur judicium. » Palladius dixit: « Patrem majorem dicis, an non? » Ambrosius episcopus dixit: « Postea respondebo tibi. » Palladius dixit: « Ego tibi non respondeo, si non respondes mihi. » Eusebius episcopus dixit: « Nisi impietatem Arii ex ordine damnaveris, interrogandi non tibi dabimus facultatem. » Palladius dixit: « Non tibi respondeo. » Ambrosius episcopus dixit: « Filius Dei, sicut lectum est, judex est, an non? » Palladius dixit: « Si non respondes mihi, ego tibi, ut impio, non respondeo. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-33
+
+§34
+암브로시우스 감독이 말했다. “그대는 내 신앙 고백을 알고 있습니다. 그 고백으로 답하겠습니다. 우선 아리우스의 편지를 끝까지 읽도록 합시다.” 이어서 말했다. “그대가 지금 꾀하는 이 모독도 아리우스의 편지에서 찾아볼 수 있을 것입니다.” 팔라디우스가 말했다. “내가 묻는데 여러분은 답하지 않습니까?” 에우세비우스 감독이 말했다. “우리는 하나님의 아들을 동등하신 하나님이라고 합니다.” 팔라디우스가 말했다. “그대가 재판관이고 여기 속기사들도 그대의 사람들입니다.” 암브로시우스 감독이 말했다. “그대 쪽 사람들도 원하는 대로 기록하십시오.”
+
+Ambrosius episcopus dixit: « Habes professionem meam, qua respondebo tibi, Interim perlegatur epistola Arii. » Et addidit: « In epistola Arii invenies et hoc sacrilegium, quod tu moliris. » Palladius dixit: « Ego qui interrogo, non respondetis? » Eusebius episcopus dixit: « Filium Dei Deum aequalem dicimus. » Palladius dixit: « Tu judex es, tui exceptores hic sunt. » Ambrosius episcopus dixit: « Scribant tui, qui volunt. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-34
+
+§35
+팔라디우스가 물었다. “아버지가 더 크십니까, 아닙니까?” 에우세비우스 감독이 말했다. “신성으로는 아들이 아버지와 동등하십니다. 복음서에 유다인들이 그분을 박해한 것은 안식일을 어기실 뿐 아니라 하나님을 자기 아버지라 불러 자신을 하나님과 동등하게 하셨기 때문이라고 나옵니다. 그러니 불경한 이들도 박해하면서 인정한 것을 믿는 우리가 부인할 수는 없습니다.” 암브로시우스 감독이 말했다. “또 다른 곳에는 ‘그분은 하나님의 모습으로 계시면서 하나님과 동등하심을 빼앗아 차지할 것으로 여기지 않으시고 오히려 자신을 비워 종의 모습을 취하셨으며 사람들과 같은 모습이 되어 죽기까지 순종하셨습니다’라고 했습니다.” 이어서 말했다. “하나님의 모습으로는 동등하시다는 것을 아시겠습니까? 그런데 종의 모습을 취하셨다고 합니다. 그렇다면 어떤 점에서 더 작으십니까? 당연히 종의 모습으로 그러하시지 하나님의 모습으로 그러신 것이 아닙니다.” 에우세비우스 감독이 말했다. “그분이 종의 모습으로 계실 때 종보다 못하지 않으셨듯이 하나님의 모습으로 계실 때도 하나님보다 못하실 수 없었습니다.”
+
+Palladius dixit: « Pater major est, an non? » Eusebius episcopus dixit: « Secundum divinitatem aequalis est Filius Patri. Habes in Evangelio quod Judaei persequebantur eum; quia non solum solvebat sabbatum, sed et Patrem suum dicebat Deum, aequalem se faciens Deo. Quod ergo impii persequentes confessi sunt, nos credentes negare non possumus. » Ambrosius episcopus dixit: Et alibi habes: « Qui cum esset in forma Dei, non rapinam arbitratus est esse se aequalem Deo; sed semet ipsum exinanivit, formam servi accipiens, in similitudinem hominum factus obediens usque ad mortem ». Et addidit: « Vides quia in forma Dei aequalis est? Et formam, inquit, servi accepit. In quo ergo minor est? Secundum formam utique servi, non Dei. » Eusebius episcopus dixit: « Sicut in forma servi constitutus, inferior servo non fuit: ita in forma Dei constitutus, inferior Deo esse non potuit. »
+
+번역 주석
+1. 요 5:18 및 빌 2:6-8 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-35
+
+§36
+암브로시우스 감독이 말했다. “아니면 하나님의 아들이 신성으로 더 작다고 말하십시오.” 팔라디우스가 말했다. “아버지가 더 크십니다.” 암브로시우스 감독이 말했다. “육신으로 보아 그렇습니다.” 팔라디우스가 말했다. “‘나를 보내신 분은 나보다 크시다.’ 하나님께서 보내신 것은 육신입니까, 하나님의 아들입니까?” 암브로시우스 감독이 말했다. “여러분이 성경을 변조한다는 사실을 오늘 우리가 입증합니다. 성경에는 이렇게 쓰여 있습니다. ‘내 평화를 너희에게 주고 내 평화를 너희에게 남긴다. 너희 마음이 흔들리지 않게 하여라. 나는 이 세상이 주는 방식으로 주지 않는다. 너희가 나를 사랑한다면 내가 아버지께 간다고 한 말을 기뻐할 것이다. 아버지는 나보다 크시기 때문이다.’ 그분은 ‘나를 보내신 분은 나보다 크시다’라고 하지 않으셨습니다.” 팔라디우스가 말했다. “아버지가 더 크십니다.” 암브로시우스 감독이 말했다. “성경에 무언가를 보태거나 빼는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.”
+
+Ambrosius episcopus dixit: « Aut dic quia secundum divinitatem minor est Filius Dei. » Palladius dixit: « Pater major est. » Ambrosius episcopus dixit: « Secundum carnem. » Palladius dixit: « Qui me misit, major est me. Caro missa est a Deo, aut Filius Dei? » Ambrosius episcopus dixit: « Falsari a vobis divinas Scripturas hodie comprobamus; sic enim scriptum est: Pacem meam do vobis, pacem meam relinquo vobis. Non turbetur cor vestrum: non quomodo hic mundus dat, ego do vobis. Si diligeretis me, gauderetis quia dixi, vado ad Patrem; quia Pater major me est. Non dixit: Qui me misit, major me est ». Palladius dixit: « Pater major est. » Ambrosius episcopus dixit: « Anathema illi, qui divinis Scripturis addit aliquid, aut minuit. » Omnes episcopi dixerunt: « Anathema. »
+
+번역 주석
+1. 요 14:27-28 참조. 암브로시우스는 팔라디우스가 말한 나를 보내신 분과 인용문의 아버지를 구분한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-36
+
+§37
+팔라디우스가 말했다. “아버지가 아들보다 크십니다.” 암브로시우스 감독이 말했다. “육신으로는 아들이 아버지보다 작으시고 신성으로는 아버지와 동등하십니다. 나는 하나님의 아들이 아버지와 동등하시다고 읽었습니다. 이미 제시된 본문들도 이를 증언합니다. 육신으로 더 작으시다는 말이 뭐가 놀랍습니까? 그분은 자신을 종이라고도 돌이라고도 벌레라고도 하셨고 천사들보다 작다고도 하셨습니다. ‘당신은 그를 천사들보다 조금 못하게 하셨습니다’라고 기록되어 있습니다.” 팔라디우스가 말했다. “여러분이 불경한 주장을 하고 있군요. 청중이 없이는 여러분에게 대답하지 않겠습니다.” 사비누스 감독이 말했다. “저토록 무수한 발언으로 하나님을 모독한 사람에게는 아무도 의견을 묻지 마십시오.” 팔라디우스가 말했다. “여러분에게 대답하지 않겠습니다.”
+
+Palladius dixit: « Pater major est Filio. » Ambrosius episcopus dixit: « Secundum carnem Filius minor est Patre, secundum divinitatem aequalis est Patri: legi igitur Dei Filium aequalem Patri, sicut jam et prolata exemplaria testantur. Secundum carnem autem quid miraris minorem; cum dixerit se servum, cum dixerit se lapidem, cum dixerit se vermem, cum dixerit se minorem angelis; quia scriptum est: Minorasti eum paulo minus ab angelis ». Palladius dixit: « Impie vos asserentes video: non respondemus vobis sine auditoribus. » Sabinus episcopus dixit: « Nemo requirat ab eo sententiam, qui tam innumeris sententiis blasphemavit. » Palladius dixit: « Non vobis respondemus. »
+
+번역 주석
+1. 시 22:6 및 시 8:5, 마 21:42 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-37
+
+§38
+사비누스 감독이 말했다. “모두가 이미 팔라디우스를 단죄했습니다. 아리우스의 모독은 팔라디우스의 모독에 비하면 훨씬 가볍습니다.” 팔라디우스가 일어나 밖으로 나가려 하자 그가 말했다. “팔라디우스가 일어선 것은 이미 잘못이 드러났듯이 성경의 분명한 증언들로 자신의 잘못이 밝혀지리라는 것을 알기 때문입니다. 신성으로 아들이 아버지와 동등하시다고 낭독했습니다. 하나님의 아들께는 신성에 있어서 자신보다 크신 분이 없음을 그가 알아듣게 하십시오. 이렇게 기록되어 있습니다. ‘하나님께서 아브라함에게 약속하실 때 … 자기보다 큰 분을 두고 맹세하려 해도 그런 분이 없어서 자신을 두고 맹세하셨습니다.’ 성경을 보십시오. 그분이 두고 맹세하실 만큼 그분보다 큰 이는 아무도 없습니다. 그런데 아브라함에게 친히 나타나셨다고 하는 분은 아들이십니다. 그래서 ‘아브라함은 내 날을 보고 기뻐하였다’라고도 하셨습니다.” 팔라디우스가 말했다. “아버지가 더 크십니다.” 에우세비우스 감독이 말했다. “하나님으로 말씀하실 때에는 그분보다 큰 이가 없었고 사람으로 말씀하실 때에는 그분보다 큰 이가 있었습니다.”
+
+Sabinus episcopus dixit: « Ab omnibus jam damnatus est Palladius: Arii blasphemiae multo minores sunt quam Palladii. Et cum Palladius surrexisset, atque foras exire voluisset: Ideo, inquit surrexit Palladius, quoniam apertis Scripturarum testimoniis convincendum esse se cernit, sicut jam convictus est; sic enim lectum est, secundum divinitatem quod aequalis Patri Filius sit. Accipiat autem quia Filius Dei secundum divinitatem majorem non habet. Scriptum est: Abrahae cum repromisisset Deus... quoniam nullum alium habebat majorem, per quem juraret, juravit per semet ipsum. Vides igitur Scripturam, quia nullum alium majorem habet, per quem juraret. Filius autem est, de quo dicitur quoniam ipse visus est Abrahae; unde et ait: Abraham diem meum vidit, et gavisus est. » Palladius dixit: « Pater major est. » Eusebius episcopus dixit: « Quando ut Deus locutus est, majorem non habuit: quando ut homo locutus, majorem habuit. »
+
+번역 주석
+1. 히 6:13 및 요 8:56 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-38
+
+§39
+팔라디우스가 말했다. “아버지가 아들을 낳으셨습니다. 아버지가 아들을 보내셨습니다.” 암브로시우스 감독이 말했다. “아들이 신성으로 아버지와 동등하시다는 것을 부인하는 자는 파문받을지어다.” 모든 감독이 말했다. “파문받을지어다.” 팔라디우스가 말했다. “아들은 아버지께 복종하십니다. 아들은 아버지의 명령을 지키십니다.” 암브로시우스 감독이 말했다. “육신을 따라 복종하십니다. 그대도 ‘아버지께서 이끌어 주지 않으시면 아무도 내게 오지 못한다’라는 말씀을 읽은 기억이 있을 것입니다.” 사비누스 감독이 말했다. “신성에 따라 아버지께 복종하시는지 아니면 육신을 취하셨기에 복종하시는지 말해 보십시오.”
+
+Palladius dixit: « Pater genuit Filium, Pater misit Filium. » Ambrosius episcopus dixit: « Anathema illi, qui negat Filium secundum divinitatem aequalem Patri. » Omnes episcopi dixerunt: « Anathema. » Palladius dixit: « Filius subjectus Patri, Filius praecepta Patris custodit. » Ambrosius episcopus dixit: « Subjectus secundum carnis rationem. Caeterum et ipse meministi quia legisti: Nemo venit ad me nisi quem Pater attraxerit ». Sabinus episcopus dixit: « Dicat si secundum divinitatem subjectus est Patri, an secundum incarnationem? »
+
+번역 주석
+1. 요 6:44 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-39
+
+§40
+팔라디우스가 말했다. “그렇다면 아버지가 더 크십니다.” 암브로시우스 감독이 말했다. “다른 곳에는 또 ‘하나님은 신실하시며 여러분은 그분을 통해 그 아들과 사귀도록 부르심을 받았습니다’라고 기록되어 있습니다. 나는 하나님의 아들이 취하신 육신에 따라 아버지가 더 크시다고 말합니다. 신성을 두고 하는 말이 아닙니다.” 팔라디우스가 말했다. “그러면 하나님의 아들을 어떻게 비교한다는 말입니까? 육신이 ‘하나님은 나보다 크시다’라고 말할 수 있습니까? 거기 육신이 있었다고 해서 말한 쪽이 육신입니까, 아니면 신성입니까?” 암브로시우스 감독이 말했다. “영혼이 없는 육신은 말하지 못합니다.” 에우세비우스 감독이 말했다. “하나님께서 육신 안에서 육신을 따라 ‘어찌하여 사람인 나를 박해하느냐?’라고 말씀하셨습니다. 누가 이 말씀을 하셨습니까?” 팔라디우스가 말했다. “하나님의 아들입니다.” 암브로시우스 감독이 말했다. “그러니 하나님의 아들은 신성으로는 하나님이시고 육신으로는 사람이십니다.” 팔라디우스가 말했다. “육신을 취하셨습니다.” 에우세비우스 감독이 말했다. “그렇다면 사람의 말을 쓰셨군요.” 팔라디우스가 말했다. “사람의 육신을 취하셨습니다.”
+
+Palladius dixit: « Ergo Pater major est. » Ambrosius episcopus dixit: « Et alibi scriptum est: Fidelis Deus, per quem vocati estis in communionem Filii ejus. Ego dico Patrem majorem esse secundum carnis assumptionem, quam suscepit Filius Dei, non secundum divinitatem. » Palladius dixit: « Quae enim comparatio est Filii Dei? Et caro potest dicere: Deus me major est? Caro loquebatur, aut divinitas; quia ibi erat caro? » Ambrosius episcopus dixit: « Caro sine anima non loquitur. » Eusebius episcopus dixit: « Deus in carne loquebatur secundum carnem, quando dicebat: Quid me persequimini hominem? Quis hoc dixit? » Palladius dixit: « Filius Dei. » Ambrosius episcopus dixit: « Deus ergo Filius Dei est secundum divinitatem, et homo est secundum carnem. » Palladius dixit: « Carnem suscepit. » Eusebius episcopus dixit: « Ergo humanis verbis usus est. » Palladius dixit: « Carnem humanam suscepit. »
+
+번역 주석
+1. 고전 1:9 및 요 8:40 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-40
+
+§41
+암브로시우스 감독이 말했다. “사도가 복종하셨다고 한 것은 육신에 따른 말이지 신성에 따른 말이 아니라고 그가 밝히게 하십시오. ‘자신을 낮추시어 죽기까지 순종하셨다’라고 기록되어 있습니다. 그렇다면 그분은 무엇으로 죽음을 맛보셨습니까?” 팔라디우스가 말했다. “자신을 낮추셨기 때문입니다.” 암브로시우스 감독이 말했다. “낮아지고 복종한 것은 신성이 아니라 육신입니다.” 이어서 물었다. “아리우스가 완전한 피조물이라고 한 것은 옳습니까, 그릅니까?” 팔라디우스가 말했다. “권한이 없는 그대에게는 대답하지 않겠습니다.” 암브로시우스 감독이 말했다. “원하는 바를 고백하십시오.” 팔라디우스가 말했다. “여러분에게 대답하지 않겠습니다.”
+
+Ambrosius episcopus dixit: « Dicat quia non secundum divinitatem Apostolus dixit subjectum, sed secundum carnem; scriptum est enim: Humiliavit semetipsum, factus obediens usque ad mortem. In quo ergo mortem gustavit? » Palladius dixit: « Quia se humiliavit. » Ambrosius episcopus dixit: « Non divinitas, sed caro humiliata est atque subjecta. » Et addidit: « Creaturam perfectam bene dixit Arius, an male dixit? » Palladius dixit: « Ego tibi non respondeo auctoritatem non habenti. » Ambrosius episcopus dixit: « Profitere quod vis? » Palladius dixit: « Non respondeo vobis. »
+
+번역 주석
+1. 빌 2:8 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-41
+
+§42
+사비누스 감독이 말했다. “아리우스를 대신해서도 답하지 않고 질문에도 답하지 않습니까?” 팔라디우스가 말했다. “나는 아리우스를 대신해 답한 적이 없습니다.” 사비누스 감독이 말했다. “그대는 하나님의 아들이 능력 있으심을 부인하고 참 하나님이심을 부인하기까지 그를 대신해 답했습니다.” 팔라디우스가 말했다. “내가 불경하다고 고발하는 그대를 재판관으로 받아들일 수 없습니다.” 사비누스 감독이 말했다. “우리에게 회의를 열라고 강권한 것은 그대입니다.” 팔라디우스가 말했다. “여러분의 잘못을 밝히려고 회의를 열라고 했습니다. 왜 황제를 속였습니까? 전체 공의회가 열리지 않도록 속임수를 썼습니다.” 암브로시우스 감독이 말했다. “아리우스의 불경한 주장들을 낭독할 때 그 불경에 동조한 그대의 불경도 같이 단죄되었습니다. 그대는 편지를 읽는 도중에 자기가 원하는 본문을 제시하겠다고 했습니다. 아들이 어떤 뜻으로 아버지가 더 크다고 하셨는지 그대에게 답했습니다. 육신을 취하셨다는 점에서 아버지가 그분보다 더 크십니다. 그대는 하나님의 아들이 복종하신다는 말도 제시했습니다. 이 점에서도 하나님의 아들이 육신으로 복종하시며 신성으로 복종하시는 것은 아니라고 답했습니다. 우리의 고백을 들었으니 이제 나머지도 들으십시오. 그대에게 답을 주었으니 이제 낭독하는 내용에 대해 답하십시오.”
+
+Sabinus episcopus dixit: « Pro Ario non respondes, ad interrogata non respondes? » Palladius dixit: « Pro Ario ego non respondi. » Sabinus episcopus dixit: « Usque adeo respondisti, ut Filium Dei negares potentem, negares verum Deum. » Palladius dixit: « Ego te judicem non patior, quem impietatis arguo. » Sabinus episcopus dixit: « Ipse nos coegisti sedere. » Palladius dixit: « Mandavi ut sederetis, ut arguerem vos. Quare subripuistis imperatori? Ut plenum concilium non esset, obripuistis. » Ambrosius episcopus dixit: « Cum Arii impietates legerentur, et impietas tua pariter condemnata est, quae consensit Arianae impietati. Placuit tibi in epistola media lectionem proponere, quam volebas: responsum tibi est quemadmodum Filius Patrem majorem dixerit, eo quod secundum carnis susceptionem Pater major est eo. Proposuisti etiam subjectum esse Filium Dei; et in hoc responsum tibi est, quia subjectus Filius Dei secundum carnem est, non secundum divinitatem. Habes professionem nostram, nunc audi caetera. Quoniam tibi responsum est, responde ad ea, quae leguntur. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-42
+
+§43
+팔라디우스가 말했다. “그대에게 대답하지 않겠습니다. 내가 한 말은 하나도 기록되지 않았고 여러분의 말만 기록되고 있습니다. 여러분에게 대답하지 않겠습니다.” 암브로시우스 감독이 말했다. “모든 말이 기록되는 것을 그대가 보고 있습니다. 이미 기록된 것만으로도 그대의 불경을 입증하고 남습니다.” 이어서 물었다. “그대는 그리스도를 피조물이라고 합니까, 아니라고 합니까?” 팔라디우스가 말했다. “대답하지 않겠습니다.” 암브로시우스 감독이 말했다. “한 시간 전 아직 회의록을 작성하기 전에 아리우스가 그리스도를 피조물이라고 한 대목을 읽었을 때 그대는 부인했습니다. 그 불신앙을 단죄할 기회를 주자 그대는 마다했습니다. 이제라도 그리스도께서 아버지에게서 나셨는지 아니면 창조되셨는지 말하십시오.” 팔라디우스가 말했다. “여러분이 좋다면 우리 속기사들도 오게 하고 그렇게 해서 모든 발언을 받아쓰게 합시다.” 사비누스 감독이 말했다. “자기 속기사들을 데려오게 하십시오.” 팔라디우스가 말했다. “전체 공의회에서 여러분에게 대답하겠습니다.”
+
+Palladius dixit: « Non tibi respondeo; quia quaecumque ego dixi, non sunt scripta: vestra tantummodo scribuntur verba: non vobis respondeo. » Ambrosius episcopus dixit: « Omnia vides scribi. Denique quae scripta sunt, abundant ad tuae impietatis indicium. » Et addidit: « Creaturam dicis Christum, an negas? » Palladius dixit: « Non respondeo. » Ambrosius episcopus dixit: « Ante horam citra actam, cum legeretur quia Arius dixit creaturam Christum, negasti: oblatum est tibi, ut damnares perfidiam, noluisti: vel nunc dic utrum natus ex Patre Christus sit, an creatus? » Palladius dixit: « Si vultis, exceptores nostri veniant, et sic totum excipiatur. » Sabinus episcopus dixit: « Adducat suos exceptores. » Palladius dixit: « Pleno concilio vobis respondebimus. »
+
+번역 주석
+1. 2절의 회의록 작성 결정에 앞선 토론을 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-43
+
+§44
+암브로시우스 감독이 말했다. “아탈루스는 니케아 공의회의 결의문에 서명했습니다. 지금 공의회에 왔으니 그 사실을 부인해 보라고 하십시오. 니케아 공의회의 결의문에 서명했는지 하지 않았는지 오늘 밝히게 하십시오.” 아탈루스가 잠자코 있자 암브로시우스 감독이 말했다. “아탈루스 장로는 아리우스파에 속해 있지만 발언권이 있습니다. 자기 감독 아그리피누스 아래에서 니케아 공의회의 결의문에 서명했는지 하지 않았는지 자유롭게 밝히게 하십시오.” 아탈루스가 말했다. “그대는 내가 이미 여러 차례 단죄되었다고 말했습니다. 그대에게 대답하지 않겠습니다.” 암브로시우스 감독이 물었다. “니케아 공의회의 결의문에 서명했습니까, 하지 않았습니까?” 아탈루스가 말했다. “그대에게 대답하지 않겠습니다.”
+
+Ambrosius episcopus dixit: « Attalus in tractatu Nicaeni concilii subscripsit. Neget factum, quia venit ad concilium. Dicat hodie utrum subscripserit in tractatu Nicaeni concilii, an non. » Cumque Attalus reticeret, Ambrosius episcopus dixit: « Attalus presbyter licet inter Arianos sit, tamen habet auctoritatem loquendi: libere profiteatur utrum subscripserit in tractatu Nicaeni concilii sub episcopo suo Agrippino, an non. » Attalus dixit: « Jam dixisti me aliquoties damnatum: non tibi respondeo. » Ambrosius episcopus dixit: « Subscripsisti in tractatu concilii Nicaeni, an non? » Attalus dixit: « Non tibi respondeo. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-44
+
+§45
+팔라디우스가 물었다. “여러분은 지금 모든 문제를 충분히 논의하고 싶습니까, 아닙니까?” 크로마티우스 장로가 말했다. “그대는 그분이 피조물이라는 말은 부인하지 않았고 능력이 있으시다는 것은 부인했습니다. 보편 교회의 신앙이 고백하는 것을 모두 부인했습니다.” 사비누스 감독이 말했다. “아탈루스가 니케아 공의회의 결의문에 서명하고도 지금은 대답하려 하지 않는다는 사실을 우리가 증언합니다. 여러분 모두 어떻게 생각하십니까?” 아탈루스가 잠자코 있자 암브로시우스 감독이 말했다. “니케아 공의회의 결의문에 서명했는지 하지 않았는지 말하게 하십시오.”
+
+Palladius dixit: « Modo vultis tractatum plenum haberi, an non? » Chromatius presbyter dixit: « Creaturam non negasti, potentem negasti. Omnia negasti, quae fides catholica profitetur. » Sabinus episcopus dixit: « Testes sumus nos Attalum subscripsisse in concilio Nicaeno, et nunc nolle respondere. Quid cunctis videtur? » Cumque Attalus reticeret, Ambrosius episcopus dixit: « Dicat utrum subscripserit in tractatu concilii Nicaeni, an non? »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-45
+
+§46
+팔라디우스가 말했다. “여러분의 속기사와 우리 속기사를 세우고 모두 기록하게 합시다.” 발레리아누스 감독이 말했다. “그대가 한 말과 부인한 내용은 이미 다 기록했습니다.” 팔라디우스가 말했다. “원하는 대로 말하십시오.” 암브로시우스 감독이 말했다. “이미 여러 차례 단죄된 팔라디우스가 더 자주 단죄되기를 바라니 그가 단죄하기를 거부한 아리우스의 편지를 읽겠습니다. 여러분의 생각을 밝혀 주십시오.” 모든 감독이 말했다. “읽어 주십시오.” “겉보기로만 태어나신 것이 아니라”라는 구절과 그 뒤를 낭독했다. 암브로시우스 감독이 말했다. “더 크시다는 말에 대해서도 답했고 복종하신다는 말에 대해서도 답했습니다. 이제 그대도 대답하십시오.”
+
+Palladius dixit: « Exceptor vester et noster stent, et omnia scribant. » Valerianus episcopus dixit: « Jam quae dixisti, et quae negasti, scripta sunt omnia. » Palladius dixit: « Dicite quod vultis. » Ambrosius episcopus dixit: « Quia saepius vult damnari Palladius, qui jam frequenter damnatus est, lego epistolam Arii, quam ille noluit condemnare: profitemini quid vobis videtur? » Omnes episcopi dixerunt: « Legatur. » Et recitata est: « Nato autem non putative, » et reliqua. Ambrosius episcopus dixit: « Respondi tibi de majore, respondi tibi et de subjecto: nunc et ipse responde. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-46
+
+§47
+팔라디우스가 말했다. “주일이 지난 뒤 청중이 오지 않으면 대답하지 않겠습니다.” 암브로시우스 감독이 말했다. “그대는 논의하러 왔습니다. 그러나 내가 그대 앞에 내놓은 아리우스의 편지를 보고 나니 단죄하기는 싫고 옹호할 수도 없습니다. 그래서 지금 달아나려 하고 말꼬리를 잡는 것입니다. 내가 그 편지를 한 대목씩 빠짐없이 읽겠습니다. 그리스도가 창조되었다고 생각합니까? 그분이 존재하지 않던 때가 있었습니까? 아니면 하나님의 외아들은 언제나 계셨습니까? 아리우스의 편지를 듣고 나서 단죄하든지 옳다고 인정하든지 하십시오.”
+
+Palladius dixit: « Non respondebo nisi auditores veniant post Dominicam diem. » Ambrosius episcopus dixit: « Veneras tractaturus, sed posteaquam objeci tibi, vidisti epistolam Arii, quam damnare noluisti, asserere autem non potes; idcirco nunc refugis et cavillaris. Plenarie ipsam recito ad singula. Dic utrum Christus creatus videatur; an fuit, quando non fuit: an vero semper fuit unigenitus Dei Filius? Cum Arii epistolam audieris, aut damna, aut proba. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-47
+
+§48
+팔라디우스가 말했다. “내가 그대를 불경하다고 고발하는데 그대를 재판관으로 삼을 수는 없습니다. 그대는 법을 어겼습니다.” 사비누스 감독이 말했다. “우리 형제요 동료 사제인 암브로시우스가 어떤 불경을 저질렀다고 고발하는지 말하십시오.” 팔라디우스가 말했다. “이미 말했습니다. 전체 공의회에서 청중이 있는 가운데 대답하겠습니다.” 암브로시우스 감독이 말했다. “나는 내 형제들의 모임에서 반박을 받고 잘못이 드러나기를 바랍니다. 그러니 내가 무슨 불경한 말을 했는지 말하십시오. 경건한 신앙을 옹호하는 내가 그대에게는 불경해 보이는군요.” 사비누스 감독이 말했다. “그렇다면 아리우스의 모독을 폭로하는 사람이 그대에게는 불경해 보입니까?”
+
+Palladius dixit: « Cum impietatis te arguam, te judice non utor. Transgressor es. » Sabinus episcopus dixit: « Quas impietates objicis fratri nostro et consacerdoti nostro Ambrosio, dicito. » Palladius dixit: « Jam vobis dixi, pleno concilio respondebo, et praesentibus auditoribus. » Ambrosius episcopus dixit: « In consessu fratrum meorum cupio confutari et redargui. Quae igitur impie dixerim, dicito: sed impius tibi videor, qui pietatem astruo. » Sabinus episcopus dixit: « Ergo impius tibi videtur, qui Arii blasphemias arguit? »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-48
+
+§49
+팔라디우스가 말했다. “나는 하나님의 아들이 선하시다는 것을 부인하지 않았습니다.” 암브로시우스 감독이 물었다. “그러면 그리스도를 선한 하나님이라고 합니까?” 팔라디우스가 말했다. “여러분에게 대답하지 않겠습니다.” 발레리아누스 감독이 말했다. “팔라디우스를 너무 몰아붙이지 마십시오. 그는 우리가 말하는 진리를 솔직하게 고백할 수 없습니다. 두 겹의 모독으로 양심이 혼란에 빠졌습니다. 포티누스파에게 안수를 받았고 그들과 같이 단죄되었습니다. 이제 더욱 철저히 단죄될 것입니다.” 팔라디우스가 말했다. “그것을 입증하십시오.” 사비누스 감독이 말했다. “자기를 세운 이들을 따르지 않았다면 그리스도가 참되심을 부인할 수 없었을 것입니다.”
+
+Palladius dixit: « Ego non negavi bonum Filium Dei. » Ambrosius episcopus dixit: « Dicis ergo Christum Deum bonum? » Palladius dixit: « Non vobis respondeo. » Valerianus episcopus dixit: « Nolite multum adigere Palladium, non potest vera nostra simpliciter confiteri. Ipsius enim conscientia duplici blasphemia confusa est; nam a Photinianis est ordinatus, et cum ipsis est damnatus: et nunc plenius damnabitur. » Palladius dixit: « Hoc proba. » Sabinus episcopus dixit: « Non aliter poterat Christum verum negare, nisi auctores suos sequeretur. »
+
+번역 주석
+1. 포티누스파가 팔라디우스에게 안수했다는 말은 발레리아누스의 주장이다. 팔라디우스는 증거를 요구한다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-49
+
+§50
+암브로시우스 감독이 말했다. “그대는 나를 불경하다고 고발했습니다. 그것을 입증하십시오.” 팔라디우스가 말했다. “우리의 신앙 진술서를 가져오겠습니다. 가져오면 그때 토론합시다.” 암브로시우스 감독이 말했다. “아리우스의 불경을 단죄하십시오.” 팔라디우스가 잠자코 있자 에우세비우스 감독이 말했다. “쓸데없는 일로 시간을 끌고 있습니다. 팔라디우스는 아리우스가 한 저 많은 불경한 말을 단죄하려 하지 않았습니다. 오히려 옹호하여 자기 신앙으로 고백했습니다. 아리우스를 단죄하지 않는 자는 그와 같으니 마땅히 이단자라 불러야 합니다.” 모든 감독이 말했다. “우리 모두 팔라디우스에게 파문을 선언합니다.”
+
+Ambrosius episcopus dixit: « Objecisti me esse impium, hoc proba. » Palladius dixit: « Expositionem nostram afferemus; cum autem attulerimus, tunc disputatio habebitur. » Ambrosius episcopus dixit: « Damna impietatem Arii. » Cum reticeret Palladius, Eusebius episcopus dixit: « Superfluis immoratur. Tot impietates Arii Palladius noluit condemnare, immo potius asserendo confessus est. Hunc qui non damnat, similis illius est, et haereticus jure dicendus est. » Omnes episcopi dixerunt: « A nobis omnibus anathema sit Palladio. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-50
+
+§51
+암브로시우스 감독이 말했다. “팔라디우스, 아리우스의 글에서 남은 부분을 읽어도 좋겠습니까?” 팔라디우스가 말했다. “청중을 불러 주십시오. 양쪽 속기사들도 오게 하십시오. 청중이 없다면 여러분은 재판관이 될 수 없습니다. 양쪽에서 발언을 들을 사람들이 오지 않으면 우리는 여러분에게 대답하지 않겠습니다.” 암브로시우스 감독이 물었다. “어떤 청중을 원합니까?” 팔라디우스가 말했다. “여기에는 명망 있는 분들이 많습니다.” 사비누스 감독이 물었다. “그토록 많은 모독을 하고 나서 청중을 요구합니까?” 암브로시우스 감독이 말했다. “사제들이 평신도를 재판해야지 평신도들이 사제를 재판해서는 안 됩니다. 그래도 그대가 누구를 재판관으로 원하는지 말해 보십시오.” 팔라디우스가 말했다. “청중이 오게 하십시오.” 크로마티우스 장로가 말했다. “사제들이 내린 단죄는 그대로 두고 지금이라도 팔라디우스 쪽의 기록까지 온전히 낭독하면 어떻겠습니까?”
+
+Ambrosius episcopus dixit: « Acquiescis, Palladi, ut caetera legantur Arii. » Palladius dixit: « Date auditores: veniant et ex utraque parte exceptores. Non potestis esse judices, si auditores non habuerimus; et nisi ex utraque parte venerint, qui audiant, non vobis respondemus. » Ambrosius episcopus dixit: « Quos quaeris auditores? » Palladius dixit: « Sunt hic viri honorati multi. » Sabinus episcopus dixit: « Post tot blasphemias auditores petis? » Ambrosius episcopus dixit: « Sacerdotes de laicis judicare debent, non laici de sacerdotibus. Sed tamen quos judices petas, dicito. » Palladius dixit: « Auditores veniant. » Chromatius presbyter dixit: « Salva condemnatione sacerdotali, quin et qui Palladii sunt, etiam nunc in pleno legantur. »
+
+번역 주석
+1. 청중으로 옮긴 auditores는 이 대목에서 양쪽의 말을 듣고 판단할 사람들을 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-51
+
+§52
+팔라디우스가 말했다. “그들에게는 발언이 허용되지 않습니다. 청중과 양쪽 속기사들이 오게 하십시오. 그러면 이들이 보편 공의회에서 여러분에게 대답할 것입니다.” 암브로시우스 감독이 말했다. “그가 여러 가지 불경을 저지르다 적발되었어도 사제직을 자기 권리라고 주장하는 자가 평신도들에게 단죄된 것으로 보인다면 우리로서는 부끄러운 일입니다. 평신도들을 재판해야 할 쪽은 오히려 사제들인데 그가 평신도들의 판결을 기다린다는 바로 이 점으로도 그를 단죄해야 합니다. 오늘 우리가 팔라디우스의 입으로 들은 고백과 그가 단죄하기를 거부한 내용을 근거로 나는 그가 사제직에 합당하지 않으며 그 직을 잃어야 한다고 선고합니다. 그 자리에 보편 교회의 신앙을 따르는 사람을 안수하여 세우도록 합시다.” 모든 감독이 말했다. “팔라디우스는 파문받을지어다.”
+
+Palladius dixit: « Non permittuntur loqui. Auditores veniant, et ex utraque parte exceptores, et respondebunt vobis hi in concilio generali. » Ambrosius episcopus dixit: « Etsi in multis impietatibus deprehensus sit, erubescemus tamen, ut videatur qui sacerdotium sibi vindicat, a laicis esse damnatus: ac per hoc quoque et in hoc ipso damnandus est, qui laicorum exspectat sententiam; cum magis de laicis sacerdotes debeant judicare. Juxta ea quae hodie audivimus Palladium profitentem, et juxta ea quae condemnare noluit, pronuntio illum sacerdotio indignum et carendum, ut in loco ejus catholicus ordinetur. » Omnes episcopi dixerunt: « Anathema Palladio. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-52
+
+§53
+암브로시우스 감독이 말했다. “지극히 자비로우신 그리스도인 황제께서는 이 사건을 사제들의 판단에 맡기시면서 ‘그들 자신을 논쟁의 중재자로 세웠다’라고 말씀하셨습니다. 그러므로 성경을 해석할 판단권이 우리에게 맡겨진 것으로 보이니 팔라디우스를 단죄합시다. 그는 불경한 아리우스의 주장을 단죄하지 않으려 했고 자신도 하나님의 아들이 영원하시다는 사실과 그 밖에 회의록에 실린 내용들을 부인했습니다. 그러니 그는 파문받을지어다.” 모든 감독이 말했다. “우리 모두 그를 단죄합니다. 그는 파문받을지어다.”
+
+Ambrosius episcopus dixit: « Imperator clementissimus et christianus sacerdotum judicio causam, et ut ipsi arbitri essent altercationis, inquit, constituissemus. Quoniam igitur nobis judicium videtur delatum interpretes esse Scripturarum, condemnemus Palladium, qui impii Arii noluit damnare sententiam: et quia ipse Filium Dei sempiternum, et caetera quae actis inhaerent, negavit. Ergo anathema habeatur. » Omnes episcopi dixerunt: « Omnes condemnamus eum, anathema habeatur. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-53
+
+§54
+암브로시우스 감독이 말했다. “여기 계신 분들은 모두 그리스도인이며 하나님께 인정받은 형제들이요 우리 동료 사제들입니다. 저마다 자기 의견을 말해 주십시오.” 발레리아누스 감독이 말했다. “내 생각에 아리우스를 옹호하는 사람은 아리우스파입니다. 그의 모독을 단죄하지 않는 자는 자신이 모독자입니다. 그러므로 이런 사람은 사제들의 사귐에서 제외되어야 한다고 판단합니다.” 팔라디우스가 말했다. “장난을 시작했으니 계속하십시오. 동방 공의회 없이는 여러분에게 대답하지 않겠습니다.”
+
+Ambrosius episcopus dixit: « Quoniam omnes consistunt viri christiani, et Deo probati fratres, et consacerdotes nostri, dicat unusquisque quid sibi videatur. » Valerianus episcopus dixit: « Mihi quidem videtur, quia qui Arium defendit, Arianus est: qui blasphemias ejus non condemnat, ipse blasphemus est; ideoque hujusmodi hominem a consortio sacerdotum censeo esse alienum. » Palladius dixit: « Coepistis ludere, ludite. Sine concilio orientali vobis non respondemus. »
+
+번역 주석
+1. 여기서부터 감독들이 개별 의견을 밝힌다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-54
+
+§55
+시르미움의 아네미우스 감독이 말했다. “아리우스파의 이단설을 단죄하지 않는 자는 누구든지 아리우스파일 수밖에 없습니다. 그러므로 이 사람도 우리와의 사귐에서 제외되고 다시 사제들의 모임에서 쫓겨났다고 판단합니다.” 아라우시오의 콘스탄티우스 감독이 말했다. “아리우스의 불경한 주장들을 우리 선조들이 오래전 니케아 공의회에서 단죄했습니다. 그런데 오늘 그 주장들을 하나씩 읽자 그의 제자 팔라디우스는 하나하나 옳다고 인정했습니다. 하나님의 아들을 피조물이라고 고백하여 아들이 아버지 하나님과 무관하다고 하면서도 부끄러워하지 않았습니다. 시간 안에서 존재하기 시작했다고 말하여 참된 주님이심을 부인합니다. 나는 팔라디우스를 영구히 단죄해야 한다고 판단합니다.”
+
+Anemius episcopus Sirmiensis dixit: « Quicumque haereses Arianas non condemnat, Arianus sit necesse est. Hunc igitur alienum etiam a nostra communione, et sacerdotali coetu denuo privatum esse censemus. » Constantius episcopus Arausicus dixit: « Palladium Arii discipulum, cujus impietates jam olim damnatae sunt a patribus nostris in concilio Nicaeno, et nunc hodie probatae, cum recenserentur, a Palladio singulae; quia non confusus est dum Dei filium a Deo Patre esse alienum, cum creaturam confitetur: cum temporalem coepisse dicit, Dominum verum negat, in sempiternum censeo esse damnandum. »
+
+번역 주석
+1. 아라우시오의 감독 이름은 이곳에서 Constantius, 76절에서는 Constantinus로 적혀 있다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-55
+
+§56
+유스투스 감독이 말했다. “팔라디우스는 아리우스의 모독을 단죄하려 하지 않고 오히려 그것을 자기 신앙으로 고백하는 듯합니다. 더는 그를 사제라 부를 수도 감독으로 셈할 수도 없다고 판단합니다.” 티키눔의 에벤티우스 감독이 말했다. “나는 아리우스의 불경을 단죄하려 하지 않은 팔라디우스가 사제들과의 사귐에서 영구히 제외되었다고 봅니다.”
+
+Justus episcopus dixit: « Palladium, qui blasphemias Arii damnare noluit, sed etiam magis has confiteri videtur, censeo ulterius sacerdotem dici non posse, nec inter episcopos deputari. » Eventius episcopus Ticiniensis dixit: « Palladium, qui impietatem Arii damnare noluit, arbitror a consortio sacerdotali in perpetuum esse remotum. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-56
+
+§57
+트리덴툼의 아분단티우스 감독이 말했다. “팔라디우스는 명백한 모독을 옹호하므로 아퀼레이아 공의회가 자기를 단죄했음을 알아야 합니다.” 보노니아의 에우세비우스 감독이 말했다. “아리우스가 마귀의 필치로 써 놓은 불경한 말들은 귀에 담아서도 안 되는 것들이었습니다. 그런데 팔라디우스는 단죄하기를 거부했을 뿐 아니라 하나님의 아들이 참된 주님, 선한 주님, 지혜로운 주님, 영원한 주님이심을 부인하여 그 말들을 옹호하고 나섰습니다. 나의 견해로도 보편 교회에 속한 모든 이의 판단으로도 사제단이 그를 단죄한 것은 정당합니다.”
+
+Abundantius episcopus Tridentinus dixit: « Cum evidentes blasphemias Palladius defendat, damnatum se ex concilio Aquileiensi cognoscat. » Eusebius episcopus Bononiensis dixit: « Quia impietates Arii diabolico stylo conscriptas, quas non licebat nec ad aures admittere, Palladius non solum noluit condemnare; sed et earum exstitit assertor, negando Filium Dei Dominum verum, Dominum bonum, Dominum sapientem, Dominum sempiternum, hunc a coetu sacerdotali, et mea sententia et omnium catholicorum judicio arbitror jure esse damnatum. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-57
+
+§58
+플라켄티아의 사비누스 감독이 말했다. “아리우스파의 불신앙을 조장하는 팔라디우스가 복음과 사도들의 가르침을 거스르는 그 불경까지도 고수한다는 사실이 모두에게 드러났습니다. 그러니 공의회 전체가 그에게 내린 판결은 정당합니다. 미천한 나의 판단으로도 그는 다시 사제직을 잃었으니 이 거룩한 모임에서 마땅히 쫓겨나야 합니다.” 아프리카 대표 펠릭스와 누미디우스가 말했다. “아퀼레이아 공의회에서 팔라디우스가 속해 있음이 드러난 그 아리우스 이단의 분파는 파문받을지어다. 우리는 니케아 공의회의 진리에 맞서는 자들도 단죄합니다.”
+
+Sabinus episcopus Placentinus dixit: « Quoniam cunctis patefactum est, Palladium, qui Arianae perfidiae auctor est, etiam ejus impietatem tenere, quae contra evangelica et apostolica instituta venit, justa in eum totius concilii illata sententia est, qui meae licet parvitatis sententia sacerdotio denuo privatus, ex hoc sacrosancto coetu jure pellatur. » Felix et Numidius legati Afrorum dixerunt: « Arianae heresis sectae in qua in Aquileiensi synodo Palladius declaratus est, anathema. Sed et eos qui contra veritatem Nicaenae synodi repugnantes sunt, condemnamus. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-58
+
+§59
+베르켈리의 리메니우스 감독이 말했다. “아리우스의 가르침이 여러 번 단죄되었다는 사실은 명백합니다. 그런데 팔라디우스는 이 거룩한 아퀼레이아 공의회에 출석하고도 자신을 바로잡거나 고치려 하지 않았습니다. 오히려 비난받아 마땅한 가르침을 옳다고 인정하고 스스로 따른다고 공개적으로 고백한 불신앙으로 자신을 더럽혔습니다. 나도 그가 사제들과의 사귐에서 제외되어야 한다는 의견을 밝힙니다.” 에모나의 막시무스 감독이 말했다. “팔라디우스는 아리우스의 모독을 단죄하려 하지 않고 오히려 직접 고백했습니다. 그가 받은 단죄가 정당하고 마땅하다는 것을 하나님께서도 아시며 신자들의 양심도 그를 단죄했습니다.”
+
+Limenius episcopus Vercellensis dixit: « Arianam doctrinam saepe esse damnatam manifestum est; et ideo Palladius conventus in hac sacra synodo Aquileiensi, quia noluit se corrigere vel emendare: sed magis probavit reprehensibilem, et se oletavit perfidia, quam se publice confessus est tenere, hunc sententia mea et ego profiteor a consortio sacerdotali esse privandum. » Maximus episcopus Emonensis dixit: « Palladium, qui blasphemias Arii nec damnare voluit, sed magis ipse confessus est, juste ac merito esse damnatum, et Deus novit, et fidelium conscientia condemnavit. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-59
+
+§60
+데르토나의 엑수페란티우스 감독이 말했다. “아리우스의 분파와 그 가르침을 단죄하기는커녕 옹호한 팔라디우스를 다른 동료들이 단죄한 대로 나도 단죄합니다.” 라우스의 바시아누스 감독이 말했다. “나도 다른 동료들처럼 아리우스의 불경한 주장들을 들었습니다. 팔라디우스는 그 주장들을 단죄하지 않고 오히려 확증했습니다. 그는 파문받을지어다. 그는 사제직도 잃을 것입니다.”
+
+Exuperantius episcopus Dertonensis dixit: « Palladium, qui sectam Arii vel ejus doctrinam damnare noluit, sed defendit, ut caeteri consortes mei damnaverunt, etiam et ego condemno. » Bassianus episcopus Laudensis dixit: « Audivi sicut et caeteri consortes mei, impietates Arii, quas Palladius non solum non condemnavit, sed confirmavit: hic anathema sit, et sacerdotio privabitur. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-60
+
+§61
+브릭시아의 필라스테르 감독이 말했다. “아리우스의 가르침을 따르며 옹호하는 팔라디우스의 모독과 불의를 나도 여러분 모두와 함께 단죄했습니다.” 시스키아의 콘스탄티우스 감독이 말했다. “아리우스의 모독과 불경을 단죄하지 않은 팔라디우스를 나도 다른 동료 사제들과 마찬가지로 단죄해야 한다고 판단합니다.” 알티눔의 헬리오도루스 감독이 말했다. “나는 다른 동료 사제들과 함께 아리우스와 모든 이단자의 불신앙을 단죄합니다. 그들과 한패가 되어 진리를 고백하지 않은 팔라디우스의 어리석은 마음도 단죄합니다.”
+
+Philaster episcopus Brixianus dixit: « Blasphemias et iniquitatem Palladii, qui Arianam doctrinam sequitur et defendit, una cum omnibus ego condemnavi. » Constantius episcopus Sciscianensis dixit: « Palladium, qui blasphemias et impietates Arii non condemnavit, sicut et caeteri consacerdotes mei, et ego censeo damnandum. » Heliodorus episcopus Altiniensis dixit: « Qui perfidiam Arii omniumque haereticorum, quorum consors est Palladius, cujus insipiens cor, qui veritatem non est confessus, cum caeteris consacerdotibus meis condemno. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-61
+
+§62
+야데르의 펠릭스 감독이 말했다. “아리우스처럼 아들을 모독하는 팔라디우스를 나도 모두와 한마음으로 단죄합니다.” 옥토두룸의 테오도루스 감독이 말했다. “팔라디우스는 그리스도가 참 하나님이시며 아버지와 함께 영원하시다는 것을 부인했습니다. 우리는 그를 결코 그리스도인으로도 사제로도 인정할 수 없습니다.” 그라티아노폴리스의 도미누스 감독이 말했다. “아리우스의 불신앙에 머무는 팔라디우스를 형제들이 단죄한 대로 나도 영구히 단죄해야 한다고 판단합니다.”
+
+Felix episcopus Jadertinus dixit: « Palladium, qui blasphemias dicit in Filium sicut Arius, cum omnibus pariter condemno. » Theodorus episcopus Octodorensis dixit: « Palladium, qui Christum Deum verum, coaeternum Patri negavit, nec christianum hunc, nec sacerdotem ullo modo censemus. » Dominus episcopus Gratianopolitanus dixit: « Palladium in perfidia Arii permanentem in perpetuum, sicut et fratres damnaverunt, etiam et ego censeo esse damnandum. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-62
+
+§63
+마실리아의 프로쿨루스 감독이 말했다. “팔라디우스는 불경한 유산이라도 물려받은 듯 아리우스의 모독을 단죄하지 않음으로써 옹호했습니다. 이미 수많은 존경하는 사제들이 판결을 내려 그를 모독자라 지목하고 사제직에서 제외된다고 선언했습니다. 나도 마찬가지로 그가 영구히 단죄되었다고 선고합니다.” 게누아의 디오게네스 감독이 말했다. “팔라디우스는 주 그리스도가 참 하나님으로서 아버지와 닮고 동등하시다는 것을 고백하지 않고 오히려 부인했습니다. 나는 형제요 동료 사제인 다른 이들과 함께 그가 단죄를 받아야 한다고 판단합니다.”
+
+Proculus episcopus Massiliensis dixit: « Palladium, qui Arii blasphemias sub quadam impia haereditate non condemnando defendit, sicut hunc et plurimorum jam venerabilium sacerdotum sententia blasphemum designavit, atque a sacerdotio alienum dixit, ita mea pariter sententia in perpetuum condemnatum designat. » Diogenes episcopus Genuensis dixit: « Palladium, qui Christum Dominum Deum verum similem et aequalem Patri dum non confitetur, immo negavit, damnationem judico cum caeteris fratribus meis consacerdotibus sortiri. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-63
+
+§64
+니스의 아만티우스 감독이 말했다. “아리우스의 분파를 물리치지 않은 팔라디우스를 동료 사제들의 판단에 따라 나도 단죄합니다.” 야누아리우스 감독이 말했다. “내 동료 사제들이 모두 팔라디우스를 단죄했듯이 나도 같은 판단으로 그를 단죄해야 한다고 봅니다.”
+
+Amantius episcopus Niciensis dixit: « Palladium, qui sectam Arii non destruxit, secundum consacerdotum meorum judicium etiam et ego condemno. » Januarius episcopus dixit: « Sicut omnes consacerdotes mei damnaverunt Palladium, ita et ego pari judicio eum censeo esse damnandum. »
+
+번역 주석
+1. 미뉴판의 Niciensis는 갈리아의 니스를 가리킨다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-64
+
+§65
+세쿤디아누스가 슬그머니 빠져나가자 암브로시우스 감독이 말했다. “세쿤디아누스, 그대는 불경한 팔라디우스가 사제들의 공의회에서 단죄되어 어떤 판결을 받았는지 들었습니다. 그대가 팔라디우스의 광기를 보고도 몸서리치지 않은 것은 우리 마음에 들지 않습니다. 그래도 그대에게 따로 몇 가지를 묻겠습니다. 하나님의 아들 우리 주 예수 그리스도를 그대는 참 하나님이라고 합니까, 아니라고 합니까?” 세쿤디아누스가 말했다. “우리 주 하나님 예수 그리스도의 아버지가 참 하나님이심을 부인하는 자는 그리스도인이 아닙니다. 주님이 하나님의 참아들이심을 부인하는 자도 마찬가지입니다.” 암브로시우스 감독이 물었다. “하나님의 아들을 참 하나님으로 고백합니까?” 세쿤디아누스가 말했다. “나는 하나님의 참아들, 하나님의 참된 외아들이시라고 말합니다.”
+
+Et cum Secundianus subripuisset, Ambrosius episcopus dixit: « Audisti, Secundiane, cujusmodi Palladius impius sententiam, sacerdotali concilio damnatus exceperit; licet displicuerit nobis quod ejus, hoc est, Palladii non horrueris amentiam, tamen de te aliqua specialiter quaero. Utrum Dei Filium Dominum nostrum Jesum Christum, verum vel non verum Deum dicas? » Secundianus dixit: « Qui negat Deum verum esse Patrem Domini et Dei nostri Jesu Christi, non est christianus: nec qui negat Dominum Filium Dei verum. » Ambrosius episcopus dixit: « Deum verum Dei Filium confiteris? » Secundianus dixit: « Verum Dei Filium, unigenitum Dei Filium verum dico. »
+
+번역 주석
+1. 이 절부터 세쿤디아누스에게 묻는다. 미뉴판 본문에는 그가 빠져나갔다고만 적혀 있다. 976열 각주 97이 인용하는 로마판에는 그가 잠시 자리를 비웠다가 돌아왔다고 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-65
+
+§66
+암브로시우스 감독이 물었다. “참된 주님이라고 합니까?” 세쿤디아누스가 말했다. “참된 외아들이라고 합니다. 누가 하나님의 참아들을 부인합니까?” 에우세비우스 감독이 말했다. “하나님의 외아들이라고 고백하는 것만으로는 충분하지 않습니다. 그것은 모두 고백하기 때문입니다. 문제는 아리우스가 아버지만 주님이시며 홀로 참되시다고 하여 하나님의 아들이 참된 주님이심을 부인한 것입니다. 하나님의 아들을 참 하나님이라고 솔직하게 고백합니까?” 세쿤디아누스가 말했다. “나는 아리우스가 누구였는지 모릅니다. 그가 뭐라고 했는지도 모릅니다. 그대는 살아 있는 사람이 살아 있는 사람을 대하듯 나와 말하고 있습니다. 나는 그리스도께서 하신 ‘아버지의 품에 계시는 외아들’이라는 말씀을 인용합니다. 그분은 자신이 아버지의 외아들이라고 밝히십니다. 그러니 외아들이야말로 하나님의 참아들이십니다.”
+
+Ambrosius episcopus dixit: « Verum Dominum dicis? » Secundianus dixit: « Verum unigenitum Filium: quis negat verum Filium Dei? » Eusebius episcopus dixit: « Non sufficit quod Filium Dei unigenitum confiteris; nam hoc omnes confitentur: sed hoc movet, quod Arius dixit Dominum solum Patrem, solum verum: negavit Filium Dei Dominum verum. Simpliciter Filium Dei Deum verum confiteris? » Secundianus dixit: « Quis fuerit Arius, ignoro: quid dixerit nescio. Mecum loqueris vivus ad vivum. Illud dico quod Christus dixit: Unigenitum qui est in sinu Patris; ergo unigenitum Filium se asserit Patris: Filius igitur unigenitus est Dei Filius verus. »
+
+번역 주석
+1. 요 1:18 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-66
+
+§67
+암브로시우스 감독이 말했다. “참 하나님이십니까? 하나님의 참아들이 하나님이십니까?” 이어서 말했다. “성경에는 ‘땅에서 맹세하는 자들은 참 하나님을 두고 맹세할 것이다’라고 쓰여 있습니다. 이것이 그리스도를 두고 한 말씀임에는 의심의 여지가 없습니다. 그러므로 우리는 참 하나님을 고백합니다. 아버지의 외아들이 참 하나님이시라는 것이 우리의 믿음이요 고백입니다. 그대도 참 하나님에게서 나셨다고 말하고 이어서 아들이 참 하나님이시라고 말하십시오.” 세쿤디아누스가 말했다. “참 하나님에게서 나셨습니다.”
+
+Ambrosius episcopus dixit: « Deus verus est, verus Dei Filius Deus? » Et addidit: « In divinis libris scriptum est: Quia qui jurant super terram, jurabunt Deum verum. Quod utique de Christo esse non dubium est. Nos ergo verum Deum profitemur: et fides nostra haec est, et professio, quia unigenitus Patris Filius est verus Deus. Dic et tu de Deo vero, deinde Filium Deum verum. » Secundianus dicit: « De Deo vero. »
+
+번역 주석
+1. 사 65:16 참조. 미뉴판의 인용 표시는 66장 16절이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-67
+
+§68
+암브로시우스 감독이 물었다. “하나님의 아들은 참 하나님이십니까?” 세쿤디아누스가 말했다. “그렇다면 거짓말쟁이겠군요.” 암브로시우스 감독이 말했다. “그대는 참 하나님이라고 말하지 않고 참으로 홀로 나신 하나님이라고 하여 속임수를 씁니다. 그러니 ‘하나님의 외아들은 참 하나님이십니다’라고 분명히 말하십시오.” 세쿤디아누스가 말했다. “하나님의 외아들이라고 했습니다.”
+
+Ambrosius episcopus dixit: « Filius Dei Deus verus est? » Secundianus dixit: « Ergo mendax. » Ambrosius episcopus dixit: « In hoc fraudem facis, ut non Deum verum dicas, sed Deum unigenitum verum, ac per hoc dic simpliciter: Unigenitus Dei Filius Deus verus est. » Secundianus dixit: « Unigenitum dixi Dei Filium. »
+
+번역 주석
+1. 미뉴판의 짧은 대답 “Ergo mendax.”에는 주어가 없다. 977열 각주 79는 외아들이라는 주어를 덧붙인 이문을 싣는다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-68
+
+§69
+에우세비우스 감독이 말했다. “그것은 포티누스도 부인하지 않으며 사벨리우스도 고백합니다.” 암브로시우스 감독이 말했다. “그것을 고백하지 않는 자는 마땅히 단죄됩니다. 그러니 그대가 말꼬리를 잡으며 진리를 부인했어도 나는 그대에게 여러 차례 묻습니다. 하나님의 참된 외아들이라고만 하지 말고 참 하나님이라고도 말해 달라는 것입니다.” 세쿤디아누스가 말했다. “나는 진리의 종임을 고백합니다. 내가 하는 말은 기록하지 않고 그대가 하는 말은 기록하고 있습니다. 나는 그리스도를 하나님의 참아들이라고 합니다. 누가 하나님의 아들이 참되심을 부인합니까?”
+
+Eusebius episcopus dixit: « Hoc Photinus non negat, hoc Sabellius confitetur. » Ambrosius episcopus dixit: « Et qui hoc non confitetur, jure damnatur; ac per hoc saepe te convenio, licet cavillando negaveris veritatem. Non quaero ut tantummodo unigenitum verum Filium dicas Dei, sed etiam Deum verum. » Secundianus dixit: « Veritatis me servum profiteor. Quae dico, non scribuntur: et quae dicis, scribuntur. Christum verum Dei Filium dico. Quis negat Filium Dei verum esse? »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-69
+
+§70
+암브로시우스 감독이 말했다. “하나님의 외아들이 참 하나님이심을 부인하는 자는 파문받을지어다.” 세쿤디아누스가 말했다. “참 하나님이신 하나님의 외아들이라고요? 성경에 쓰여 있지 않은 것을 어찌하여 내게 고백합니까?” 암브로시우스 감독이 말했다. “아리우스가 하나님의 아들 그리스도가 참 하나님이심을 부인한 것은 명백한 모독입니다.” 세쿤디아누스가 말했다. “나는 예수 그리스도, 하나님의 아들을 하나님이라고 합니다. 참아들이라 불리는 그리스도를 하나님의 아들이라고 합니다. 그러나 참 하나님이라는 말은 성경에 쓰여 있지 않습니다.”
+
+Ambrosius episcopus dixit: « Qui negat Deum verum unigenitum Dei Filium, anathema sit. » Secundianus dixit: « Deum verum unigenitum Filium Dei: Quid mihi profiteris, quod non est scriptum? » Ambrosius episcopus dixit: « Apertum sacrilegium est, quando Christum Dei Filium Arius Deum verum negavit. » Secundianus dixit: « Jesum Christum Filium Dei Deum, qui Christus dicatur Filius verus, Filium Dei dico: sed verum Deum non est scriptum. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-70
+
+§71
+암브로시우스 감독이 말했다. “아직도 정신을 차리지 못했습니까?” 이어서 말했다. “그의 말이 조금이라도 잘못 이용되었다고 보이지 않도록 자기 의견을 확정하게 합시다. 그러니 하나님의 외아들 그리스도가 참 하나님이시라고 말하도록 하십시오.” 세쿤디아누스가 말했다. “이미 말했습니다. 내게서 무엇을 더 억지로 받아 내려고 합니까?” 암브로시우스 감독이 물었다. “무슨 말을 했습니까? 그처럼 중대한 말을 했다면 영광스럽게 고백할 일이니 여러 번 말해야 합니다.” 세쿤디아누스가 말했다. “‘너희는 예 할 것은 예, 아니요 할 것은 아니요라고 하여라’라는 말씀이 있습니다.”
+
+Ambrosius episcopus dixit: « Nondum resipuisti? » Et adjecit: « Ne quid illi videatur esse subreptum, confirmet sententiam suam. Dicat ergo unigenitum Christum Dei Filium Deum verum. » Secundianus dixit: « Jam dixi. Quid mihi extorquere vis amplius? » Ambrosius episcopus dixit: « Quid dixisti? Certe si dixisses tanta, quod gloriose dicitur, saepe repetendum est. » Secundianus dixit: « Dictum est: Sit sermo vester, est est, non non. »
+
+번역 주석
+1. 마 5:37 참조.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-71
+
+§72
+암브로시우스 감독이 말했다. “아버지 자신이 아들이라고 말하는 자는 하나님을 모독하는 사람입니다. 내가 그대에게 요구하는 것은 하나님의 아들이 참 하나님에게서 참 하나님으로 나셨다고 말하라는 것입니다.” 세쿤디아누스가 말했다. “나는 아들이 하나님에게서 나셨다고 합니다. 하나님께서 친히 ‘내가 너를 낳았다’라고 하시고 아들도 자신이 태어나셨다고 고백하십니다.”
+
+Ambrosius episcopus dixit: « Qui dicit ipsum Patrem Filium, sacrilegus est. Hoc a te quaero, ut dicas de Deo vero Deum verum Dei Filium natum. » Secundianus dixit: « Ego Filium a Deo genitum, dicente ipso: Genui te; et confitentem se genitum esse, dico. »
+
+번역 주석
+1. 시 110:3 참조. 그리스어 시편을 따르는 라틴어 인용이다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-72
+
+§73
+암브로시우스 감독이 물었다. “참 하나님에게서 나신 참 하나님이십니까?” 세쿤디아누스가 말했다. “그대는 그 이름에 ‘참’이라는 말까지 덧붙이면서 자기 안에 어떤 믿음이 있는지 듣고도 그리스도인입니까?” 에우세비우스 감독이 말했다. “누가 그분이 참 하나님이심을 부인했습니까? 아리우스와 팔라디우스가 부인했습니다. 그대가 그분을 참 하나님으로 믿는다면 분명하게 밝혀야 합니다.”
+
+Ambrosius episcopus dixit: « A Deo vero Deus verus est? » Secundianus dixit: « Et cum nomini etiam addis, et verum, audis qualis in te fides sit, et christianus es? » Eusebius episcopus dixit: « Qui negavit illum Deum verum? Arius et Palladius negavit. Tu si Deum verum credis, debes simpliciter designare. »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-73
+
+§74
+암브로시우스 감독이 말했다. “참 하나님에게서 참 하나님이 나셨다고 말하지 않는다면 그대는 그리스도를 부인한 것입니다.” 세쿤디아누스가 말했다. “아들에 관한 질문에 나는 답했습니다. 내가 어떻게 고백해야 하는지 대답했습니다. 우리에게 여러분의 신앙 진술서가 있습니다. 가져오겠으니 읽어 보십시오.” 암브로시우스가 말했다. “오늘 가져왔어야 합니다. 그대는 빠져나갈 궁리만 합니다. 그대가 내게 고백을 요구하니 나도 그대에게 고백을 요구합니다. 하나님의 아들은 참 하나님이십니까?” 세쿤디아누스가 말했다. “하나님의 아들은 홀로 나신 하나님이십니다. 나도 그에게 묻습니다. 홀로 나신 분이십니까?”
+
+Ambrosius episcopus dixit: « Si non dixeris Deum verum de Deo vero natum esse, Christum negasti. » Secundianus dixit: « Interrogatus de Filio, dedi responsum: quemadmodum deberem profiteri, respondi. Habemus vestram expositionem, afferemus, legatur. » Ambrosius dixit: « Hodie afferre debueras, caeterum tu subterfugere conaris. Professionem a me exigis; et professionem a te exigo. Deus verus est Dei Filius? » Secundianus dixit: « Unigenitus est Deus Dei Filius. Et ego eum interrogo: Unigenitus est? »
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-74
+
+§75
+암브로시우스 감독이 말했다. “이치에 비추어 봐도, 그대의 불경과 어리석음을 보아도 우리는 가만히 있을 수 없습니다. 그대가 ‘참으로 홀로 나신 하나님’이라고 할 때 그대는 참 하나님이라고 말하는 것이 아니라 참으로 홀로 나셨다고 말하는 것입니다. 그러니 이 논란을 없애려면 이렇게 대답하십시오. 참 하나님에게서 나신 참 하나님이십니까?” 세쿤디아누스가 말했다. “그러면 하나님께서 하나님을 낳지 않으셨단 말입니까? 존재하시는 저 참 하나님께서 자신과 같은 분을 낳으셨습니다. 참된 한 분, 외아들을 낳으셨지 않습니까?” 암브로시우스가 말했다. “그대는 참 하나님이라고 고백하지 않고 참된 외아들이라고 말하려 합니다. 나도 외아들이라고 합니다. 그러나 참 하나님이라고도 합니다.” 세쿤디아누스가 말했다. “나는 아버지에게서 나셨다고 말합니다. 모든 사람 앞에서 참으로 나셨다고 말합니다.”
+
+Ambrosius episcopus dixit: « Ratio permoveat nos, et impietas et insipientia tua. Cum dicis Deum verum unigenitum, non Deum verum dicis: sed verum unigenitum. Ac per hoc, ut istam adimas quaestionem, ita responde: Ex Deo vero Deus verus est? » Secundianus dixit: « Ergo Deus Deum non genuit? Deus verus ille qui est, quod est, genuit; unum verum, unigenitum Filium genuit? » Ambrosius dixit: « Non confiteris Deum verum, sed vis dicere verum unigenitum. Et ego unigenitum dico, sed et Deum verum. » Secundianus dixit: « Ego dico genitum a Patre, verum genitum dico omnibus. »
+
+번역 주석
+1. 미뉴판에 실린 문답은 여기에서 끝난다. 세쿤디아누스에 대한 공의회의 판결은 구판 서신 9번 2절에도 나온다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-75
+
+§76
+아퀼레이아의 발레리아누스 감독. 밀라노의 암브로시우스 감독. 보노니아의 에우세비우스 감독. 베르켈리의 리메니우스 감독. 일리리쿰 시르미움의 아네미우스 감독. 플라켄티아의 사비누스 감독. 트리덴툼의 아분단티우스 감독. 브릭시아의 필라스테르 감독. 갈리아 대표인 아라우시오의 콘스탄티누스 감독. 옥토두룸의 테오도루스 감독. 그라티아노폴리스의 도미누스 감독. 니스의 아만티우스 감독. 에모나의 막시무스 감독. 라우스의 바시아누스 감독. 갈리아 대표인 마실리아의 프로쿨루스 감독. 알티눔의 헬리오도루스 감독. 야데르의 펠릭스 감독. 티키눔의 에벤티우스 감독. 데르토나의 엑수페란티우스 감독. 게누아의 디오게네스 감독. 시스키아의 콘스탄티우스 감독. 갈리아의 또 다른 대표인 루그두눔의 유스투스 감독. 아프리카 대표 펠릭스. 아프리카 대표 누미디우스. 장로이며 대표인 에바그리우스. 아르테미우스, 알마키우스, 야누아리우스, 요비누스, 마케도니우스, 카시아누스, 마르켈루스, 에우스타티우스, 막시무스, 크로마티우스 장로.
+
+Valerianus episcopus Aquileiensis. Ambrosius episcopus Mediolanensis. Eusebius episcopus Bononiensis. Limenius episcopus Vercellensis. Anemius episcopus Sirmiensis Illyrici. Sabinus episcopus Placentinus. Abundantius episcopus Tridentinus. Philaster episcopus Brixianus. Constantinus episcopus Arausicus, legatus Gallorum. Theodorus episcopus Octodorensis. Dominus episcopus Gratianopolitanus. Amantius episcopus Niciensis. Maximus episcopus Emonensis. Bassianus episcopus Laudensis. Proculus episcopus Massiliensis, legatus Gallorum. Heliodorus episcopus Altiniensis. Felix episcopus Jadertinus. Eventius episcopus Ticiniensis. Exsuperantius episcopus Dertonensis. Diogenes episcopus Genuensis. Constantius episcopus Scisciensis. Justus episcopus Lugdunensis, alius legatus Gallorum. Felix legatus Afrorum. Numidius legatus Afrorum. Evagrius presbyter et legatus. Artemius, Almachius, Januarius, Jovinus, Macedonius, Cassianus, Marcellus, Eustathius, Maximus, Chromatius presbyter.
+
+번역 주석
+1. 참석자들의 이름과 직함이다. 1절의 개회 명단과 이름 표기 및 순서가 다르다.
+
+인용 주소: https://patristics.missionalbible.org/releases/alpha-0.71/aquileia-acts/index.html#p-76
+
+출처·이용 조건
+
+Codex 한국어 번역 및 주석
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+번역과 주석에 보유하는 권리
+
+Concilium Aquileiense, Gesta Concilii Aquileiensis contra Palladium et Secundianum haereticos. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 955-979. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+미뉴판과 대조하여 전사 오류를 고치고 발언의 인용 부호를 보완했다. 편집자 표제, 참조, 다른 판본의 쪽수를 본문에서 분리했다.
+
+이 저장소의 한국어 AI 번역 시제품; Codex AI 생성
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음

@@ -8,22 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.70/ambrose-letter-77/passages.json",
-    "releases/alpha-0.70/ambrose-letter-78/passages.json",
-    "releases/alpha-0.70/ambrose-letter-79/passages.json",
-    "releases/alpha-0.70/ambrose-letter-80/passages.json",
-    "releases/alpha-0.70/ambrose-letter-81/passages.json",
-    "releases/alpha-0.70/ambrose-letter-82/passages.json",
-    "releases/alpha-0.70/ambrose-letter-83/passages.json"
+    "releases/alpha-0.71/aquileia-acts/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.70/ambrose-letter-77/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-78/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-79/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-80/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-81/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-82/passages.jsonl",
-    "releases/alpha-0.70/ambrose-letter-83/passages.jsonl"
+    "releases/alpha-0.71/aquileia-acts/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -1170,6 +1158,8 @@
     "releases/alpha-0.70/ambrose-letter-82/passages.jsonl",
     "releases/alpha-0.70/ambrose-letter-83/passages.json",
     "releases/alpha-0.70/ambrose-letter-83/passages.jsonl",
+    "releases/alpha-0.71/aquileia-acts/passages.json",
+    "releases/alpha-0.71/aquileia-acts/passages.jsonl",
     "releases/alpha-0.8/clement-1-corinthians/passages.json",
     "releases/alpha-0.8/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.8/didache/passages.jsonl",
@@ -6924,6 +6914,16 @@
       "sha256": "da0c69126ad57e2f40128d0f04256ef065a044cfe15a1484a19833725f922ff9",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/32f6f6b13e63f7b2e55098e140cb30519bed98fc/releases/alpha-0.70/ambrose-letter-83/passages.jsonl"
     },
+    "releases/alpha-0.71/aquileia-acts/passages.json": {
+      "git_blob": "046c56836001f97d79bf721f5e1c51059c401bd2",
+      "sha256": "0b92ff0218e81f0b85ed0136e95bbed668be0e2f3de4b59986334e9d86acd804",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/58f9ad6a1649a1a75c1cd07b78a7d27de42da316/releases/alpha-0.71/aquileia-acts/passages.json"
+    },
+    "releases/alpha-0.71/aquileia-acts/passages.jsonl": {
+      "git_blob": "79a44ea731725cc6a47831d1f30180c3babf611f",
+      "sha256": "ebd54d207e69a5c4489fe0fa79eaba02b861c70b4ba149c11392233aa17c180c",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/58f9ad6a1649a1a75c1cd07b78a7d27de42da316/releases/alpha-0.71/aquileia-acts/passages.jsonl"
+    },
     "releases/alpha-0.8/clement-1-corinthians/passages.json": {
       "git_blob": "2c477fb58866f86028b84f99acd63b87e6c24d29",
       "sha256": "b78d4e99177247af1cf5404063aa438c42ede9f49e36ac93ffdcbcb17cd038f3",
@@ -7091,7 +7091,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.70",
+  "latest_release": "alpha-0.71",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/32f6f6b13e63f7b2e55098e140cb30519bed98fc/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/58f9ad6a1649a1a75c1cd07b78a7d27de42da316/"
 }
