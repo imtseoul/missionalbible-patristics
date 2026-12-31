@@ -1,6 +1,6 @@
-import versions from './reader-metadata-index.mjs?v=6d099a01fefc';
+import versions from './reader-metadata-index.mjs?v=2e6ab63e90ca';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-import {workInformationURL} from './work-information.mjs?v=f2f635db94d4';
+import {workInformationURL} from './work-information.mjs?v=c8266bb299dc';
 
 const metadata=new Map();
 export async function passageMetadata(work,id) {
