@@ -8,10 +8,10 @@
     "retained_routes": 532
   },
   "external_current_json_data": [
-    "releases/alpha-0.73/augustine-de-trinitate-1/passages.json"
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.json"
   ],
   "external_current_jsonl_data": [
-    "releases/alpha-0.73/augustine-de-trinitate-1/passages.jsonl"
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.jsonl"
   ],
   "external_historical_data": [
     "releases/alpha-0.1/didache/passages.jsonl",
@@ -1306,6 +1306,8 @@
     "releases/alpha-0.72/symmachus-relatio-3/passages.jsonl",
     "releases/alpha-0.73/augustine-de-trinitate-1/passages.json",
     "releases/alpha-0.73/augustine-de-trinitate-1/passages.jsonl",
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.json",
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.jsonl",
     "releases/alpha-0.8/clement-1-corinthians/passages.json",
     "releases/alpha-0.8/clement-1-corinthians/passages.jsonl",
     "releases/alpha-0.8/didache/passages.jsonl",
@@ -7800,6 +7802,16 @@
       "sha256": "a3265187da307f0b9825c4ac5800974fe902e8c5dffbed49bceae00f82eda65c",
       "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/73d18266b7238d9407541d49094fb497f3a202f9/releases/alpha-0.73/augustine-de-trinitate-1/passages.jsonl"
     },
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.json": {
+      "git_blob": "c30f9fc4dc0b6ee70fec1cf426a91e22ba93886e",
+      "sha256": "14255d74c117208676e0669b872e98c8efe58cd3a7bd33fdc184ce77342fcf01",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/f682fdcf1823841c4cb6f5e5b8f04014869a0fee/releases/alpha-0.74/augustine-de-trinitate-2/passages.json"
+    },
+    "releases/alpha-0.74/augustine-de-trinitate-2/passages.jsonl": {
+      "git_blob": "303e54cccce2f940361fe67ed084858cde534e52",
+      "sha256": "5d17156da5a2eda4b052c2f465777ceeca432f0233376723f60a1635db1375d0",
+      "url": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/f682fdcf1823841c4cb6f5e5b8f04014869a0fee/releases/alpha-0.74/augustine-de-trinitate-2/passages.jsonl"
+    },
     "releases/alpha-0.8/clement-1-corinthians/passages.json": {
       "git_blob": "2c477fb58866f86028b84f99acd63b87e6c24d29",
       "sha256": "b78d4e99177247af1cf5404063aa438c42ede9f49e36ac93ffdcbcb17cd038f3",
@@ -7967,7 +7979,7 @@
     "latest_release_data": "local",
     "size_limit_bytes": 900000000
   },
-  "latest_release": "alpha-0.73",
+  "latest_release": "alpha-0.74",
   "raw_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/9565e831ba9dfa544946315a47df4abc0a826114/",
-  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/73d18266b7238d9407541d49094fb497f3a202f9/"
+  "source_checksums_base": "https://raw.githubusercontent.com/imtseoul/patristics-ko-reference/f682fdcf1823841c4cb6f5e5b8f04014869a0fee/"
 }
